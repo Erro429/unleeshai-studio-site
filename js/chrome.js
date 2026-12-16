@@ -4,18 +4,24 @@ import { stopScroll, startScroll, reducedMotion, seenPreloader, markPreloaderSee
 
 export const BRAND = 'UNLEESH';
 export const EMAIL = 'hello@unleeshai.com';
-export const CITY = 'San Francisco';
+export const CITY = 'Remote';
 
 const PAGES = {
-  home:    { file: 'index.html',        name: 'HOME',    sub: 'Shared page-transition layer for the home page and work archive.' },
-  about:   { file: 'about.html',        name: 'ABOUT',   sub: 'Brand Strategy & Creative Direction' },
-  work:    { file: 'work.html',         name: 'WORK',    sub: 'Shared page-transition layer for the home page and work archive.' },
-  project: { file: 'work_cont.html',    name: 'PROJECT', sub: 'Project Showcase' },
-  lab:     { file: 'lab.html',          name: 'LABS',    sub: 'UNLEESH Labs — Editorial Grid' },
-  contact: { file: 'contact.html',      name: 'CONTACT', sub: 'ABOUT YOUR NEXT DIGITAL TRANSFORMATION' },
-  blog:    { file: 'blog.html',         name: 'JOURNAL', sub: 'Shared page-transition layer for the journal and article pages.' },
+  home:    { file: 'index.html',        name: 'HOME',    sub: 'Custom websites, built to be found.' },
+  about:   { file: 'about.html',        name: 'ABOUT',   sub: 'Websites, Search & Conversion' },
+  work:    { file: 'work.html',         name: 'WORK',    sub: 'Live client builds and concept flagships.' },
+  project: { file: 'work_cont.html',    name: 'PROJECT', sub: 'Studio concept project' },
+  lab:     { file: 'lab.html',          name: 'LABS',    sub: 'Motion and AI visual experiments.' },
+  contact: { file: 'contact.html',      name: 'CONTACT', sub: 'ABOUT A WEBSITE THAT GETS FOUND' },
+  blog:    { file: 'blog.html',         name: 'JOURNAL', sub: 'Answers on web design, SEO and AI search.' },
   article: { file: 'journal.html',      name: 'ENTRY',   sub: 'Journal entry' },
+  services: { file: 'services.html',    name: 'SERVICES', sub: 'What we build and how we grow it.' },
+  service: { file: 'service.html',      name: 'SERVICE', sub: 'Scope, pricing and answers.' },
 };
+
+/* one page per service, generated from tools/services.json (keep in step with its slugs) */
+const SERVICE_FILES = ['website-design.html', 'landing-page-design.html', 'seo-services.html', 'aeo-ai-seo.html',
+  'sales-funnels.html', 'blog-writing.html', 'website-optimization.html', 'traffic-generation.html'];
 
 /* which page key a link points at (data-driven pages share a prefix) */
 function keyForHref(href) {
@@ -24,12 +30,14 @@ function keyForHref(href) {
   if (direct) return direct;
   if (file.startsWith('work_')) return 'project';
   if (file.startsWith('journal_')) return 'article';
+  if (SERVICE_FILES.includes(file)) return 'service';
   return 'home';
 }
 
 const NAV = [
   { label: '( Index )',     word: 'HOME',    href: 'index.html',   imgs: ['V07', 'V08'] },
   { label: '( Studio )',    word: 'ABOUT',   href: 'about.html',   imgs: ['V09', 'V10'] },
+  { label: '( Offer )',     word: 'SERVICES', href: 'services.html', imgs: ['V37', 'V38'] },
   { label: '( Archive )',   word: 'WORK',    href: 'work.html',    imgs: ['V11', 'V12'] },
   { label: '( Prototype )', word: 'LABS',    href: 'lab.html',     imgs: ['V13', 'V14'] },
   { label: '( Dialogue )',  word: 'CONTACT', href: 'contact.html', imgs: ['V15', 'V16'] },
@@ -69,21 +77,21 @@ export function mountMenu() {
       </ul>
     </nav>
     <aside class="menu-side">
-      <div class="ms-words">STUDIO<br><span class="mono ink-2" style="font-stretch:100%;font-weight:400">( Brand Direction )</span><br>DIGITAL</div>
+      <div class="ms-words">DESIGN<br><span class="mono ink-2" style="font-stretch:100%;font-weight:400">( Web · SEO · AEO )</span><br>SELLS</div>
       <div class="ms-lists">
-        <ul><li>Core Strategy</li><li>Brand Identity</li><li>Content Creative</li><li>Tech Trend Practice</li></ul>
-        <ul><li>Creative Strategy</li><li>Brand Identity</li><li>Creative Content</li><li>Web Design</li></ul>
+        <ul><li><a href="website-design.html">Custom Websites</a></li><li><a href="landing-page-design.html">Landing Pages</a></li><li><a href="sales-funnels.html">Sales Funnels</a></li><li><a href="website-optimization.html">Website Optimization</a></li></ul>
+        <ul><li><a href="seo-services.html">SEO</a></li><li><a href="aeo-ai-seo.html">AEO and AIO</a></li><li><a href="blog-writing.html">Blog Writing</a></li><li><a href="traffic-generation.html">Traffic Generation</a></li></ul>
       </div>
       <div class="ms-links">
-        <a href="about.html" data-roll>About</a><a href="work.html" data-roll>Work</a>
+        <a href="about.html" data-roll>About</a><a href="services.html" data-roll>Services</a><a href="work.html" data-roll>Work</a>
         <a href="lab.html" data-roll>Labs</a><a href="blog.html" data-roll>Blog</a>
         <a href="contact.html" data-roll>Contact</a>
       </div>
       <div class="ms-chips">
-        <span class="chip">( Web Interaction Dev )</span><span class="chip">( Motion Design )</span>
-        <span class="chip">( High-End Web Design )</span><span class="chip">( Brand Core Identity )</span>
+        <span class="chip">( Hand-Coded Builds )</span><span class="chip">( No Templates )</span>
+        <span class="chip">( Search and AI Ready )</span><span class="chip">( Built in Days )</span>
       </div>
-      <p class="ms-tagline">Strategy, design and development under one roof.<br>AI-accelerated, obsessively crafted.<br>Fast, lean, fairly priced.</p>
+      <p class="ms-tagline">Websites that look expensive and get found.<br>Built to turn visitors into customers.<br>Fast, lean, fairly priced.</p>
       <a class="mono" href="#" data-email>&nbsp;</a>
       <div class="ms-foot">
         <span>${BRAND} Studio 2026©</span>
@@ -171,17 +179,18 @@ export function mountFooter() {
     <div class="f-inner">
       ${isHome ? `
       <div class="f-meta">
-        <p>Web Design Studio</p>
-        <p>Commercial Visual · AI Motion</p>
+        <p>Custom Web Studio</p>
+        <p>Websites · SEO · AI Search</p>
         <p>Est. 2026 · ${CITY}</p>
-        <p class="f-para" data-reveal-lines>We build digital flagships for brands that refuse to look ordinary: AI-accelerated commercial visuals, motion systems and hand-coded interfaces, all tuned to convert attention into belief.</p>
+        <p class="f-para" data-reveal-lines>We build custom websites for businesses that refuse to look ordinary, then do the work that gets them found: SEO, AI search, content and funnels, all tuned to turn attention into customers.</p>
       </div>` : ''}
       <div class="f-big">
         <a class="f-email display" href="mailto:${EMAIL}" data-reveal-lines>${EMAIL}</a>
-        <p class="f-addr mono ink-2">${CITY}, California</p>
+        <p class="f-addr mono ink-2">Remote studio, serving clients across the US</p>
       </div>
       <div class="f-grid">
         <div class="f-social mono">
+          <a href="services.html" data-roll>services</a>
           <a href="work.html" data-roll>work</a>
           <a href="about.html" data-roll>about</a>
           <a href="contact.html" data-roll>contact</a>
@@ -192,8 +201,8 @@ export function mountFooter() {
     <div class="f-plate">
       <span class="fp-mark" aria-hidden="true">©</span>
       <div class="fp-legal mono-s">
-        <span>Unleesh Creative, Inc.</span>
-        <span>© 2026 ${BRAND} STUDIO. ALL RIGHTS RESERVED.</span>
+        <span>UnleeshAI</span>
+        <span>© 2026 UnleeshAI. All rights reserved.</span>
       </div>
       <span class="fp-word" aria-hidden="true">${BRAND}<i class="dot"></i></span>
     </div>`;
@@ -231,12 +240,12 @@ export function mountPreloader(onDone) {
     <div class="pl-corner pl-tr">${(location.pathname.split('/').pop() || meta.file)}</div>
     <div class="pl-word">${wordHTML}</div>
     <div class="pl-corner pl-bl">
-      <p>${BRAND} CREATIVE STUDIO</p>
+      <p>${BRAND} WEB STUDIO</p>
       <p>${meta.name}</p>
       <p>${meta.sub}</p>
     </div>
     <div class="pl-corner pl-br">
-      <p>Digital / Motion / Interface</p>
+      <p>Websites / Search / Conversion</p>
       <p>2026</p>
     </div>`;
   document.body.appendChild(pl);
@@ -306,7 +315,7 @@ export function mountTransitions(reinit) {
     navigating = true;
     const from = (PAGES[pageKey()] || PAGES.home).name.toLowerCase();
     const toKey = keyForHref(href);
-    caption.textContent = `Shared page-transition layer for the ${from} page and the ${PAGES[toKey].name.toLowerCase()} page.`;
+    caption.textContent = `${BRAND} · ${PAGES[toKey].name}`;
 
     layer.classList.add('is-open');
     layer.style.visibility = 'visible';
