@@ -1,0 +1,101 @@
+/* Nudot-exact home: footer — mirrors site-footer + footer-parallax-section */
+/* this page brings its own footer: hide the chrome one until js/nd-footer.js removes it */
+body:has([data-nd="footer"]) .site-footer { display: none; }
+.nd-footer {
+  --ndr: clamp(13px, calc(12.4px + 0.2vw), 16px);
+  --nd-text-xs: clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr)));
+  position: relative; overflow: visible;
+  background: #000; color: #fff; padding: 0;
+  font-family: var(--nd-sans);
+}
+.nd-footer a { color: #fff; text-decoration: none; }
+.nd-footer-top { position: relative; z-index: 5; padding: 3vw 2.5vw; background: #000; }
+
+.nd-footer-line { height: 1px; background: #222; transform-origin: left center; margin-bottom: 18px; }
+.nd-footer-info {
+  display: flex; justify-content: space-between;
+  padding-top: 30px; margin-bottom: 40px;
+  font-size: var(--nd-text-xs); letter-spacing: 0.12em; line-height: 1.4;
+  text-transform: uppercase; color: #fff;
+}
+.nd-footer-clip { display: block; overflow: hidden; }
+span.nd-footer-clip { display: inline-block; vertical-align: bottom; }
+.nd-footer-info .nd-footer-clip > span { display: inline-block; }
+
+.nd-footer-main { display: grid; grid-template-columns: 1.4fr 1fr; }
+.nd-footer-desc {
+  margin: 0 0 32px; max-width: 450px;
+  font-size: var(--nd-text-xs); letter-spacing: 0.03em; line-height: 1.7; color: #888;
+}
+.nd-footer-email {
+  display: block; margin-bottom: 4px;
+  font-size: clamp(20px, 3.5vw, 50px); font-weight: 400; line-height: normal;
+  transition: opacity .2s;
+}
+.nd-footer-email:hover { opacity: .6; }
+.nd-footer-addr { display: inline-block; margin-top: 8px; font-size: 14px; color: #888; }
+
+.nd-footer-nav { display: flex; gap: 28px; margin-top: 38px; }
+.nd-footer-nav a {
+  display: inline-block;
+  font-size: var(--nd-text-xs); letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase;
+  transition: opacity .2s;
+}
+.nd-footer-nav a:hover { opacity: .5; }
+
+.nd-footer-right { display: flex; flex-direction: column; align-items: flex-end; justify-content: flex-start; }
+.nd-footer-thumb { position: relative; width: 100%; max-width: 340px; aspect-ratio: 16 / 9; overflow: hidden; }
+.nd-footer-thumb video { width: 100%; height: 100%; object-fit: cover; display: block; }
+.nd-footer-cover {
+  position: absolute; inset: 0; z-index: 2; background: #0a0a0a;
+  pointer-events: none; transform-origin: right center; transform: scaleX(0);
+}
+
+/* big © straddling the black block and the plate */
+.nd-footer-bridge {
+  position: absolute; bottom: 0; right: 6%; z-index: 20;
+  width: clamp(90px, 10vw, 148px); height: clamp(90px, 10vw, 148px);
+  display: flex; align-items: center; justify-content: center;
+  transform: translateY(50%);
+}
+.nd-footer-bridge span {
+  font-family: var(--nd-display); font-weight: 600; color: #fff;
+  font-size: clamp(calc(6 * var(--ndr)), 12vw, calc(11.25 * var(--ndr))); line-height: 1;
+}
+
+.nd-footer-plate { position: relative; z-index: 1; width: 100%; height: 50vh; overflow: hidden; }
+/* the plate image is viewport-wide and pinned to the viewport bottom (JS scrubs it; this is the end state) */
+.nd-footer-plate-bg {
+  position: absolute; left: 0; bottom: 0; width: 100%; aspect-ratio: 1920 / 822;
+  background: url("../../assets/img/metal.webp?v=2") center bottom / contain no-repeat;
+  mix-blend-mode: luminosity; filter: brightness(0.78); will-change: transform;
+}
+.nd-footer-plate-word {
+  position: absolute; left: 2.8vw; bottom: 2.6vw;
+  font-family: var(--nd-display); font-weight: 400; font-size: 13.4vw; line-height: .8;
+  letter-spacing: 0.01em; text-transform: uppercase; white-space: nowrap;
+  /* debossed outline: shade on the upper-left edge, light on the lower-right */
+  color: rgba(0, 0, 0, 0.04);
+  -webkit-text-stroke: 2px rgba(60, 60, 60, 0.32);
+  text-shadow: 2px 2px 1px rgba(255, 255, 255, 0.55), -1px -1px 1px rgba(0, 0, 0, 0.35);
+}
+.nd-footer-plate-copy {
+  position: absolute; top: 30px; left: 40px; z-index: 3;
+  color: rgba(255, 255, 255, 0.65);
+  font-size: 12px; letter-spacing: 0.06em; line-height: 1.7; pointer-events: none;
+}
+
+@media (max-width: 1440px) { .nd-footer-plate { height: 300px; } }
+@media (max-width: 1024px) {
+  .nd-footer-bridge, .nd-footer-plate { display: none !important; }
+}
+@media (max-width: 768px) {
+  .nd-footer-top { padding: 1.5rem; line-height: normal; }
+  .nd-footer-info { display: none; }
+  .nd-footer-main { grid-template-columns: 1fr; }
+  .nd-footer-right { align-items: flex-start; margin-top: 40px; }
+  .nd-footer-thumb { width: auto; max-width: none; }
+  .nd-footer-nav { gap: 16px; margin-top: 24px; flex-wrap: wrap; }
+  .nd-footer-nav a { font-size: 11px; letter-spacing: 1.5px; }
+  .nd-footer-email { word-break: break-all; }
+}

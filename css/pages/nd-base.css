@@ -1,0 +1,20 @@
+/* Nudot-exact home: shared tokens (fonts match the reference) */
+.nd {
+  --nd-sans: "DM Sans", "Helvetica Neue", Arial, sans-serif;
+  --nd-display: "Zalando Sans SemiExpanded", "DM Sans", sans-serif;
+  --nd-dot: "Bitcount Grid Single", monospace;
+  background: #000; color: #fff; font-family: var(--nd-sans);
+}
+
+/* header: like the reference, only the centre logo shows over the hero; the full pill
+   (mail + burger + bar) slides out from it once the page passes 300px */
+body.nd-top .site-header .h-pill { background: transparent; border-color: transparent; backdrop-filter: none; }
+body.nd-top .site-header .h-mail { transform: translateX(210px) scale(0.5); opacity: 0; pointer-events: none; }
+body.nd-top .site-header .h-burger { transform: translateX(-210px) scale(0.5); opacity: 0; pointer-events: none; }
+@media (max-width: 767px) {
+  body.nd-top .site-header .h-mail { transform: translateX(38vw) scale(0.5); }
+  body.nd-top .site-header .h-burger { transform: translateX(-38vw) scale(0.5); }
+}
+
+/* reference keeps the scroll pill on screen; no hide-on-scroll-down on this page */
+body[data-page="ndhome"] .site-header.is-hidden { transform: translateX(-50%); }

@@ -18,6 +18,7 @@ const pageInits = {
   contact: () => import('./page-contact.js').then((m) => m.init()),
   blog: () => import('./page-blog.js').then((m) => m.init()),
   article: () => import('./page-article.js').then((m) => m.init()),
+  ndhome: () => import('./nd-home.js').then((m) => m.init()),
 };
 
 function initPage() {
@@ -33,6 +34,7 @@ function initPage() {
   const fn = pageInits[key];
   const page = fn ? fn().catch((e) => console.error('page init failed', e)) : Promise.resolve();
   // NUDOT brief blocks + global additions (js/nx-*.js), layered after the approved init
+  // ndhome = Nudot-exact rebuild: owns its own sections, no seams layer
   const nx = import('./nx-index.js').then((m) => m.init()).catch((e) => console.error('nx init failed', e));
   // seams: section dissolves + ground plane, mounted once every pin exists
   if (key === 'home') {
