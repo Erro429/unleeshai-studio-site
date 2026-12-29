@@ -317,6 +317,14 @@ export function mountTransitions(reinit) {
   });
 
   window.addEventListener('popstate', () => location.reload());
+  // a page restored from the back/forward cache keeps the curtain as it was when we left (e.g. after the full-load fallback)
+  window.addEventListener('pageshow', (e) => {
+    if (!e.persisted) return;
+    navigating = false;
+    layer.classList.remove('is-open');
+    gsap.set(layer, { clipPath: 'inset(100% 0 0 0)' });
+    layer.style.visibility = 'hidden';
+  });
 
   async function navigate(href) {
     navigating = true;
@@ -339,6 +347,7 @@ export function mountTransitions(reinit) {
 
       // the target page's own stylesheets must be in place before its main is shown
       await loadStylesheets(doc);
+      await loadScripts(doc);   // e.g. three.js, which only the home page links
 
       ScrollTrigger.getAll().forEach((st) => st.kill());
       document.querySelector('.site-footer')?.remove();
@@ -378,6 +387,22 @@ function loadStylesheets(doc) {
     el.onload = el.onerror = resolve;
     document.head.appendChild(el);
   })));
+}
+
+/* load, in order, any classic script the fetched document links that this one does not have yet */
+async function loadScripts(doc) {
+  const have = new Set([...document.querySelectorAll('script[src]')].map((s) => s.getAttribute('src')));
+  for (const s of doc.querySelectorAll('script[src]:not([type="module"])')) {
+    const src = s.getAttribute('src');
+    if (have.has(src)) continue;
+    await new Promise((resolve, reject) => {
+      const el = document.createElement('script');
+      el.src = src;
+      el.onload = resolve;
+      el.onerror = () => reject(new Error('script failed: ' + src)); // navigate() falls back to a full page load
+      document.head.appendChild(el);
+    });
+  }
 }
 
 /* helper for pages: mount everything shared */
