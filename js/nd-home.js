@@ -1,5 +1,5 @@
 /* UNLEESH — Nudot-exact home: mounts every section module that exists. */
-const SECTIONS = ['hero', 'tunnel', 'stm', 'ring', 'archive', 'footer'];
+const SECTIONS = ['hero', 'tunnel', 'stm', 'ring', 'live', 'archive', 'guide', 'footer'];
 
 const HEADER_REVEAL_Y = 300; // reference: #nav swaps to #nav_scroll past 300px
 
