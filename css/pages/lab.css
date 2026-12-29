@@ -89,3 +89,9 @@
   .lab-grid { grid-template-columns: 1fr; }
   .lightbox .lb-cap { display: none; }
 }
+
+/* phones: bigger tap targets */
+@media (max-width: 767px) {
+  .lab-filters button { min-height: 28px; }
+  .lab-card .lc-view { padding-block: 6px; margin-top: -2px; margin-bottom: -6px; }
+}

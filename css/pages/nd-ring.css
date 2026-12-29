@@ -85,6 +85,9 @@
   will-change: opacity;
 }
 
+/* the copy layer ignores taps so the canvas can be dragged, but the service tags are real links */
+.nd-ring-service-tags a { pointer-events: auto; }
+
 .nd-ring-main {
   position: relative;
   width: min(100%, 1400px);
@@ -260,4 +263,10 @@
 @media (prefers-reduced-motion: reduce) {
   .nd-ring-reveal-inner { transform: none !important; transition: none; }
   .nd-ring-center-video-box { clip-path: none; transition: none; }
+}
+
+/* phones: the service tag links grow their tap area upward only, so the hidden reveal text cannot peek */
+@media (max-width: 767px) {
+  .nd-ring-reveal-wrap:has(a) { padding-top: 12px; margin-top: -12px; }
+  .nd-ring-reveal-inner > a { display: inline-block; padding-top: 12px; margin-top: -12px; }
 }

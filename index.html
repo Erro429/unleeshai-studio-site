@@ -218,6 +218,25 @@
   <link rel="stylesheet" href="css/pages/nd-ring.css">
   <link rel="stylesheet" href="css/pages/nd-archive.css">
   <link rel="stylesheet" href="css/pages/nd-footer.css">
+  <!-- fetch the whole module graph at once instead of one import round trip at a time -->
+  <link rel="modulepreload" href="js/main.js">
+  <link rel="modulepreload" href="js/core.js">
+  <link rel="modulepreload" href="js/chrome.js">
+  <link rel="modulepreload" href="js/marquee.js">
+  <link rel="modulepreload" href="js/icons.js">
+  <link rel="modulepreload" href="js/nd-home.js">
+  <link rel="modulepreload" href="js/nx-index.js">
+  <link rel="modulepreload" href="js/nd-hero.js">
+  <link rel="modulepreload" href="js/nd-tunnel.js">
+  <link rel="modulepreload" href="js/nd-stm.js">
+  <link rel="modulepreload" href="js/nd-ring.js">
+  <link rel="modulepreload" href="js/nd-archive.js">
+  <link rel="modulepreload" href="js/nd-footer.js">
+  <link rel="modulepreload" href="js/nx-chrome.js">
+  <link rel="modulepreload" href="js/nx-marquee.js">
+  <link rel="modulepreload" href="js/nx-sectors.js">
+  <link rel="modulepreload" href="js/nx-archive.js">
+  <link rel="modulepreload" href="js/nx-tunnel.js">
 </head>
 <body data-page="ndhome">
 
@@ -322,8 +341,8 @@
     </div>
 
     <div class="nd-hero-slides" hidden>
-      <div data-video="assets/video/V01.mp4?v=2" data-title="Brand Core"></div>
-      <div data-video="assets/video/V40V.mp4?v=2" data-thumb="assets/img/V40M.webp?v=2" data-title="Lumen Skincare"></div>
+      <div data-video="assets/video/V01.mp4?v=2" data-video-m="assets/video/V01-m.mp4" data-title="Brand Core"></div>
+      <div data-video="assets/video/V40V.mp4?v=2" data-video-m="assets/video/V40V-m.mp4" data-thumb="assets/img/V40M.webp?v=2" data-title="Lumen Skincare"></div>
       <div data-image="assets/img/V42.webp?v=2" data-thumb="assets/img/V42M.webp?v=2" data-title="Wilder Camp"></div>
       <div data-image="assets/img/V45.webp?v=2" data-title="Pull Noodle Bar"></div>
       <div data-image="assets/img/V46M.webp?v=2" data-title="Axiom Precision"></div>
@@ -432,7 +451,7 @@
 
   <div class="nd-tunnel-mcube">
     <div class="nd-tunnel-mcube-bg" aria-hidden="true">
-      <video muted loop playsinline preload="none" disableremoteplayback data-src="assets/video/V50F.mp4"></video>
+      <video muted loop playsinline preload="none" disableremoteplayback data-src="assets/video/V50F-m.mp4"></video>
     </div>
     <div class="nd-tunnel-mcube-title">
       <p class="nd-tunnel-mcube-eye">( A web studio that cares what happens after launch )</p>
@@ -440,7 +459,7 @@
     </div>
     <div class="nd-tunnel-mcube-scene" aria-hidden="true">
       <div class="nd-tunnel-mcube-cube">
-        <div class="nd-tunnel-mface nd-tunnel-front"><video muted loop playsinline preload="none" disableremoteplayback poster="assets/img/V40M.webp" data-src="assets/video/V40V.mp4"></video></div>
+        <div class="nd-tunnel-mface nd-tunnel-front"><video muted loop playsinline preload="none" disableremoteplayback poster="assets/img/V40M.webp" data-src="assets/video/V40V-m.mp4"></video></div>
         <div class="nd-tunnel-mface nd-tunnel-right"><img src="assets/img/V45M.webp" alt="" loading="lazy" decoding="async"></div>
         <div class="nd-tunnel-mface nd-tunnel-back"><img src="assets/img/V46M.webp" alt="" loading="lazy" decoding="async"></div>
         <div class="nd-tunnel-mface nd-tunnel-left"><img src="assets/img/V41M.webp" alt="" loading="lazy" decoding="async"></div>
@@ -622,7 +641,7 @@
             <div class="nd-ring-center-divider">
               <div class="nd-ring-center-video-box">
                 <video autoplay loop muted playsinline preload="none" disableRemotePlayback aria-hidden="true"
-                  data-src="assets/video/V01.mp4"></video>
+                  data-src="assets/video/V01.mp4" data-src-m="assets/video/V01-m.mp4"></video>
               </div>
               <div class="nd-ring-service-label nd-ring-reveal-wrap nd-ring-text1vw">
                 <p class="nd-ring-reveal-inner">What we do, in plain words</p>

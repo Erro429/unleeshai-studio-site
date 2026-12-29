@@ -97,3 +97,8 @@
   .ar-top .chip { order: 3; }
   .ar-h1 { font-size: clamp(30px, 9vw, 56px); }
 }
+
+/* phones: bigger tap targets */
+@media (max-width: 767px) {
+  .ar-back, .ar-aside-next { padding-block: 6px; margin-block: -6px; }
+}

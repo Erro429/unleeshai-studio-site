@@ -263,7 +263,7 @@ function startVideoWhenNear(root) {
   new IntersectionObserver(([entry], obs) => {
     if (!entry.isIntersecting) return;
     obs.disconnect();
-    video.src = video.dataset.src;
+    video.src = (matchMedia('(max-width: 767px)').matches && video.dataset.srcM) || video.dataset.src; // phones get the small encode
     video.play().catch(() => {}); // autoplay can be refused; the box then shows the first frame
   }, { rootMargin: '1200px 0px' }).observe(root);
 }
@@ -294,12 +294,16 @@ export async function init(root) {
   if (!tunnel) return;
   if (reduced) Object.assign(tunnel.params, { reveal: 1, enter: 1, speed: 0 });
 
-  // textures load in the background so the page mount is not blocked
-  Promise.all(STILLS.map(loadStill)).then((list) => {
-    const textures = list.filter(Boolean);
-    if (!textures.length) return;
-    tunnel.build(textures);
-    if (reduced) tunnel.frame();
-    else tunnel.renderWhenNear(root);
-  });
+  // textures load only once the ring is near, so they do not compete with the hero
+  new IntersectionObserver(([entry], io) => {
+    if (!entry.isIntersecting) return;
+    io.disconnect();
+    Promise.all(STILLS.map(loadStill)).then((list) => {
+      const textures = list.filter(Boolean);
+      if (!textures.length) return;
+      tunnel.build(textures);
+      if (reduced) tunnel.frame();
+      else tunnel.renderWhenNear(root);
+    });
+  }, { rootMargin: '1500px 0px' }).observe(root);
 }

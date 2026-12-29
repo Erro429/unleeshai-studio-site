@@ -227,7 +227,7 @@ export function init(root) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const stageEl = root.querySelector('.nd-hero-stage');
   const slides = [...root.querySelectorAll('.nd-hero-slides > div')].map((el) => ({
-    url: el.dataset.video || el.dataset.image,
+    url: (mobile && el.dataset.videoM) || el.dataset.video || el.dataset.image, // phones get the small encodes
     thumb: el.dataset.thumb || el.dataset.image || '',
     title: el.dataset.title,
   }));

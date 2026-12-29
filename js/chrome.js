@@ -175,7 +175,7 @@ export function mountFooter() {
   const footer = document.createElement('footer');
   footer.className = 'site-footer';
   footer.innerHTML = `
-    <video class="f-video" src="assets/video/V34.mp4?v=2" autoplay muted loop playsinline></video>
+    <video class="f-video" data-src="assets/video/V34.mp4?v=2" muted loop playsinline preload="none"></video>
     <div class="f-inner">
       ${isHome ? `
       <div class="f-meta">
@@ -207,6 +207,13 @@ export function mountFooter() {
       <span class="fp-word" aria-hidden="true">${BRAND}<i class="dot"></i></span>
     </div>`;
   document.querySelector('main').after(footer);
+  const fv = footer.querySelector('.f-video');
+  new IntersectionObserver(([entry], io) => {
+    if (!entry.isIntersecting) return;
+    io.disconnect();
+    fv.src = fv.dataset.src;
+    fv.play().catch(() => {}); // autoplay can be refused; the footer still reads without it
+  }, { rootMargin: '1200px 0px' }).observe(footer);
 }
 
 /* ---------------- back to top ---------------- */
@@ -230,7 +237,7 @@ export function mountPreloader(onDone) {
   // the second E (index 4) becomes the video letter
   const wordHTML = letters.map((ch, i) =>
     i === 4
-      ? `<span class="pl-letter is-video"><video src="assets/video/V01.mp4?v=2" autoplay muted loop playsinline></video></span>`
+      ? `<span class="pl-letter is-video"><video src="${matchMedia('(max-width: 767px)').matches ? 'assets/video/V01-m.mp4' : 'assets/video/V01.mp4?v=2'}" autoplay muted loop playsinline></video></span>`
       : `<span class="pl-letter"><span>${ch}</span></span>`
   ).join('');
 

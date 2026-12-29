@@ -136,12 +136,15 @@ function initMenuPreviews() {
   items.forEach((li, i) => {
     const [a, b] = MENU_PREVIEWS[i % MENU_PREVIEWS.length];
     li.insertAdjacentHTML('beforeend',
-      `<span class="nx-mp nx-mp-a" aria-hidden="true"><img src="assets/img/${a}.webp?v=2" alt=""></span>
-       <span class="nx-mp nx-mp-b" aria-hidden="true"><img src="assets/img/${b}.webp?v=2" alt=""></span>`);
+      `<span class="nx-mp nx-mp-a" aria-hidden="true"><img data-src="assets/img/${a}.webp?v=2" alt=""></span>
+       <span class="nx-mp nx-mp-b" aria-hidden="true"><img data-src="assets/img/${b}.webp?v=2" alt=""></span>`);
     li.addEventListener('mouseenter', () => {
       items.forEach((o) => o.classList.toggle('is-previewed', o === li));
     });
   });
+  document.querySelector('.h-burger')?.addEventListener('click', () => {
+    nav.querySelectorAll('img[data-src]').forEach((img) => { img.src = img.dataset.src; img.removeAttribute('data-src'); });
+  }, { once: true });
   const rest = () => items.forEach((o, i) => o.classList.toggle('is-previewed', i === 0));
   nav.addEventListener('mouseleave', rest);
   rest();

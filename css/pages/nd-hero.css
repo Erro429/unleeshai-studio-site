@@ -298,7 +298,20 @@
   .nd-hero { height: 90vh; }
   .nd-hero-stage { position: absolute; height: 100%; cursor: auto; }
   .nd-hero-top { padding-top: 90px; }
-  .nd-hero-head, .nd-hero-gridsec, .nd-hero-cv-row { display: none; }
+  .nd-hero-gridsec, .nd-hero-cv-row { display: none; }
+  /* the headline stays on phones, one line, without the tag */
+  .nd-hero-head { margin-bottom: 20px; }
+  .nd-hero-huge { font-size: 11vw; }
+  .nd-hero-tag { display: none; }
+  /* tap targets: the service lists do not animate on phones, so they can unclip */
+  .nd-hero-svc li { overflow: visible; }
+  .nd-hero-svc a { padding-block: 6px; }
+  .nd-hero-svc:not(.nd-hero-svc-en) li { line-height: 24px; } /* 24px pitch, so stacked links do not share tap space */
+  /* the foot links do animate in, so their mask grows upward only (the hidden text sits below) */
+  .nd-hero-fcol { padding-top: 13px; margin-top: -13px; }
+  .nd-hero-fcol a { min-width: 24px; padding-top: 13px; margin-top: -13px; }
+  .nd-hero-flinks a { padding-top: 8px; margin-top: 0; margin-bottom: 0; } /* stacked: grow each link in place so neighbours do not overlap */
+  .nd-hero-nav { width: 28px; height: 28px; margin: -7px -4px; }
   .nd-hero-svc li { white-space: nowrap; }
   .nd-hero-foot { align-items: start; }
   .nd-hero-foot .nd-hero-fcol:nth-child(1) { display: none; }

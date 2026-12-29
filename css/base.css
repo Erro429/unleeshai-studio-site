@@ -313,6 +313,14 @@ body:not(.chrome-ready) main { visibility: hidden; }
   .f-social { margin-top: 24px; }
 }
 
+/* phones: small links get a hit area of 24px+ without moving the layout */
+@media (max-width: 767px) {
+  .roll, .in-cta-row a, .f-social a, .cf-social a { padding-block: 7px; margin-block: -7px; }
+  /* the hover roll has no use on touch, and the padding above would show its second line */
+  .roll .roll-inner span + span { display: none; }
+  .roll:hover .roll-inner, a:hover > .roll .roll-inner, .roll-parent:hover .roll .roll-inner { transform: none; }
+}
+
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
 }
