@@ -56,11 +56,21 @@ function makeWave(stage, reduced) {
       right.forEach((t, i) => { rqx[i](-waveX(i, p, ranges.r)); if (changed) t.classList.toggle('is-focused', i === focused); });
       if (changed) {
         const src = left[focused].dataset.image;
-        if (src && !thumb.src.endsWith(src)) thumb.src = src;
+        if (src && !thumb.src.endsWith(src)) swapThumb(thumb, src, reduced);
         lastFocused = focused;
       }
     },
   };
+}
+
+/* the centre image opens from its middle line, like a shutter, each time the focused word changes */
+function swapThumb(thumb, src, reduced) {
+  thumb.src = src;
+  if (reduced) return;
+  const open = () => gsap.fromTo(thumb,
+    { clipPath: 'inset(48% 0% 48% 0%)', scale: 1.12 },
+    { clipPath: 'inset(0% 0% 0% 0%)', scale: 1, duration: 0.7, ease: 'power4.out', overwrite: true });
+  thumb.decode().then(open, open); // decode first so the shutter never opens on an empty frame
 }
 
 /* ---------- velocity marquee: 1px/frame drift plus Lenis velocity, reverses on scroll-up ---------- */
