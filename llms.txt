@@ -35,8 +35,11 @@
 ## Live websites built by the studio
 
 - [Florida Land Brand Site](https://goldenrp.land/): Real Estate · Land Sales. The full brand site for an owner-financed land company: parcel listings, a how-it-works flow, buyer guides, a blog, an FAQ and a VIP lead form, built on Next.js with a live content database.
+- [Land Marketplace](https://florida.land/): Real Estate · Marketplace. A Florida land marketplace with soil, flood zone, zoning and county record checks on each parcel, a parcel map, county pages, seller listings and a directory of septic, well, survey and clearing pros.
+- [Commercial Real Estate Site](https://thelistorlando.com/): Commercial Real Estate. The site for an Orlando commercial real estate firm: services for buyers, sellers, tenants and investors, a property inventory, published market reports, asset guides, market tools and an AI assistant that answers visitor questions.
 - [Search Landing Page](https://goldenrpland.com/florida-land/): Real Estate · SEO. A long-form landing page written to rank for owner-financed land searches: a bank-versus-owner comparison, the payment numbers set out plainly, an FAQ and a free land guide download.
 - [Conversion Landing Page](https://goldenrpland.com/owner-financed-land-florida/): Real Estate · Lead Gen. A fast single-offer page built to convert: one clear promise, trust badges, a quick-facts panel and a 30-second land credit claim form above the fold.
+- [Free Report Landing Page](https://goldenrp.land/ground-truth/): Real Estate · Lead Magnet. A story-led landing page that sets out what a buyer's county allows, what the land really costs and what to check before signing, then trades a four-question quiz for a free report.
 
 ## Concept case studies
 

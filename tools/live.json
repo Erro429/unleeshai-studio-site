@@ -6,7 +6,40 @@
     "title": "Florida Land Brand Site",
     "sector": "Real Estate · Land Sales",
     "desc": "The full brand site for an owner-financed land company: parcel listings, a how-it-works flow, buyer guides, a blog, an FAQ and a VIP lead form, built on Next.js with a live content database.",
-    "built": ["Brand site", "Property listings", "Lead capture", "Blog + SEO"]
+    "built": [
+      "Brand site",
+      "Property listings",
+      "Lead capture",
+      "Blog + SEO"
+    ]
+  },
+  {
+    "slug": "dirtwise",
+    "url": "https://florida.land/",
+    "host": "florida.land",
+    "title": "Land Marketplace",
+    "sector": "Real Estate · Marketplace",
+    "desc": "A Florida land marketplace with soil, flood zone, zoning and county record checks on each parcel, a parcel map, county pages, seller listings and a directory of septic, well, survey and clearing pros.",
+    "built": [
+      "Marketplace",
+      "Parcel map",
+      "Pro directory",
+      "SEO + FAQ"
+    ]
+  },
+  {
+    "slug": "thelist",
+    "url": "https://thelistorlando.com/",
+    "host": "thelistorlando.com",
+    "title": "Commercial Real Estate Site",
+    "sector": "Commercial Real Estate",
+    "desc": "The site for an Orlando commercial real estate firm: services for buyers, sellers, tenants and investors, a property inventory, published market reports, asset guides, market tools and an AI assistant that answers visitor questions.",
+    "built": [
+      "Brand site",
+      "Market reports",
+      "Property inventory",
+      "AI assistant"
+    ]
   },
   {
     "slug": "florida-land",
@@ -15,7 +48,12 @@
     "title": "Search Landing Page",
     "sector": "Real Estate · SEO",
     "desc": "A long-form landing page written to rank for owner-financed land searches: a bank-versus-owner comparison, the payment numbers set out plainly, an FAQ and a free land guide download.",
-    "built": ["Landing page", "SEO copy", "Lead magnet", "FAQ schema"]
+    "built": [
+      "Landing page",
+      "SEO copy",
+      "Lead magnet",
+      "FAQ schema"
+    ]
   },
   {
     "slug": "owner-financed",
@@ -24,6 +62,25 @@
     "title": "Conversion Landing Page",
     "sector": "Real Estate · Lead Gen",
     "desc": "A fast single-offer page built to convert: one clear promise, trust badges, a quick-facts panel and a 30-second land credit claim form above the fold.",
-    "built": ["Landing page", "Conversion design", "Lead form", "Speed"]
+    "built": [
+      "Landing page",
+      "Conversion design",
+      "Lead form",
+      "Speed"
+    ]
+  },
+  {
+    "slug": "ground-truth",
+    "url": "https://goldenrp.land/ground-truth/",
+    "host": "goldenrp.land/ground-truth",
+    "title": "Free Report Landing Page",
+    "sector": "Real Estate · Lead Magnet",
+    "desc": "A story-led landing page that sets out what a buyer's county allows, what the land really costs and what to check before signing, then trades a four-question quiz for a free report.",
+    "built": [
+      "Landing page",
+      "Quiz funnel",
+      "Lead magnet",
+      "Buyer FAQ"
+    ]
   }
 ]
