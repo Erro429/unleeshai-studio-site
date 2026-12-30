@@ -892,7 +892,7 @@ Yes. Builders such as Wix let you build on a free plan, but the site sits on the
 
 Is a $499 website any good?
 
-It depends on what the $499 buys. At KORVANE it buys five custom, hand-coded pages, built for phones first, with the search basics in place and the code and domain in your name. The price is low because the build takes days instead of weeks, and you can open six live client builds to check the work.
+It depends on what the $499 buys. At KORVANE it buys five custom, hand-coded pages, built for phones first, with the search basics in place and the code and domain in your name. The price is low because the build takes days instead of weeks, and you can open the live client builds to check the work.
 
 Is there a monthly fee to have a website?
 
