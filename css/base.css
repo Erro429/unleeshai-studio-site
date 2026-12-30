@@ -256,25 +256,21 @@ body[data-page="home"] .site-header:not(.is-solid) .h-burger {
   will-change: transform, opacity;
 }
 
-/* hover orb: an x-ray lens over links/buttons — inverts whatever is behind it */
+/* hover tag: a small white label beside the pointer over links/buttons (offset so it never covers them) */
 .cursor-orb {
   position: fixed; top: 0; left: 0;
-  width: 96px; height: 96px; margin: -48px 0 0 -48px;
-  border-radius: 50%;
-  background: transparent;
-  backdrop-filter: invert(1) grayscale(0.15) contrast(1.05);
-  -webkit-backdrop-filter: invert(1) grayscale(0.15) contrast(1.05);
-  border: 1px solid rgba(255, 255, 255, 0.35);
-  display: flex; align-items: center; justify-content: center;
+  margin: 16px 0 0 16px; padding: 7px 12px;
+  background: var(--white);
+  display: flex; align-items: center;
   pointer-events: none; z-index: 956;
   opacity: 0;
-  transition: opacity 0.25s var(--ease-out);
+  transition: opacity 0.2s var(--ease-out);
 }
 body.cursor-hot .cursor-orb { opacity: 1; }
 .trail-label {
   font-family: var(--f-mono); font-size: 10px; font-weight: 400;
   letter-spacing: 0.22em; text-transform: uppercase;
-  color: var(--white); mix-blend-mode: difference;
+  color: var(--bg);
   white-space: nowrap;
 }
 

@@ -196,7 +196,7 @@ export function initCursorDot() {
     gsap.fromTo(d, { opacity: 1 }, { opacity: 0, duration: 0.75, ease: 'power1.out', overwrite: true });
   });
 
-  // hover orb: only exists over interactive elements; expands to a pill when labeled
+  // hover tag: only shows over interactive elements, carrying the element's label
   const orb = document.createElement('div');
   orb.className = 'cursor-orb';
   const label = document.createElement('span');
