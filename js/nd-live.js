@@ -1,7 +1,6 @@
-/* Live client builds: a pinned sideways gallery on wide screens (phones swipe natively).
+/* Live client builds: a vertical grid of builds with scroll motion.
    Also exports the shared motion the guide section uses: fade-ups, masked title lines, scrambled labels. */
 const reduced = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
-const WIDE = '(min-width: 1025px)';
 
 export function reveal(root) {
   if (reduced() || !('IntersectionObserver' in window)) return;
@@ -41,32 +40,26 @@ function labels(root) {
   });
 }
 
+/* each build wipes up into view; while it passes, the screenshot settles and the phone rises against it.
+   On two columns the right column also drifts slower than the page, so the grid has depth. */
 function gallery(root) {
-  const track = root.querySelector('.nd-live-track');
-  const bar = root.querySelector('.nd-live-progress span');
-  const mm = gsap.matchMedia();
-  mm.add(WIDE, () => {
-    root.classList.add('is-pinned');
-    const dist = () => Math.max(0, track.scrollWidth - innerWidth);
-    const move = gsap.to(track, {
-      x: () => -dist(), ease: 'none',
-      scrollTrigger: {
-        trigger: root, pin: true, start: 'top top',
-        end: () => `+=${dist()}`, scrub: 1, invalidateOnRefresh: true, anticipatePin: 1,
-        onUpdate: (st) => bar && gsap.set(bar, { scaleX: st.progress }),
-      },
-    });
-    // the phone in each slide drifts against the frame, so every slide has depth as it passes
-    track.querySelectorAll('.nd-live-phone').forEach((ph) => {
-      gsap.fromTo(ph, { yPercent: 22 }, { yPercent: -14, ease: 'none',
-        scrollTrigger: { trigger: ph.closest('.nd-live-card'), containerAnimation: move, start: 'left right', end: 'right left', scrub: true } });
-    });
-    track.querySelectorAll('.nd-live-frame img').forEach((img) => {
-      gsap.fromTo(img, { scale: 1.12 }, { scale: 1, ease: 'none',
-        scrollTrigger: { trigger: img.closest('.nd-live-card'), containerAnimation: move, start: 'left right', end: 'center center', scrub: true } });
-    });
-    return () => root.classList.remove('is-pinned');
+  root.querySelectorAll('.nd-live-card:not(.nd-live-end)').forEach((card) => {
+    const frame = card.querySelector('.nd-live-frame');
+    const pass = { trigger: card, start: 'top bottom', end: 'bottom top', scrub: true };
+    gsap.fromTo(frame, { clipPath: 'inset(100% 0% 0% 0%)' }, { clipPath: 'inset(0% 0% 0% 0%)', duration: 1.3, ease: 'expo.out',
+      scrollTrigger: { trigger: card, start: 'top 85%', once: true } });
+    gsap.from(card.querySelector('.nd-live-meta'), { y: 24, opacity: 0, duration: 1, ease: 'expo.out', delay: 0.25,
+      scrollTrigger: { trigger: card, start: 'top 85%', once: true } });
+    gsap.fromTo(frame.querySelector('img'), { scale: 1.18 }, { scale: 1, ease: 'none', scrollTrigger: pass });
+    gsap.fromTo(card.querySelector('.nd-live-phone'), { yPercent: 35 }, { yPercent: -20, ease: 'none', scrollTrigger: pass });
   });
+  gsap.matchMedia().add('(min-width: 768px)', () => {
+    root.querySelectorAll('.nd-live-card:nth-child(even):not(.nd-live-end)').forEach((card) => {
+      gsap.fromTo(card, { y: 80 }, { y: -80, ease: 'none', scrollTrigger: { trigger: card, start: 'top bottom', end: 'bottom top', scrub: true } });
+    });
+  });
+  const end = root.querySelector('.nd-live-endbox');
+  if (end) gsap.from(end, { y: 60, opacity: 0, duration: 1.2, ease: 'expo.out', scrollTrigger: { trigger: end, start: 'top 88%', once: true } });
 }
 
 export function init(root) {
