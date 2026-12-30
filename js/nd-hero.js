@@ -1,5 +1,6 @@
 /* nd-hero: masthead reveal, WebGL slideshow (noise-warp + RGB-split shader), waveform strip, thumbs.
    Timings follow the reference: reveal timeline, 1.4s expo.inOut transitions, 5s auto-advance. */
+import { BRAND } from './chrome.js';
 
 const MOBILE = '(max-width: 767px)';
 const SLEEP_VH = 1.1;        // hero stops rendering once scrolled past 110vh
@@ -204,7 +205,7 @@ function buildReveal(root, mobile) {
   const huge = mobile ? [] : q('.nd-hero-huge .nd-hero-in');
   const tag = mobile ? [] : q('.nd-hero-tag .nd-hero-in');
   const svc = mobile ? [] : q('.nd-hero-svc .nd-hero-in');
-  const grid = mobile ? [] : q('.nd-hero-links .nd-hero-in, .nd-hero-chips .nd-hero-in');
+  const grid = mobile ? [] : q('.nd-hero-lead > *');
   const foot = q('.nd-hero-fcol .nd-hero-in');
   const ctrl = root.querySelector('.nd-hero-ctrl');
   const all = [...huge, ...tag, ...svc, ...grid, ...foot];
@@ -227,7 +228,7 @@ export function init(root) {
   const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
   const stageEl = root.querySelector('.nd-hero-stage');
   const slides = [...root.querySelectorAll('.nd-hero-slides > div')].map((el) => ({
-    url: (mobile && el.dataset.videoM) || el.dataset.video || el.dataset.image, // phones get the small encodes
+    url: (mobile && (el.dataset.videoM || el.dataset.imageM)) || el.dataset.video || el.dataset.image, // phones get the small encodes
     thumb: el.dataset.thumb || el.dataset.image || '',
     title: el.dataset.title,
   }));
@@ -254,7 +255,7 @@ export function init(root) {
     b.className = 'nd-hero-thumb';
     b.setAttribute('aria-label', `Show ${s.title}`);
     if (s.thumb) b.style.backgroundImage = `url("${s.thumb}")`;
-    else { b.classList.add('nd-hero-thumb-brand'); b.textContent = 'UNLEESH'; }
+    else { b.classList.add('nd-hero-thumb-brand'); b.textContent = BRAND; }
     thumbsEl.appendChild(b);
     return b;
   });
@@ -331,8 +332,6 @@ export function init(root) {
     t.addEventListener('click', () => { stage?.load(i); toTop(); goTo(i, i > current ? 1 : -1); });
     t.addEventListener('mouseenter', () => { hoverIdx = i; overThumbs = true; stage?.load(i); if (!busy) wave(i); });
   });
-  root.querySelector('.nd-hero-prev').addEventListener('click', () => { toTop(); step(-1); });
-  root.querySelector('.nd-hero-next').addEventListener('click', () => { toTop(); step(1); });
 
   // auto-advance every 5s once the intro is in and the first texture is ready (or 1.8s passed)
   let timer = null;

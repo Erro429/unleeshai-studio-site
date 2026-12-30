@@ -32,7 +32,7 @@ function initTeardown(form) {
     deliver('teardown', subject, fields).then((how) => {
       if (how === 'sent') {
         form.reset();
-        status.textContent = 'Got it. A real person replies within two working days.';
+        location.assign('thank-you.html');
       } else {
         status.innerHTML = '';
         status.append('Your email app should open with the request written. Send it and we take it from there. Nothing opened? ');

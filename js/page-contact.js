@@ -68,7 +68,6 @@ function initForm() {
     setErr(name, !name.value.trim()); ok = ok && !!name.value.trim();
     const emailOk = /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email.value);
     setErr(email, !emailOk); ok = ok && emailOk;
-    setErr(phone, !phone.value.trim()); ok = ok && !!phone.value.trim();
     setErr(details, !details.value.trim()); ok = ok && !!details.value.trim();
     const capOk = parseInt(captcha.value, 10) === capA + capB;
     setErr(captcha, !capOk); ok = ok && capOk;
@@ -102,7 +101,7 @@ function initForm() {
     deliver('contact', subject, fields).then((how) => {
       const wait = Math.max(0, 900 - (Date.now() - started));
       setTimeout(() => {
-        if (how === 'sent') modal.showReceived(clear);
+        if (how === 'sent') { clear(); location.assign('thank-you.html'); }
         else modal.showEmail(mailtoHref(subject, fields));   // fields stay filled in until the email is really sent
       }, wait);
     });

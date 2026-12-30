@@ -29,7 +29,7 @@ const ITEMS = [
   ['SMART SPEAKER MOTION DESIGN', 'motion', 'V66', 1, 'MAR 18, 2026'],
   ['AI DRONE GENERATION: SUPERTALL', 'motion', 'V67', 1, 'MAR 11, 2026'],
   ['DATA CENTRE DOLLY', 'motion', 'V68', 1, 'MAR 04, 2026'],
-  ['UNLEESH APPAREL VISUAL CONCEPT', 'motion', 'V69', 1, 'FEB 25, 2026'],
+  ['APPAREL VISUAL CONCEPT', 'motion', 'V69', 1, 'FEB 25, 2026'],
   ['DEVELOPER TOOLS GLASS CUBE', 'motion', 'V70', 1, 'FEB 18, 2026'],
   ['FLOATING CIRCUIT ISLAND CONCEPT', 'motion', 'V71', 1, 'FEB 11, 2026'],
   ['KEYBOARD & LIGHT MOTION VISUAL', 'motion', 'V72', 1, 'FEB 04, 2026'],

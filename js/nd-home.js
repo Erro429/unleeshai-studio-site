@@ -1,19 +1,7 @@
 /* UNLEESH — Nudot-exact home: mounts every section module that exists. */
-const SECTIONS = ['hero', 'tunnel', 'stm', 'ring', 'live', 'archive', 'guide', 'footer'];
-
-const HEADER_REVEAL_Y = 300; // reference: #nav swaps to #nav_scroll past 300px
+const SECTIONS = ['hero', 'tunnel', 'stm', 'ring', 'live', 'guide', 'archive', 'footer'];
 
 export async function init() {
-  document.body.classList.add('nd-top');
-  const headerSt = ScrollTrigger.create({
-    start: 0, end: 'max',
-    onUpdate: (self) => document.body.classList.toggle('nd-top', self.scroll() <= HEADER_REVEAL_Y),
-  });
-  // body outlives page transitions: drop the home-only header state when leaving
-  document.addEventListener('transition:leave', () => {
-    headerSt.kill();
-    document.body.classList.remove('nd-top');
-  }, { once: true });
   const present = SECTIONS
     .map((s) => ({ s, root: document.querySelector(`[data-nd="${s}"]`) }))
     .filter((x) => x.root);

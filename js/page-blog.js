@@ -28,7 +28,7 @@ function initSubscribe() {
     if (!ok) { input.focus(); return; }
     // POST to the endpoint in forms.js, or hand the request to the visitor's mail app
     const address = input.value.trim();
-    deliver('subscribe', 'Subscribe me to the UNLEESH Journal', { Email: address }).then((how) => {
+    deliver('subscribe', 'Subscribe me to the KORVANE Journal', { Email: address }).then((how) => {
       if (how === 'sent') input.value = '';
       toast.textContent = how === 'sent'
         ? 'Subscribed. The next entry comes to you first.'

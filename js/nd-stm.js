@@ -1,4 +1,4 @@
-/* nd-stm: scattered keyword labels and dotted U-N-L-E-E-S-H letters that scramble in as they
+/* nd-stm: scattered keyword labels and dotted brand letters that scramble in as they
    enter, Flip between two layout slots on a scrub, and the whole layer eases back on exit.
    Numbers follow the reference: scramble 1s (letters 2.5s, status lines instant),
    Flip scrub windows bottom-10% -> center -> top, exit scrub 0.35 over 'bottom bottom'..'bottom top'. */

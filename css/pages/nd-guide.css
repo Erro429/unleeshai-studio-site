@@ -61,3 +61,8 @@
   .nd-faq details p { font-size: 16px; }
 }
 .nd-td-title { font-size: clamp(32px, 1rem + 2.6vw, 72px); }
+
+/* Dec 30: no faded text, bigger FAQ answers */
+.nd-guide { --nd-x-dim: #fff; }
+.nd-faq details p { font-size: 19px; }
+@media (max-width: 767px) { .nd-faq details p { font-size: 17px; } }

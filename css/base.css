@@ -59,61 +59,33 @@ main { position: relative; }
   gap: var(--gap);
 }
 
-/* ---------- header: floating top-center pill ---------- */
+/* ---------- header: full-width bar, always on screen (logo home, plain links, Contact) ---------- */
 .site-header {
-  position: fixed;
-  top: 24px; left: 50%;
-  transform: translateX(-50%);
+  position: fixed; top: 0; left: 0; right: 0;
   z-index: 900;
-  transition: transform 0.4s var(--ease-out), opacity 0.4s var(--ease-out);
+  background: rgba(0, 0, 0, 0.88);
+  backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--line);
 }
-.site-header.is-hidden { transform: translateX(-50%) translateY(-140%); }
-.h-pill {
-  display: flex; align-items: center; justify-content: space-between;
-  width: min(500px, calc(100vw - 2 * var(--gutter)));
-  height: 60px; padding: 0 20px;
-  background: transparent;
-  border: 1px solid transparent;
-  border-radius: 14px;
-  transition: background 0.4s, border-color 0.4s, backdrop-filter 0.4s;
-}
-/* pill becomes a visible bar only once the page scrolls */
-.site-header.is-solid .h-pill {
-  background: rgba(10, 10, 10, 0.72);
-  border-color: var(--line);
-  backdrop-filter: blur(10px);
-}
-.h-mail { display: grid; place-items: center; width: 32px; height: 32px; color: var(--ink); }
-.h-mail svg { width: 22px; height: 22px; }
-.h-mail:hover, .h-burger:hover { color: var(--white); }
-
-/* on the home hero the side icons are born from the center logo:
-   collapsed onto it at the top of the page, sliding out once scroll begins */
-.h-mail, .h-burger {
-  transition: transform 0.7s var(--ease-out), opacity 0.35s var(--ease-out);
-  transition-delay: 0.05s;
-}
-body[data-page="home"] .site-header:not(.is-solid) .h-mail {
-  transform: translateX(210px) scale(0.5); opacity: 0; pointer-events: none;
-}
-body[data-page="home"] .site-header:not(.is-solid) .h-burger {
-  transform: translateX(-210px) scale(0.5); opacity: 0; pointer-events: none;
-}
-@media (max-width: 767px) {
-  body[data-page="home"] .site-header:not(.is-solid) .h-mail { transform: translateX(38vw) scale(0.5); }
-  body[data-page="home"] .site-header:not(.is-solid) .h-burger { transform: translateX(-38vw) scale(0.5); }
+.h-bar {
+  display: flex; align-items: center; gap: 32px;
+  height: 64px; padding: 0 var(--gutter);
 }
 .h-logo {
-  font-family: var(--f-display);
-  font-weight: 800;
-  font-stretch: 125%;
-  font-size: 24px;
-  letter-spacing: -0.02em;
-  color: var(--white);
-  line-height: 1;
+  font-family: var(--f-display); font-weight: 800; font-stretch: 125%;
+  font-size: 20px; letter-spacing: 0.04em; color: var(--white); line-height: 1;
+  margin-right: auto;
 }
-.h-logo .dot { display: inline-block; width: 0.32em; height: 0.32em; background: currentColor; border-radius: 50%; margin-left: 0.08em; }
-.h-burger { width: 40px; height: 40px; position: relative; display: grid; place-items: center; }
+.h-links { display: flex; gap: 28px; }
+.h-links a { font-size: 15px; color: var(--white); padding-block: 8px; }
+.h-links a:hover { text-decoration: underline; text-underline-offset: 6px; }
+.h-cta {
+  display: inline-flex; align-items: center; height: 40px; padding: 0 20px;
+  background: var(--white); color: var(--bg); font-size: 15px; font-weight: 600;
+  border: 1px solid var(--white); transition: background 0.2s, color 0.2s;
+}
+.h-cta:hover { background: transparent; color: var(--white); }
+.h-burger { display: none; width: 40px; height: 40px; position: relative; place-items: center; color: var(--white); }
 .h-burger span {
   position: absolute; width: 18px; height: 1.5px; background: var(--white);
   transition: transform 0.4s var(--ease-out);
@@ -122,6 +94,12 @@ body[data-page="home"] .site-header:not(.is-solid) .h-burger {
 .h-burger span:nth-child(2) { transform: translateY(3px); }
 .h-burger.is-open span:nth-child(1) { transform: rotate(45deg); }
 .h-burger.is-open span:nth-child(2) { transform: rotate(-45deg); }
+@media (max-width: 899px) {
+  .h-links { display: none; }
+  .h-burger { display: grid; }
+  .h-bar { gap: 12px; height: 60px; }
+  .h-cta { height: 36px; padding: 0 14px; font-size: 14px; }
+}
 
 /* ---------- footer ---------- */
 .site-footer {
@@ -304,7 +282,6 @@ body:not(.chrome-ready) main { visibility: hidden; }
 }
 
 @media (max-width: 767px) {
-  .site-header { height: 60px; }
   .f-contact, .f-social { grid-column: 1 / -1; }
   .f-social { margin-top: 24px; }
 }

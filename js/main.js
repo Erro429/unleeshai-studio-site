@@ -1,7 +1,7 @@
 /* UNLEESH — bootstrap: chrome + per-page init */
 import {
   initSmoothScroll, initReveals, initRolls, initCounters, initStatus,
-  initCursorDot, initHeaderHide, initBackTop, initScrollInd,
+  initCursorDot, initBackTop, initScrollInd,
   initProgressBar, initGrain, initMagnetic,
 } from './core.js';
 import { mountChrome, mountPreloader, mountTransitions, pageKey } from './chrome.js';
@@ -51,7 +51,6 @@ function initPage() {
 initSmoothScroll();
 mountChrome();
 mountTransitions(initPage);
-initHeaderHide();
 initProgressBar();
 initGrain();
 initCursorDot();

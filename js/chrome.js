@@ -2,7 +2,7 @@
 import { icon } from './icons.js';
 import { stopScroll, startScroll, reducedMotion, seenPreloader, markPreloaderSeen, makeRoll, lenis } from './core.js';
 
-export const BRAND = 'UNLEESH';
+export const BRAND = 'KORVANE';
 export const EMAIL = 'hello@unleeshai.com';
 export const CITY = 'Remote';
 
@@ -50,11 +50,15 @@ export function mountHeader() {
   const header = document.createElement('header');
   header.className = 'site-header';
   header.innerHTML = `
-    <div class="h-pill">
-      <a class="h-mail" href="contact.html" aria-label="Contact">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="1"/><path d="M2 6l10 7L22 6"/></svg>
-      </a>
-      <a class="h-logo" href="index.html" aria-label="${BRAND} home">U<span class="dot"></span></a>
+    <div class="h-bar">
+      <a class="h-logo" href="index.html" aria-label="${BRAND} home">${BRAND}</a>
+      <nav class="h-links" aria-label="Primary">
+        <a href="services.html">Services</a>
+        <a href="work.html">Work</a>
+        <a href="index.html#pricing">Pricing</a>
+        <a href="about.html">About</a>
+      </nav>
+      <a class="h-cta" href="contact.html#brief">Contact</a>
       <button class="h-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>`;
   document.body.prepend(header);
@@ -201,8 +205,8 @@ export function mountFooter() {
     <div class="f-plate">
       <span class="fp-mark" aria-hidden="true">©</span>
       <div class="fp-legal mono-s">
-        <span>UnleeshAI</span>
-        <span>© 2026 UnleeshAI. All rights reserved.</span>
+        <span>${BRAND}</span>
+        <span>© 2026 ${BRAND}. All rights reserved.</span>
       </div>
       <span class="fp-word" aria-hidden="true">${BRAND}<i class="dot"></i></span>
     </div>`;

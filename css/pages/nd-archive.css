@@ -29,7 +29,7 @@
   font-family: var(--nd-sans);
   font-size: clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr)));
   letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase;
-  color: rgba(255, 255, 255, 0.35);
+  color: #fff;
 }
 .nd-archive-title {
   position: relative; z-index: 2; margin: 0 0 calc(1.5 * var(--ndr));
