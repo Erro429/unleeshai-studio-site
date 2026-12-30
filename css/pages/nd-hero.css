@@ -362,3 +362,10 @@
   .nd-btn { min-height: 48px; padding: 0 14px; font-size: 14px; }
   .nd-hero-counter, .nd-hero-titlebox { display: none; }
 }
+/* less on the first screen (Dec 30): no floating slide label or corner video, lead sits higher */
+.nd-hero-titlebox, .nd-hero-cv-row { display: none; }
+.nd-hero-lead { top: 30vh; }
+@media (max-width: 767px) {
+  .nd-hero-lead { top: 30vh; }
+  .nd-hero-foot { display: none; }
+}

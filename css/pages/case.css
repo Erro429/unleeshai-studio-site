@@ -36,7 +36,8 @@
 }
 
 /* the hero plate is a screenshot full of its own text: push it back so the h1 reads first */
-.cs-hero .in-plate.is-dim img { opacity: 0.28; filter: saturate(0.5) blur(3px); }
+.cs-hero .in-plate.is-dim img { opacity: 0.18; filter: saturate(0.5) blur(16px); }
+.cs-hero .ar-h1 { font-size: clamp(34px, 4.2vw, 68px); max-width: 18ch; }
 /* phones: long single words in the h1 (MARKETPLACE, GENERATION) must fit the column */
 @media (max-width: 767px) {
   .cs-hero .ar-title-row > * { min-width: 0; }

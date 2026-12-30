@@ -214,3 +214,5 @@ a:hover > .in-arrow, .roll-parent:hover .in-arrow { transform: rotate(-45deg); }
   .in-lists { display: none; }
   .in-stats { flex-wrap: wrap; gap: 20px; }
 }
+/* desktop: the centred DOWN cue sits on the stats row, so drop it there */
+@media (min-width: 768px) { .in-hero .scroll-ind { display: none; } }
