@@ -65,7 +65,7 @@ STATIC = {
     'work.html': dict(
         path='/work.html', kind='CollectionPage', img='V40M', crumb='Work',
         title='Web Design Portfolio: Live Sites and Concepts | KORVANE',
-        desc=('The KORVANE web design portfolio: six live sites built for real estate businesses, then ten self-initiated concept sites, each labelled as a concept.')),
+        desc=('The KORVANE web design portfolio: live sites built for real estate businesses, then ten self-initiated concept sites, each labelled as a concept.')),
     'services.html': dict(
         path='/services.html', kind='CollectionPage', img='V09', crumb='Services',
         title='Web Design, SEO and AI Search Services | KORVANE',
