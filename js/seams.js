@@ -1,4 +1,4 @@
-/* UNLEESH — seams: make the home page read as ONE continuous surface.
+/* KORVANE: seams: make the home page read as ONE continuous surface.
    Every section dissolves in from the page ground as it arrives (scrubbed, so
    it reverses on the way back up) and every pinned set piece dissolves back
    into the ground over the last stretch of its pin, so no block starts or ends

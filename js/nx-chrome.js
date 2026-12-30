@@ -1,4 +1,4 @@
-/* UNLEESH — NX global additions (brief §2, §3, §8, §9, §10, §11), layered on
+/* KORVANE: NX global additions (brief §2, §3, §8, §9, §10, §11), layered on
    top of the approved chrome without changing any of it:
    - hero master timeline of masked slide-up reveals for every hero group
    - loader: crossfading thumbnail swatch, two-panel hairline curtain, blur dissolve

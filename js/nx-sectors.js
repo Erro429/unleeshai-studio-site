@@ -1,4 +1,4 @@
-/* UNLEESH — NX §6a THE SECTORS: arced headline over a semicircular fan of
+/* KORVANE: NX §6a THE SECTORS: arced headline over a semicircular fan of
    tilted polaroids, a monospace stats ticker, then (pinned) the fan explodes to
    a full-viewport burst with an RGB channel-split glitch and fades to black. */
 import { reducedMotion } from './core.js';

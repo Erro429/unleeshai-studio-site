@@ -1,4 +1,4 @@
-/* UNLEESH — work detail: sticky stacks, framed page scroller, next-case parallax */
+/* KORVANE: work detail: sticky stacks, framed page scroller, next-case parallax */
 import { reducedMotion } from './core.js';
 import { initInner } from './inner.js';
 

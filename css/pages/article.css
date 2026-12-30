@@ -1,4 +1,4 @@
-/* UNLEESH — journal entry */
+/* KORVANE: journal entry */
 
 /* hero */
 .ar-ui { justify-content: space-between; }
@@ -7,12 +7,12 @@
 .ar-back svg { width: 16px; height: 16px; transform: rotate(180deg); transition: transform var(--d-fast) var(--ease-out); }
 .ar-back:hover svg { transform: rotate(180deg) translateX(4px); }
 .ar-index { font-family: var(--f-mono); font-size: var(--t-label-l); letter-spacing: 0.1em; white-space: nowrap; }
-.ar-index em { font-style: normal; color: var(--ink-2); padding: 0 4px; }
+.ar-index em { font-style: normal; color: var(--white); padding: 0 4px; }
 .ar-title-row { display: grid; grid-template-columns: minmax(0, 8fr) minmax(260px, 4fr); gap: var(--gap); align-items: end; }
 .ar-h1 { font-size: clamp(36px, 5.4vw, 92px); line-height: 0.9; max-width: 14ch; }
 .ar-side { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
 .ar-deck { font-weight: 300; font-size: var(--t-body); line-height: 1.6; max-width: 40ch; }
-.ar-share a { margin-left: 12px; color: var(--ink); }
+.ar-share a { margin-left: 12px; color: var(--white); }
 .ar-share a:hover { color: var(--white); text-decoration: underline; text-underline-offset: 4px; }
 
 /* body: sticky aside + reading column */
@@ -25,14 +25,14 @@
 .ar-aside-title { font-size: 15px; font-weight: 400; line-height: 1.4; max-width: 26ch; }
 .ar-meta { display: flex; flex-direction: column; gap: 8px; font-size: 13px; font-weight: 300; border-top: 1px solid var(--line); padding-top: 16px; }
 .ar-meta li { display: flex; justify-content: space-between; gap: 12px; max-width: 260px; }
-.ar-meta li span { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink-2); }
+.ar-meta li span { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); }
 .ar-progress { position: relative; width: 100%; max-width: 260px; height: 1px; background: var(--line); }
 .ar-progress i { position: absolute; left: 0; top: 0; height: 100%; width: 0; background: var(--white); }
-.ar-aside-next { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.06em; line-height: 1.6; max-width: 260px; color: var(--ink); }
+.ar-aside-next { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.06em; line-height: 1.6; max-width: 260px; color: var(--white); }
 .ar-aside-next:hover { text-decoration: underline; text-underline-offset: 4px; }
 
 .ar-col { grid-column: 2; display: flex; flex-direction: column; gap: 28px; max-width: 64ch; }
-.ar-col p { font-size: clamp(16px, 1.25vw, 19px); font-weight: 300; line-height: 1.75; color: var(--ink); }
+.ar-col p { font-size: clamp(16px, 1.25vw, 19px); font-weight: 300; line-height: 1.75; color: var(--white); }
 .ar-col .ar-lead { font-size: clamp(19px, 1.6vw, 24px); line-height: 1.55; font-weight: 300; }
 .ar-col .ar-lead::first-letter {
   font-family: var(--f-display); font-weight: 800; font-stretch: 125%;
@@ -102,3 +102,10 @@
 @media (max-width: 767px) {
   .ar-back, .ar-aside-next { padding-block: 6px; margin-block: -6px; }
 }
+
+/* author and last-updated block at the end of every entry */
+.ar-author { margin-top: 40px; padding-top: 24px; border-top: 1px solid var(--line); display: flex; flex-direction: column; gap: 12px; }
+.ar-author .ar-sign { margin-top: 0; }
+.ar-col .ar-author-line { font-size: 15px; line-height: 1.6; max-width: 60ch; }
+.ar-author .ar-sign, .ar-side .bracket-label { white-space: normal; letter-spacing: 0.12em; line-height: 1.8; }
+body[data-page="article"] .bracket-label, body[data-page="article"] .in-strip, body[data-page="article"] .in-strip .gloss { color: var(--white); }

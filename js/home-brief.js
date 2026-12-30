@@ -1,4 +1,4 @@
-/* UNLEESH — the brief: studio photo unveils (clip + zoom-settle, then
+/* KORVANE: the brief: studio photo unveils (clip + zoom-settle, then
    parallax), and a twelve-cell decoder grid resolves its labels A -> B. */
 import { reducedMotion } from './core.js';
 

@@ -1,4 +1,4 @@
-/* UNLEESH — inline SVG icon map (24px grid, 1.5px stroke, currentColor) */
+/* KORVANE: inline SVG icon map (24px grid, 1.5px stroke, currentColor) */
 const S = 'fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"';
 
 export const icons = {

@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#030303">
   <meta name="format-detection" content="telephone=no">
-  <title>%%TITLE%% — UNLEESH Work</title>
+  <title>%%TITLE%% | KORVANE concept</title>
   <meta name="description" content="%%LINE%%">
-  <meta property="og:title" content="%%TITLE%% — UNLEESH Work">
+  <meta property="og:title" content="%%TITLE%% | KORVANE concept">
   <meta property="og:image" content="assets/img/%%BANNER%%.webp?v=2">
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -37,7 +37,8 @@
         <h1 class="pj-h1 display" data-reveal-lines>%%TITLE%%</h1>
         <div class="pj-side">
           <p class="pj-line" data-reveal-lines>%%LINE%%</p>
-          <p class="bracket-label">( Studio concept · 2026 )</p>
+          <p class="bracket-label">( Self-initiated concept, not client work · 2026 )</p>
+          <a class="pj-cta" href="contact.html#brief" data-roll>Get a quote for a site like this</a>
         </div>
       </div>
     </div>
@@ -50,46 +51,62 @@
   <div class="in-body">
     <!-- facts strip -->
     <section class="pj-facts">
-      <div class="pf"><span class="bracket-label">( Sector )</span><p>%%TYPE%%</p><p class="bracket-label">( Concept )</p></div>
-      <div class="pf"><span class="bracket-label">( Status )</span><p>Self-initiated · 2026</p></div>
+      <div class="pf"><span class="bracket-label">( Sector )</span><p>%%TYPE%%</p></div>
+      <div class="pf"><span class="bracket-label">( Status )</span><p>Self-initiated concept, 2026. No client, no results claimed.</p></div>
       <div class="pf"><span class="bracket-label">( Scope explored )</span><ul>%%SERVICES_LI%%</ul></div>
       <div class="pf"><span class="bracket-label">( Proposed stack )</span><p>%%STACK%%</p></div>
     </section>
 
-    <!-- brief / answer / result -->
+    <!-- answer block: what this page is -->
+    <section class="in-intro in-section is-tight">
+      <div class="in-head">
+        <p class="in-eyebrow">Concept case</p>
+        <h2 class="in-statement" data-reveal-lines>A studio concept, not a client project.</h2>
+        <p class="in-para">%%TITLE%% is a self-initiated concept by KORVANE. There is no client behind it and no results to report. KORVANE designed and art-directed it in the studio to show how it would plan and light a <a href="website-design.html">custom website</a> for this kind of business if the brief arrived tomorrow.</p>
+      </div>
+    </section>
+
+    <!-- premise / how it was made / what the site would do -->
     <section class="pj-overviews">
-      <div class="ov"><span class="bracket-label">( The premise )</span><p data-reveal-lines>%%OVERVIEW1%%</p></div>
-      <div class="ov"><span class="bracket-label">( The approach )</span><p data-reveal-lines>A self-initiated concept, designed and art-directed in the studio with no client behind it. It exists to show how we would approach this sector if the brief landed tomorrow.</p></div>
-      <div class="ov"><span class="bracket-label">( The concept )</span><p data-reveal-lines>%%RESULT%%</p></div>
+      <div class="ov"><h2 class="bracket-label">The premise</h2><p data-reveal-lines>%%OVERVIEW1%%</p></div>
+      <div class="ov"><h2 class="bracket-label">How it was made</h2><p data-reveal-lines>Designed and art-directed in the KORVANE studio, with no client brief behind it. The images were generated with AI tools and lit under one key light, so every frame reads as one shoot. The scope and stack above are what we would propose for the real build.</p></div>
+      <div class="ov"><h2 class="bracket-label">What the site would do</h2><p data-reveal-lines>%%RESULT%%</p></div>
     </section>
 
     <ul class="pj-tags">
       <li>Custom Website</li><li>Art Direction</li><li>Motion Design</li>
-      <li>AI Visuals</li><li>Hand-Coded</li><li>Studio Concept</li>
+      <li>AI Visuals</li><li>Phone First</li><li>Studio Concept</li>
     </ul>
 
     <!-- showcase sequence -->
     <div class="pj-video reveal-img"><video src="assets/video/V50A.mp4?v=2" autoplay muted loop playsinline></video></div>
 
+    <!-- S1 is the key visual (alt text filled from tools/alt.json when it has one), S2 the art direction still -->
     <div class="pj-stack">
-      <div class="pj-panel"><img src="assets/img/%%S1%%.webp?v=2" alt="%%TITLE%% concept, frame 01" loading="lazy"><h3 class="pn-label">frame 01</h3></div>
-      <div class="pj-panel"><img src="assets/img/%%S2%%.webp?v=2" alt="%%TITLE%% concept, frame 02" loading="lazy"><h3 class="pn-label">frame 02</h3></div>
-      <div class="pj-panel"><img src="assets/img/%%S3%%.webp?v=2" alt="%%TITLE%% concept, frame 03" loading="lazy"><h3 class="pn-label">frame 03</h3></div>
-      <div class="pj-panel"><img src="assets/img/%%S4%%.webp?v=2" alt="%%TITLE%% concept, frame 04" loading="lazy"><h3 class="pn-label">frame 04</h3></div>
+      <div class="pj-panel"><img src="assets/img/%%S1%%.webp?v=2" alt="" loading="lazy"><p class="pn-label">( Key visual )</p></div>
+      <div class="pj-panel"><img src="assets/img/%%S2%%.webp?v=2" alt="%%TITLE%% concept: the light and mood the site is built on" loading="lazy"><p class="pn-label">( Art direction )</p></div>
     </div>
 
+    <section class="faq in-section is-tight">
+      <div class="in-head">
+        <p class="in-eyebrow">Questions</p>
+        <h2 class="in-statement" data-reveal-lines>Common questions about a site like this.</h2>
+      </div>
+    </section>
+    <section class="accordion faq-acc">
+%%FAQ%%    </section>
+
     <section class="pj-note">
-      <p class="in-eyebrow">Detail</p>
-      <p class="in-statement" data-reveal-lines>%%LINE%%</p>
+      <p class="in-eyebrow">Want a site like this?</p>
+      <h2 class="in-statement" data-reveal-lines>A custom website from KORVANE starts at $499 for five pages. You get a fixed quote and a ship date in writing before work starts, and most sites go live two to four days after the brief is agreed.</h2>
+      <div class="in-cta-row pj-note-links">
+        <a href="contact.html#brief" data-roll>Get a fixed quote</a>
+        <a href="website-design.html" data-roll>How custom website design works</a>
+        <a href="work.html#live" data-roll>See the live client sites</a>
+      </div>
     </section>
 
     <div class="pj-video reveal-img"><video src="assets/video/V50B.mp4?v=2" autoplay muted loop playsinline></video></div>
-
-    <div class="pj-stack">
-      <div class="pj-panel"><img src="assets/img/%%S5%%.webp?v=2" alt="%%TITLE%% concept, frame 05" loading="lazy"><h3 class="pn-label">frame 05</h3></div>
-      <div class="pj-panel"><img src="assets/img/%%S6%%.webp?v=2" alt="%%TITLE%% concept, frame 06" loading="lazy"><h3 class="pn-label">frame 06</h3></div>
-      <div class="pj-panel"><img src="assets/img/%%S7%%.webp?v=2" alt="%%TITLE%% concept, frame 07" loading="lazy"><h3 class="pn-label">frame 07</h3></div>
-    </div>
 
     <div class="pj-pair">
       <div class="reveal-img"><img src="assets/img/V50C.webp?v=2" alt=""></div>
@@ -97,8 +114,8 @@
     </div>
 
     <div class="pj-scroller">
-      <div class="pj-frame"><img src="assets/img/all.webp?v=2" alt="Full page overview"></div>
-      <span class="bracket-label">( Project overview · scroll )</span>
+      <div class="pj-frame"><img src="assets/img/all.webp?v=2" alt="A sample full-page layout for a dark website, made from KORVANE studio stills"></div>
+      <span class="bracket-label">( Sample full-page layout · scroll )</span>
     </div>
 
     <div class="pj-video reveal-img"><video src="assets/video/V50F.mp4?v=2" autoplay muted loop playsinline></video></div>
@@ -107,7 +124,7 @@
     <a class="pj-next" href="%%NEXT%%" data-cursor-label="NEXT">
       <div class="pj-next-media"><img src="assets/img/%%NEXT_BANNER%%.webp?v=2" alt="" loading="lazy"></div>
       <div class="pj-next-ui">
-        <span class="bracket-label">( Next case )</span>
+        <span class="bracket-label">( Next concept )</span>
         <span class="pj-next-title display">%%NEXT_TITLE%%</span>
         <span class="pj-next-sub">%%NEXT_TYPE%% · <span class="tabular">%%NEXT_INDEX%% // %%COUNT%%</span></span>
       </div>
@@ -116,7 +133,7 @@
     <div class="pj-foot">
       <nav class="pj-pager" aria-label="Project navigation">
         <a href="%%PREV%%" aria-label="Previous project: %%PREV_TITLE%%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 7l-5 5 5 5"/></svg></a>
-        <a href="work.html" aria-label="All projects"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></a>
+        <a href="work.html" aria-label="All work"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></a>
         <a href="%%NEXT%%" aria-label="Next project: %%NEXT_TITLE%%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 7l5 5-5 5"/></svg></a>
       </nav>
       <p class="pj-contact"><a href="mailto:hello@unleeshai.com">hello@unleeshai.com</a> &ensp; Remote studio</p>

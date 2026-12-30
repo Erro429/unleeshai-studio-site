@@ -1,9 +1,9 @@
-/* UNLEESH — home hero: WebGL liquid-melt carousel (noise displacement +
+/* KORVANE: home hero: WebGL liquid-melt carousel (noise displacement +
    chromatic aberration), cursor-reactive, with waveform + frosted filmstrip */
 import { reducedMotion } from './core.js';
 
 const SLIDES = [
-  { title: 'Unleesh Brand Core', type: 'video', src: 'assets/video/V01.mp4?v=2' },
+  { title: 'Brand Core', type: 'video', src: 'assets/video/V01.mp4?v=2' },
   { title: 'Lumen Skincare', type: 'video', src: 'assets/video/V40V.mp4?v=2' },
   { title: 'Wilder Camp', type: 'video', src: 'assets/video/V42V.mp4?v=2' },
   { title: 'Pull Noodle Bar', type: 'video', src: 'assets/video/V45V.mp4?v=2' },

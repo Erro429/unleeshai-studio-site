@@ -1,4 +1,4 @@
-/* UNLEESH — the scene: one pinned set piece.
+/* KORVANE: the scene: one pinned set piece.
    0–10%  sixty keyword chips drift in with depth (scale / opacity / blur / parallax)
    10–20% cube faces fly in from an exploded state and assemble; U lights
    20–80% leftward Y-spin through right / back / left (N L E), axis switch to an
@@ -11,7 +11,7 @@ import { reducedMotion } from './core.js';
 const LETTERS = ['U', 'N', 'L', 'E', 'E', 'S', 'H'];
 
 const CHIPS = [
-  'Custom websites', 'Landing pages', 'Unleesh studio', 'Motion design', 'Micro interactions',
+  'Custom websites', 'Landing pages', 'KORVANE studio', 'Motion design', 'Micro interactions',
   'Hand-written code', 'Art direction', 'Design systems', 'Interface design', 'Scroll experience',
   'Responsive design', 'Kinetic typography', 'WebGL interface', 'AI visual pipeline', 'Generative imagery',
   'UX strategy', 'Page speed', 'Technical SEO', 'On-page SEO', 'Local SEO',

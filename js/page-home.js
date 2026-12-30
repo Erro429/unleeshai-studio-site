@@ -1,4 +1,4 @@
-/* UNLEESH — home: hero, the brief, the ribbon, the pinned scene, who we are, sectors, works */
+/* KORVANE: home: hero, the brief, the ribbon, the pinned scene, who we are, sectors, works */
 import { reducedMotion, revealChars } from './core.js';
 import { initHero } from './home-hero.js';
 import { initBrief } from './home-brief.js';

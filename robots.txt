@@ -1,4 +1,4 @@
-# UnleeshAI: search engines and AI answer engines are welcome to crawl and cite this site.
+# KORVANE: search engines and AI answer engines are welcome to crawl and cite this site.
 User-agent: *
 Allow: /
 Disallow: /tools/

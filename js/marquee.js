@@ -1,4 +1,4 @@
-/* UNLEESH — marquee: seamless loop driven by a ticker, so scroll velocity can
+/* KORVANE: marquee: seamless loop driven by a ticker, so scroll velocity can
    speed it up, reverse it on scroll-up, and let it settle back to its idle glide. */
 import { reducedMotion } from './core.js';
 

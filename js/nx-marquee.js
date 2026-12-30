@@ -1,4 +1,4 @@
-/* UNLEESH — NX §4 wordmark marquee: scroll-velocity-driven ticker.
+/* KORVANE: NX §4 wordmark marquee: scroll-velocity-driven ticker.
    Constant idle drift, pushed hard in the scroll direction by Lenis velocity,
    decaying back to idle every frame (brief §4 mechanics). */
 import { reducedMotion, lenis } from './core.js';

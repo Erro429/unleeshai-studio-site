@@ -1,72 +1,422 @@
 [
-  {"slug":"lumen","title":"LUMEN SKINCARE","banner":"V50","img":"V40M","loop":"V40V","type":"Beauty Flagship","quarter":"Q2","weeks":"9 weeks",
-   "sub":"Clean beauty flagship, editorial layouts, organic palette",
-   "line":"Redefining clean beauty: a bespoke digital experience blending editorial layouts with an organic palette.",
-   "ov1":"Imagine a skincare house that wants a flagship that feels like porcelain under gallery light. We built an editorial system around negative space, water texture and one cinematic key light.",
-   "result":"The concept carries the full line on a single scroll: ingredient stories, ritual pages and a checkout that never breaks the calm. Every product frame was generated under the same key light, so the catalogue reads as one shoot.",
-   "services":["Brand Audit","Premium UI/UX","Product Site"],"stack":"GSAP · Lenis · Shopify Hydrogen",
-   "stills":["V40","V28","V50C","V50D","V29","V24","V27"]},
-  {"slug":"nocturne","title":"NOCTURNE DINING","banner":"V41","img":"V41M","loop":null,"type":"Hospitality","quarter":"Q1","weeks":"7 weeks",
-   "sub":"Tasting-menu storytelling by candlelight",
-   "line":"A tasting menu told in candlelight: reservation flow, menu narrative and cellar archive in one continuous scroll.",
-   "ov1":"Imagine a fine-dining room with one candle per table, and a site as dark and patient as its service. Typography carries the menu; light carries the mood.",
-   "result":"In the concept, reservations move out of a third-party widget and into the story itself. The seasonal menu is a scroll-driven sequence, and the cellar archive doubles as the sommelier's working list.",
-   "services":["Brand Identity","Menu System","Reservation Flow"],"stack":"GSAP · Lenis · Sanity",
-   "stills":["V29","V41","V25","V45","V26","V24","V27"]},
-  {"slug":"wilder","title":"WILDER CAMP","banner":"V42","img":"V42M","loop":"V42V","type":"Outdoor Brand","quarter":"Q2","weeks":"10 weeks",
-   "sub":"Expedition-grade gear under a blue-hour sky",
-   "line":"Expedition-grade gear presented at blue hour, with lantern light doing the selling.",
-   "ov1":"Imagine an outdoor label that wants dusk, not daylight. We built the catalogue around glowing canvas, cold air and warm interiors.",
-   "result":"A catalogue concept that behaves like a campsite at nightfall: products glow, specs stay quiet until asked, and a trip planner ties gear lists to routes.",
-   "services":["Creative Direction","Catalogue UX","AI Visual Showcase"],"stack":"WebGL · GSAP · Headless commerce",
-   "stills":["V32","V42","V23","V26","V27","V25","V24"]},
-  {"slug":"ironflow","title":"IRONFLOW LUBRICANTS","banner":"V43","img":"V43M","loop":null,"type":"B2B Industrial","quarter":"Q1","weeks":"8 weeks",
-   "sub":"Heavy industry through a macro lens",
-   "line":"Heavy industry through a macro lens: viscosity, sheen and torque as brand assets.",
-   "ov1":"Imagine an industrial group that needs oil to look beautiful. Macro imagery and slow ripples turn a commodity into a visual signature.",
-   "result":"In the concept, datasheets become scroll stories. Each product page opens on a macro loop of the fluid itself, then hands off to a spec table engineers can actually read.",
-   "services":["Brand Audit","Product Site","AI Brand Visual"],"stack":"GSAP · Lenis · Static build",
-   "stills":["V31","V43","V46","V18","V22","V20","V19"]},
-  {"slug":"caneform","title":"CANE & FORM","banner":"V44","img":"V44M","loop":null,"type":"Furniture & Living","quarter":"Q3","weeks":"8 weeks",
-   "sub":"Rattan craft, raking light, long shadows",
-   "line":"Rattan weave under raking light: a craft catalogue with long shadows and longer patience.",
-   "ov1":"Imagine a furniture workshop that wants its weave seen, not described. Side light and shadow do the talking across the collection.",
-   "result":"The collection is presented as a slow walk through a lit workshop. Material close-ups sit beside room-scale renders, and a trade portal is designed in the same visual language.",
-   "services":["Brand Identity","Collection Site","Motion Design"],"stack":"GSAP · Three.js · Sanity",
-   "stills":["V44","V59","V60","V56","V58","V57","V65"]},
-  {"slug":"pullnoodle","title":"PULL NOODLE BAR","banner":"V45","img":"V45M","loop":"V45V","type":"F&B Retail","quarter":"Q2","weeks":"6 weeks",
-   "sub":"Hand-pulled craft, flour dust in the light shaft",
-   "line":"Hand-pulled craft caught mid-air: flour dust in a single shaft of light.",
-   "ov1":"Imagine a noodle house with a queue around the block, and a site that moves like the kitchen: fast, precise, theatrical.",
-   "result":"In the concept, ordering is three taps and one animation. The menu plays as a single kitchen sequence, and a queue page tells waiting guests how long until their bowl.",
-   "services":["Brand Core","Ordering UX","AI Visual Showcase"],"stack":"GSAP · Lenis · PWA",
-   "stills":["V30","V45","V29","V25","V26","V24","V27"]},
-  {"slug":"axiom","title":"AXIOM PRECISION","banner":"V46","img":"V46M","loop":"V46V","type":"Manufacturing","quarter":"Q1","weeks":"9 weeks",
-   "sub":"CNC tolerances as brand language",
-   "line":"CNC tolerances as brand language: titanium, coolant spray and sparks of white light.",
-   "ov1":"Imagine a machining firm that needs to prove precision. We answered with macro frames of the work itself, down to the tool marks.",
-   "result":"Capabilities are shown, not claimed: every process page opens on the machine at work. The quote flow is designed to read a CAD upload and return a scoped estimate in the same session.",
-   "services":["Brand Audit","Premium UI/UX","Motion Design"],"stack":"WebGL · GSAP · Node quoting API",
-   "stills":["V33","V46","V18","V20","V22","V19","V21"]},
-  {"slug":"forgeline","title":"FORGELINE STEEL","banner":"V47","img":"V47M","loop":null,"type":"Industrial Group","quarter":"Q3","weeks":"11 weeks",
-   "sub":"Foundry glow, silhouettes of structure",
-   "line":"Foundry glow as the only colour in a monochrome world.",
-   "ov1":"Imagine a steel group that wants scale and heat. Molten orange against near-black structure became the entire art direction.",
-   "result":"A group site concept for six divisions that share one temperature. Project archives, investor pages and careers all sit inside the same monochrome frame with one glowing accent.",
-   "services":["Group Identity","Corporate Site","AI Brand Visual"],"stack":"GSAP · Lenis · Multisite CMS",
-   "stills":["V47","V43","V21","V22","V18","V20","V19"]},
-  {"slug":"clara","title":"CLARA AESTHETICS","banner":"V48","img":"V48M","loop":null,"type":"Medical Aesthetics","quarter":"Q2","weeks":"7 weeks",
-   "sub":"Clinical calm behind frosted glass",
-   "line":"Clinical calm behind frosted glass: a corridor of soft light and quiet confidence.",
-   "ov1":"Imagine a clinic that needs trust at first scroll. Charcoal tones and one glowing door set the temperature for every treatment page.",
-   "result":"Treatment pages lead with the room, not the procedure. Booking is one calm panel, consultations are explained in plain language, and nothing in the design raises the pulse.",
-   "services":["Brand Identity","Treatment UX","Booking Flow"],"stack":"GSAP · Lenis · Booking API",
-   "stills":["V48","V24","V25","V26","V23","V27","V17"]},
-  {"slug":"helios","title":"HELIOS ENERGY","banner":"V49","img":"V49M","loop":null,"type":"Renewable Energy","quarter":"Q4","weeks":"10 weeks",
-   "sub":"Night arrays reflecting the moon",
-   "line":"Night arrays reflecting the moon: solar told through geometry and silence.",
-   "ov1":"Imagine an energy company that wants the poetry of the panel field, not the datasheet. We rendered the array at night and let geometry speak.",
-   "result":"In the concept, live generation data feeds a night-mode dashboard that looks like the array itself. Investor and community pages share the same silence, with numbers appearing only when the reader asks.",
-   "services":["Creative Direction","Data Dashboard","Corporate Site"],"stack":"WebGL · D3 · GSAP",
-   "stills":["V49","V19","V23","V26","V22","V18","V21"]}
+  {
+    "slug": "lumen",
+    "title": "LUMEN SKINCARE",
+    "banner": "V50",
+    "img": "V40M",
+    "loop": "V40V",
+    "type": "Skincare Website",
+    "quarter": "Q2",
+    "weeks": "9 weeks",
+    "sub": "Skincare website concept: ingredient stories and a calm checkout",
+    "line": "A skincare website concept with editorial product pages, ingredient stories and a checkout that keeps the brand calm.",
+    "ov1": "Imagine a clean skincare house with a small line of serums and creams, and a website that looks like a discount shelf. Buyers can't tell the formula is careful, so they don't trust the price. The concept starts there: make the site feel as calm and exact as the product, then let each product page do the selling.",
+    "result": "The site carries the whole line in one scroll. Each product opens on an ingredient story, then a plain list of what's inside and who it suits, then the price and the button. Ritual pages show the order to use things in. Checkout keeps the same quiet look, so nothing feels like a different shop at the last step. Every product frame is lit by the same key light, so the catalogue reads as one shoot.",
+    "services": [
+      "Brand Audit",
+      "Premium UI/UX",
+      "Product Site"
+    ],
+    "stack": "GSAP · Lenis · Shopify Hydrogen",
+    "stills": [
+      "V40M",
+      "V40"
+    ],
+    "faq": [
+      [
+        "What should a skincare product page include?",
+        "Lead with what the product does and who it suits, then the full ingredient list in plain words, how to use it, the size and the price. Put the buy button where a thumb reaches it. Photos should match each other in light and colour, so the range looks like one careful brand, not a mixed shelf."
+      ],
+      [
+        "Can a small skincare brand look premium without a big photo shoot?",
+        "Yes, if every image follows one lighting plan. KORVANE art-directs generated product stills under a single key light and retouches them, so a small range reads as one shoot. If you already have real product photos, the site is built around them instead, and the two can sit side by side without clashing."
+      ],
+      [
+        "Should a skincare brand sell on its own website or only on marketplaces?",
+        "Both can work, but your own site is the only place you control the story, the price and the customer list. Marketplaces bring traffic and take a cut of each sale. Many small brands use a marketplace for discovery and their own site for repeat buyers, sets and anything that needs explaining."
+      ],
+      [
+        "How much ingredient detail should a skincare website show?",
+        "Show the full list, because careful buyers check it and some need to avoid things. Then pick the three or four ingredients that matter and say what each one does in one plain sentence. A short note on skin types it suits, and any it doesn't, builds more trust than a long claim."
+      ]
+    ]
+  },
+  {
+    "slug": "nocturne",
+    "title": "NOCTURNE DINING",
+    "banner": "V41",
+    "img": "V41M",
+    "loop": null,
+    "type": "Restaurant Website",
+    "quarter": "Q1",
+    "weeks": "7 weeks",
+    "sub": "Restaurant website concept: booking and menu in one scroll",
+    "line": "A restaurant website concept for a candlelit tasting menu, with booking, the menu story and the wine list in one scroll.",
+    "ov1": "Imagine a fine-dining room with one candle per table and a waiting list on weekends. Its current site is a PDF menu and a booking widget that looks nothing like the room. Guests choose where to eat on a phone, often late at night, so the site has to feel like the room before they ever walk in. Type carries the menu, and light carries the mood.",
+    "result": "Booking moves out of the third-party widget and into the page, two taps from the first screen. The seasonal menu plays as a slow scroll, one course at a time, with the type doing the work the candles do in the room. The cellar archive doubles as the sommelier's working list, so it stays current. Private dining gets its own short enquiry form instead of a phone number in the footer.",
+    "services": [
+      "Brand Identity",
+      "Menu System",
+      "Reservation Flow"
+    ],
+    "stack": "GSAP · Lenis · Sanity",
+    "stills": [
+      "V41M",
+      "V29"
+    ],
+    "faq": [
+      [
+        "Should a restaurant use its own booking form or a booking platform?",
+        "A platform handles tables, deposits and reminders well, so most restaurants should keep one. The problem is when its widget looks nothing like the restaurant. The better route is to put booking inside your own page, styled to match, and connect it to the platform underneath, so guests never feel sent somewhere else."
+      ],
+      [
+        "Should a restaurant menu be a PDF?",
+        "No. A PDF is slow to open on a phone, hard to read and invisible to search engines and AI assistants. Put the menu on the page as real text, with prices and dietary notes. Keep a printable version as a link for anyone who wants it, but never as the only copy."
+      ],
+      [
+        "What should a restaurant website show on the first screen?",
+        "The name, what kind of food it is, where it is, whether it's open now and a booking button. One strong photo of the room or a dish is enough. Everything else, from the story to the private dining page, can sit below for people who want to scroll."
+      ],
+      [
+        "How often should a restaurant update its menu online?",
+        "Every time the menu changes in the room. A guest who arrives for a dish that left the menu a month ago starts the night annoyed. A simple content system lets staff swap a course in a minute without calling a developer, which is the only way most menus stay current."
+      ]
+    ]
+  },
+  {
+    "slug": "wilder",
+    "title": "WILDER CAMP",
+    "banner": "V42",
+    "img": "V42M",
+    "loop": "V42V",
+    "type": "Outdoor Gear Website",
+    "quarter": "Q2",
+    "weeks": "10 weeks",
+    "sub": "Outdoor gear website concept set at blue hour",
+    "line": "An outdoor gear website concept set at blue hour, where lantern light sells the tents and a trip planner builds kit lists.",
+    "ov1": "Imagine an outdoor label that sells expedition tents and cold-weather kit. Every competitor shoots in bright daylight on a mountain top, and the sites all blur together. The concept picks the hour after sunset instead, when the canvas glows and the air turns cold, because that is when a buyer pictures themselves using the gear.",
+    "result": "Products glow against a dark blue sky and stay quiet until the buyer asks for more. Tap a tent and the specs open: weight, packed size, season rating and what fits inside. A trip planner ties gear lists to real routes, so someone planning three nights in the hills gets a list, not a catalogue. The cart keeps the same night palette, so the mood holds all the way to checkout.",
+    "services": [
+      "Creative Direction",
+      "Catalogue UX",
+      "AI Visual Showcase"
+    ],
+    "stack": "WebGL · GSAP · Headless commerce",
+    "stills": [
+      "V42M",
+      "V32"
+    ],
+    "faq": [
+      [
+        "What makes an outdoor gear product page sell?",
+        "Show the product in use, then answer the questions a buyer has in the field: weight, packed size, season rating, what fits inside and how long setup takes. Put those numbers in one tidy block near the price. Reviews from people who used it in bad weather carry more weight than any description."
+      ],
+      [
+        "Should outdoor brands shoot their products in daylight or at night?",
+        "Daylight shows detail and colour, so keep it for product close-ups. Dusk and night shots set a mood that makes a brand easier to remember, because most competitors don't use them. A mix works well: an evening scene to draw people in, then clear daylight detail when they want to check the specs."
+      ],
+      [
+        "How do you show gear specs without cluttering the page?",
+        "Keep the first view simple: product, price and one line on what it's for. Put full specs one tap away in a panel that opens in place, so the buyer doesn't lose their spot. Use the same order and units on every product, so comparing two tents takes seconds."
+      ],
+      [
+        "Does a trip planner help an outdoor brand sell more gear?",
+        "It can, because it answers the real question, which is what do I need for this trip. A planner that turns a route and a number of nights into a kit list helps buyers who don't know where to start. It works best when every item on the list links straight to its product page."
+      ]
+    ]
+  },
+  {
+    "slug": "ironflow",
+    "title": "IRONFLOW LUBRICANTS",
+    "banner": "V31",
+    "img": "V31",
+    "loop": null,
+    "type": "Industrial Website",
+    "quarter": "Q1",
+    "weeks": "8 weeks",
+    "sub": "Industrial website concept: spec sheets engineers can read",
+    "line": "An industrial website concept for a lubricants maker: close-up footage of the oil, then spec sheets engineers can read.",
+    "ov1": "Imagine an industrial group that makes lubricants for heavy machinery. Its products are invisible inside an engine, and its website is a wall of PDF datasheets. The buyers are engineers and purchasing managers who need numbers fast, but the brand also has to look like it belongs next to the machines it protects.",
+    "result": "Each product page opens on a short close-up loop of the fluid itself, a slow ripple that shows thickness better than a paragraph can. Then the page hands off to a spec table an engineer can read on a phone on the shop floor: grade, temperature range, approvals and pack sizes. Datasheets become short scroll stories, and a filter finds the right product by machine type in three choices.",
+    "services": [
+      "Brand Audit",
+      "Product Site",
+      "AI Brand Visual"
+    ],
+    "stack": "GSAP · Lenis · Static build",
+    "stills": [
+      "V36",
+      "V31"
+    ],
+    "faq": [
+      [
+        "How should an industrial company present datasheets on its website?",
+        "Put the key numbers on the product page as real text: grade, temperature range, approvals and pack sizes. Keep the PDF for download, but don't make it the only copy. Text on the page can be searched, read on a phone and quoted by AI assistants, while a PDF mostly gets skipped."
+      ],
+      [
+        "Do engineers really use a supplier's website?",
+        "Yes, usually before they ever call. They look for specs, approvals and proof the supplier can meet a requirement, often on a phone at work. A site that answers those questions fast earns the enquiry. A site full of marketing lines and no numbers sends them to a competitor's datasheet."
+      ],
+      [
+        "Should an industrial website use video?",
+        "Short, silent loops work when they show something words can't, such as how a fluid moves or a machine runs. Keep them small so the page stays fast, and never put key facts only inside a video. A long brand film can live on its own page for anyone who wants it."
+      ],
+      [
+        "How do you make a commodity product look different online?",
+        "Show the thing itself up close, in a way competitors don't, and be clearer than they are about the numbers. Most industrial sites look alike because they use the same stock photos and the same claims. One consistent visual idea, plus specs a buyer can read in seconds, stands out quickly."
+      ]
+    ]
+  },
+  {
+    "slug": "caneform",
+    "title": "CANE & FORM",
+    "banner": "V44",
+    "img": "V44M",
+    "loop": null,
+    "type": "Furniture Website",
+    "quarter": "Q3",
+    "weeks": "8 weeks",
+    "sub": "Furniture website concept with a trade portal",
+    "line": "A furniture website concept for a rattan workshop, side-lit so the weave does the selling, with a trade portal built in.",
+    "ov1": "Imagine a furniture workshop that weaves rattan by hand. A photo taken in flat daylight makes its chairs look like any import, and then the price looks wrong. The weave is the whole story, so the concept lights every piece from the side and lets long shadows show the craft that a product description can't.",
+    "result": "The collection reads like a slow walk through a lit workshop. Close-ups of the weave sit next to room-scale shots, so a buyer sees both the detail and the size. Each piece lists its materials, its measurements and how long it takes to make. Interior designers get a trade portal in the same look, with trade prices, lead times and spec sheets behind a login.",
+    "services": [
+      "Brand Identity",
+      "Collection Site",
+      "Motion Design"
+    ],
+    "stack": "GSAP · Three.js · Sanity",
+    "stills": [
+      "V44M",
+      "V44"
+    ],
+    "faq": [
+      [
+        "How should woven furniture be photographed for a website?",
+        "Light it from the side, low and hard, so the weave throws shadows and shows its depth. Flat front light makes handwork look like a factory copy. Pair each close-up with a full shot in a room, so buyers see both the craft and the size of the piece."
+      ],
+      [
+        "Should a furniture maker show prices on its website?",
+        "Usually yes. Buyers who can't find a price often assume it's too high and leave without asking. If prices vary by finish or size, show a starting price and what changes it. Trade buyers can see their own prices behind a login, which keeps both groups happy."
+      ],
+      [
+        "What is a trade portal on a furniture website?",
+        "A trade portal is a login area for interior designers, architects and stockists. It shows trade prices, lead times, spec sheets and high-resolution images they can use in their own proposals. It saves both sides a stream of emails and makes the maker easier to specify on a project."
+      ],
+      [
+        "How do you show furniture size on a website?",
+        "List the width, depth, height and seat height on every piece, in both inches and centimetres for buyers abroad. Add one photo with a person or a familiar object for scale. A simple line drawing with the measurements marked answers most questions before a buyer has to email."
+      ]
+    ]
+  },
+  {
+    "slug": "pullnoodle",
+    "title": "PULL NOODLE BAR",
+    "banner": "V45",
+    "img": "V45M",
+    "loop": "V45V",
+    "type": "Food Ordering Website",
+    "quarter": "Q2",
+    "weeks": "6 weeks",
+    "sub": "Food ordering website concept: three taps to order",
+    "line": "A food ordering website concept for a busy noodle bar: three taps to order, the menu as one kitchen scene, a live queue.",
+    "ov1": "Imagine a noodle bar with a queue around the block at lunch. The food is fast, precise and a bit of a show, but the website is a menu photo and a phone number. Most guests are on their phone while they wait, so the site has to move as fast as the kitchen does.",
+    "result": "Ordering takes three taps and one short animation: pick a bowl, choose the spice, pay. The menu plays as a single kitchen scene, noodles pulled mid-air in a shaft of light, so the food sells itself. A queue page tells waiting guests how long until their bowl is ready. The site installs to the home screen and still works on a weak signal, because lunch queues rarely get good reception.",
+    "services": [
+      "Brand Core",
+      "Ordering UX",
+      "AI Visual Showcase"
+    ],
+    "stack": "GSAP · Lenis · PWA",
+    "stills": [
+      "V45M",
+      "V30"
+    ],
+    "faq": [
+      [
+        "Should a restaurant take orders on its own website?",
+        "If you get steady takeaway or pickup orders, yes. Delivery apps bring new customers but take a commission on every order. Your own ordering page keeps that margin and the customer details. Many restaurants keep the apps for reach and push regulars to order direct for pickup."
+      ],
+      [
+        "What is a PWA, and does a restaurant need one?",
+        "A PWA, or progressive web app, is a website that can be saved to a phone's home screen and opens like an app, without an app store. It can keep working on a weak signal. For a busy restaurant it gives regulars a one-tap way to order without building a separate app."
+      ],
+      [
+        "How fast should a food ordering page load?",
+        "As fast as you can make it, ideally a couple of seconds on a normal phone signal. Hungry people waiting in a queue don't wait for a slow page, they just stop. Small images, few scripts and the menu as real text keep the page quick."
+      ],
+      [
+        "Does a live queue page help a busy restaurant?",
+        "It can make waiting feel shorter, because people stop guessing. A page that shows how many orders are ahead, or roughly how long until a bowl is ready, lets guests step away and come back. It works best when the times are honest and update on their own."
+      ]
+    ]
+  },
+  {
+    "slug": "axiom",
+    "title": "AXIOM PRECISION",
+    "banner": "V46",
+    "img": "V46M",
+    "loop": "V46V",
+    "type": "Manufacturing Website",
+    "quarter": "Q1",
+    "weeks": "9 weeks",
+    "sub": "Manufacturing website concept with a CAD upload quote",
+    "line": "A manufacturing website concept for a CNC shop that shows the work up close and turns a CAD upload into a scoped quote.",
+    "ov1": "Imagine a CNC machining firm that holds tight tolerances on titanium and aluminium parts. Every machine shop website says precision, so the word means nothing. Buyers are engineers who want proof before they send a drawing. The concept answers with close-up frames of the work itself, down to the tool marks.",
+    "result": "Capabilities are shown instead of claimed. Every process page opens on the machine at work, then lists the materials, the tolerances it can hold and the part sizes it fits. The quote flow is designed to read a CAD upload and return a scoped estimate in the same visit, so an engineer can price a part without waiting for a sales call. Certifications and inspection reports sit one click from every page.",
+    "services": [
+      "Brand Audit",
+      "Premium UI/UX",
+      "Motion Design"
+    ],
+    "stack": "WebGL · GSAP · Node quoting API",
+    "stills": [
+      "V46M",
+      "V33"
+    ],
+    "faq": [
+      [
+        "What should a CNC machine shop website show?",
+        "The machines you run, the materials you cut, the tolerances you hold and the part sizes you can fit, all on the page as plain text. Add close-up photos of real parts and your quality certifications. Engineers decide quickly whether you can make their part, so give them the facts first."
+      ],
+      [
+        "Can a machine shop website give an instant quote?",
+        "For simple parts, a quote tool can read a CAD file and return an estimate based on material, size and machining time. Complex parts still need a person to check them. A good setup gives a fast range online, then a firm quote after review, so buyers aren't left waiting for a first number."
+      ],
+      [
+        "Should a machine shop list its tolerances online?",
+        "Yes. Tolerances are one of the first things an engineer checks, and leaving them off makes buyers assume the worst. List what you hold on which materials and part sizes, and be honest about the limits. Clear numbers bring better enquiries and fewer jobs you have to turn down."
+      ],
+      [
+        "How do you prove precision on a website?",
+        "Show it rather than saying it. Close-up photos of finished parts, inspection reports, certifications and the machines themselves do more than the word precision ever can. Short captions with the material and tolerance of each part shown turn a gallery into proof an engineer can check."
+      ]
+    ]
+  },
+  {
+    "slug": "forgeline",
+    "title": "FORGELINE STEEL",
+    "banner": "V47",
+    "img": "V47M",
+    "loop": null,
+    "type": "Steel Group Website",
+    "quarter": "Q3",
+    "weeks": "11 weeks",
+    "sub": "Steel group website concept for six divisions",
+    "line": "A steel group website concept for six divisions, with foundry orange the only colour across projects, investors and jobs.",
+    "ov1": "Imagine a steel group with six divisions, from the foundry to fabrication. Each division built its own website over the years, and none of them match. The group needs one site that shows scale and heat, and still lets a buyer, an investor or a job seeker find their page fast.",
+    "result": "Molten orange against near-black steel became the whole art direction, the only colour on every page. Six divisions share one frame and one menu, so the group reads as one company. Project archives show finished structures by sector. Investor pages and careers sit in the same black frame, each a short path from the home page instead of a separate site with its own logo.",
+    "services": [
+      "Group Identity",
+      "Corporate Site",
+      "AI Brand Visual"
+    ],
+    "stack": "GSAP · Lenis · Multisite CMS",
+    "stills": [
+      "V47M",
+      "V47"
+    ],
+    "faq": [
+      [
+        "Should a group with several divisions have one website or several?",
+        "One site with a clear section per division is usually easier to run and easier to find in search. Buyers see the size of the group, and the brand stays consistent. Separate sites can make sense when divisions sell to completely different markets, but they cost more to keep up and often drift apart."
+      ],
+      [
+        "How do you stop a corporate website from feeling cold?",
+        "Show real work and real places: finished projects, the plant, the people on site. Write in plain words instead of corporate phrases. One strong visual idea, such as a single colour used with care, gives the site character without making it loud."
+      ],
+      [
+        "What do investors look for on a company website?",
+        "Investors want to find reports, results, leadership, news and contact details quickly. Keep those in one clearly labelled section, with dates on every document. A short plain summary of what the company does and where it makes money helps more than a page of mission statements."
+      ],
+      [
+        "How should a careers section work on an industrial website?",
+        "List open roles with location, shift pattern and pay range where you can, and make applying possible from a phone in a few minutes. Show what the work and sites really look like. Many industrial applicants search on a phone after a shift, so a long desktop-only form loses them."
+      ]
+    ]
+  },
+  {
+    "slug": "clara",
+    "title": "CLARA AESTHETICS",
+    "banner": "V48",
+    "img": "V48M",
+    "loop": null,
+    "type": "Med Spa Website",
+    "quarter": "Q2",
+    "weeks": "7 weeks",
+    "sub": "Med spa website concept: plain answers, calm booking",
+    "line": "A med spa website concept that leads with the room, not the procedure, explains treatments plainly and books in one panel.",
+    "ov1": "Imagine a medical aesthetics clinic where most first-time visitors are nervous. Treatment pages full of before-and-after photos and needle close-ups make that worse. The concept sets a different temperature: charcoal walls, one glowing door, and plain answers before any procedure is named.",
+    "result": "Treatment pages lead with the room, not the procedure. Each one explains what happens, how long it takes, what recovery looks like and who it is not for, in plain words a patient can read in a minute. Booking is one calm panel that starts with a consultation. Nothing on the page flashes, counts down or pushes a limited offer, because nobody should book a treatment with their pulse up.",
+    "services": [
+      "Brand Identity",
+      "Treatment UX",
+      "Booking Flow"
+    ],
+    "stack": "GSAP · Lenis · Booking API",
+    "stills": [
+      "V48M",
+      "V48"
+    ],
+    "faq": [
+      [
+        "Should a med spa website show before-and-after photos?",
+        "Only real, unedited photos used with patient consent, and only where the rules for medical advertising where you practise allow it. Many clinics place them on the treatment page below the explanation, not at the top, so nervous first-time visitors read what happens before they see results."
+      ],
+      [
+        "What should a treatment page on a med spa website explain?",
+        "What the treatment is, what happens during the visit, how long it takes, what recovery looks like, the risks, who it isn't suitable for and the price or a starting price. Plain words matter here, because people often read these pages when they are already anxious."
+      ],
+      [
+        "How do you make online booking feel safe for a nervous patient?",
+        "Start with a consultation rather than a treatment, keep the form short and say clearly what happens next. Show who they'll see and what the room looks like. Avoid countdown timers and limited offers, because pressure is the fastest way to lose a patient who was already unsure."
+      ],
+      [
+        "What is a med spa?",
+        "A med spa, short for medical spa, is a clinic that offers cosmetic treatments such as injectables, laser and skin treatments, usually under the oversight of a licensed medical professional. It sits between a day spa and a doctor's office, and its website has to feel both calm and clinically trustworthy."
+      ]
+    ]
+  },
+  {
+    "slug": "helios",
+    "title": "HELIOS ENERGY",
+    "banner": "V49",
+    "img": "V49M",
+    "loop": null,
+    "type": "Solar Energy Website",
+    "quarter": "Q4",
+    "weeks": "10 weeks",
+    "sub": "Solar energy website concept with a night dashboard",
+    "line": "A solar energy website concept set at night, where live output appears on a dashboard drawn like the panel field itself.",
+    "ov1": "Imagine a solar company that builds large panel fields. Every energy website shows the same sunny rooftop and a wall of numbers. The concept turns the lights off: the array at night, lit by the moon, with geometry and quiet doing the work that stock photos and headline figures usually try to do.",
+    "result": "Live output data feeds a night-mode dashboard that looks like the panel field from above. The numbers appear only when the reader asks for them, so the first impression is calm. Community pages explain what a new solar farm means for the town next door, in plain answers. Investor pages share the same quiet look, with reports one click from the dashboard.",
+    "services": [
+      "Creative Direction",
+      "Data Dashboard",
+      "Corporate Site"
+    ],
+    "stack": "WebGL · D3 · GSAP",
+    "stills": [
+      "V49M",
+      "V49"
+    ],
+    "faq": [
+      [
+        "Should a solar company show live output data on its website?",
+        "It can be a strong proof point, because real numbers updating in front of a visitor are hard to fake. Keep the first view simple, such as power generated today, and let curious readers open the detail. Make sure the data feed is reliable, since a frozen dashboard does more harm than none."
+      ],
+      [
+        "How should a solar company explain a new project to neighbours online?",
+        "Give a plain project page: where it is, how big it is, what construction involves, how long it lasts and who to contact. Answer the common worries directly, from traffic to views to land use. Neighbours trust a page that answers hard questions more than one full of glossy images."
+      ],
+      [
+        "Why would an energy website use a dark night palette?",
+        "Most energy sites use bright skies and rooftops, so a night palette stands out at once. It also suits a dashboard, where glowing figures on a dark background are easy to read. The risk is looking gloomy, so the design needs one clear light source and plenty of space."
+      ],
+      [
+        "What do investors want from a renewable energy company website?",
+        "They want the project pipeline, capacity in operation, recent results, leadership and reports, each easy to find and clearly dated. A short plain explanation of how the company earns money helps. Live or recent output data can support the numbers, as long as it matches what the reports say."
+      ]
+    ]
+  }
 ]

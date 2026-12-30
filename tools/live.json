@@ -11,6 +11,70 @@
       "Property listings",
       "Lead capture",
       "Blog + SEO"
+    ],
+    "case": "case-land-company-website",
+    "keyword": "land company website design",
+    "meta_title": "Land Company Website Design: A Live Build | KORVANE",
+    "meta_desc": "A live brand site KORVANE built for a Florida land seller: parcel listings on a map, buyer guides, a blog, an FAQ and a lead form. See how it works.",
+    "h1": "Land company website design for a Florida land seller",
+    "line": "A full brand site for a company that sells vacant Florida land on owner financing, with listings, guides and a lead form.",
+    "answer": "This land company website design is a live KORVANE build for a Florida business that sells vacant lots on owner financing. The site shows every parcel on a map, explains how buying works without a bank, answers buyer questions in guides, a blog and an FAQ, and collects leads through a short form.",
+    "feat_alt": "A map of Florida with a pin on each area where the land company has lots for sale",
+    "body": [
+      "## What does this land company do?",
+      "The client sells vacant land in Florida and finances the sale itself, so a buyer pays the seller each month instead of taking out a bank loan. Most of its buyers have never bought land before.",
+      "That shapes the whole site. Nobody can walk through a vacant lot the way they walk through a house, so the website has to do the showing and the explaining.",
+      "## How was this land company website design built?",
+      "KORVANE built the full brand site, from the home page to the listings, the guides and the lead capture. It runs on Next.js with a live content database behind it, which holds the parcel listings and the blog posts.",
+      "## Which pages and features does the site have?",
+      "- Parcel listings, with a map that shows where every lot sits",
+      "- A how-it-works section that walks a buyer from picking a lot to owning it",
+      "- A section for each kind of buyer: families, retirees, first-time buyers, investors and people who plan to live off grid",
+      "- Free buyer guides for each county the company sells in",
+      "- A blog about the towns near the land: weather, parks and local events",
+      "- An About page, an FAQ and a Contact page",
+      "- A VIP lead form on the home page and a newsletter sign-up",
+      "- Structured data that tells search engines and AI assistants who the business is and where it sells",
+      "## Why build a land website this way?",
+      "Land is a slow, careful purchase. People read for weeks before they pick up the phone. So the site gives them plenty to read: guides they can save, posts about the towns near the land, and plain answers to the questions people feel awkward asking on a call.",
+      "Each of those pages is also a way in from search. Someone looking up the weather in a nearby town, or how to buy land in one county, lands on the site and finds the listings one click away.",
+      "A listing tells people a lot exists. The rest of the site tells them why it is safe to buy it."
+    ],
+    "faq": [
+      [
+        "What should a land company website include?",
+        "A land company website needs listings with a map, a plain explanation of how buying works, answers to the questions buyers worry about and one easy way to get in touch. Guides and a blog help too, because land buyers read for a long time before they call, and every useful page can bring in a new searcher."
+      ],
+      [
+        "Can a small land seller have a website with live listings?",
+        "Yes. This site runs on Next.js with a content database behind it, so listings and posts are kept in one place and appear on the site from there. A five-page KORVANE site starts at $499. A content system, extra pages and a blog are quoted on top, at a fixed price before work starts."
+      ],
+      [
+        "Why does a land website need a blog?",
+        "Land buyers search for more than lots. They look up towns, weather, parks and what they are allowed to build. A blog that answers those searches brings in people who are already thinking about the area, then points them to the listings. It also gives AI assistants clear pages they can read and quote."
+      ],
+      [
+        "How do you show vacant land online when nothing is built on it?",
+        "You show where it is and what it is good for. On this site a map puts every lot in place, each listing has its own page, and the copy explains what buyers can do with the land. County guides then cover the checks a buyer should make before signing anything."
+      ],
+      [
+        "Can KORVANE build a site like this for another property business?",
+        "Yes. The parts used here, listings, a map, guides, a blog and a lead form, suit most property businesses. KORVANE plans the pages around what your buyers need to know before they call, then quotes the build at a fixed price in writing. Send a brief and a real person replies within two working days."
+      ]
+    ],
+    "links": [
+      [
+        "custom website design",
+        "website-design.html"
+      ],
+      [
+        "SEO for small businesses",
+        "seo-services.html"
+      ],
+      [
+        "blog writing that brings in searchers",
+        "blog-writing.html"
+      ]
     ]
   },
   {
@@ -25,6 +89,70 @@
       "Parcel map",
       "Pro directory",
       "SEO + FAQ"
+    ],
+    "case": "case-land-marketplace-website",
+    "keyword": "land marketplace website",
+    "meta_title": "Land Marketplace Website: A Live Florida Build | KORVANE",
+    "meta_desc": "A Florida land marketplace KORVANE built: soil, flood zone, zoning and county record checks on each parcel, a parcel map, county pages and a pro directory.",
+    "h1": "Land marketplace website with the checks on every parcel",
+    "line": "A Florida land marketplace where each parcel shows its soil, flood zone, zoning and county record, next to a directory of land pros.",
+    "answer": "This land marketplace website is a live KORVANE build for Florida. Every parcel page shows soil, flood zone, zoning and county record checks, so buyers see the facts before they call. The site adds a parcel map, county pages, listings from sellers and a directory of septic, well, survey and clearing pros.",
+    "feat_alt": "Cards for acreage, homesites and agricultural land above a search bar that filters by land type and county",
+    "body": [
+      "## What kind of business is this?",
+      "It is a marketplace for vacant land in Florida. It serves three groups at once: buyers looking for a lot, owners who want to list one, and the local pros a buyer needs after the sale, such as septic installers, well drillers, surveyors and clearing crews.",
+      "Raw land has a trust problem. A lot can look perfect in a photo and still fail a septic test or sit in a flood zone. The site exists to put those facts in front of the buyer early.",
+      "## What did KORVANE build into this land marketplace website?",
+      "KORVANE built the marketplace site and its pages: parcel listings with the checks on each one, the map, the county and land-type pages, the seller listing flow and the pro directory. The search structure and the FAQ were planned in from the start.",
+      "## Which pages and features does it have?",
+      "- A search bar that filters by land type and county",
+      "- Parcel pages that show soil, flood zone, zoning and the county record",
+      "- A parcel map",
+      "- A page for each Florida county, plus pages by land type: acreage, homesites, agricultural, waterfront, hunting and RV friendly",
+      "- A way for owners to list their land, with pricing for sellers and pros",
+      "- A directory of septic, well, survey and clearing pros, with the verified badge explained in plain words",
+      "- Buyer guides and tools",
+      "- FAQ and breadcrumb structured data, so search engines and AI assistants can read the questions and the page order",
+      "## Why put the checks on every parcel?",
+      "Because that is what buyers ask first. Can I build here? Will septic pass? Is it in a flood zone? When the answers sit on the parcel page, the buyer does not have to dig through county websites, and the seller hears from people who already know the lot fits.",
+      "The county and land-type pages do a second job. People search for land by place and by use, so each of those pages is a way in from Google.",
+      "A photo sells the view. The county record tells you whether you can live there."
+    ],
+    "faq": [
+      [
+        "What makes a land marketplace different from an ordinary listing site?",
+        "A land marketplace has to answer questions a house listing never faces: soil, septic, flood zone, zoning and access. This build puts those checks on every parcel page and points buyers to the local pros they will need, so the site keeps helping after the sale as well as before it."
+      ],
+      [
+        "Why give every county its own page?",
+        "People search for land by place, such as land for sale in one named county. A page for each county gives every one of those searches a real answer: the parcels there and what to know about buying in that area. The county pages link to each other, so search engines can reach the whole site."
+      ],
+      [
+        "How does a pro directory help a land marketplace?",
+        "Buying raw land starts a list of jobs: a survey, a septic check, a well and clearing. A directory of those pros keeps buyers on the site after they pick a lot, makes each listing more useful and gives local pros a reason to join. Each group makes the marketplace better for the other two."
+      ],
+      [
+        "Can KORVANE build a marketplace or directory website?",
+        "Yes. Listings, search filters, maps, directories and member pages are all work KORVANE takes on. A marketplace is much bigger than a five-page site, so it is quoted at a fixed price in writing once the scope is clear. That price only moves if the scope changes, and you own the code at the end."
+      ],
+      [
+        "What structured data does a marketplace page need?",
+        "Most marketplace pages benefit from Organization, WebSite, BreadcrumbList and FAQPage markup, plus a fitting type for the listings themselves. This build uses FAQ and breadcrumb data, so search engines and AI assistants can read the questions on a page and see exactly where that page sits in the site."
+      ]
+    ],
+    "links": [
+      [
+        "custom website design",
+        "website-design.html"
+      ],
+      [
+        "SEO for small businesses",
+        "seo-services.html"
+      ],
+      [
+        "AEO and AI search",
+        "aeo-ai-seo.html"
+      ]
     ]
   },
   {
@@ -39,6 +167,70 @@
       "Market reports",
       "Property inventory",
       "AI assistant"
+    ],
+    "case": "case-commercial-real-estate-website",
+    "keyword": "commercial real estate website design",
+    "meta_title": "Commercial Real Estate Website Design: Live Build | KORVANE",
+    "meta_desc": "A live site KORVANE built for an Orlando commercial real estate firm: services, a property inventory, market reports, asset guides and an AI assistant.",
+    "h1": "Commercial real estate website design for an Orlando firm",
+    "line": "A site for an Orlando commercial real estate firm, with services, a property inventory, published market reports and an AI assistant.",
+    "answer": "This commercial real estate website design is a live KORVANE build for a firm in Orlando, Florida. It explains the firm's services for buyers, sellers, tenants and investors, lists its property inventory, publishes its market reports and asset guides, and adds an AI assistant that answers visitor questions on the page.",
+    "feat_alt": "A market intelligence section with a live submarket tracker beside the heading",
+    "body": [
+      "## What does this firm do?",
+      "The client is a commercial real estate firm working in Orlando and Central Florida. It helps people buy and sell commercial property, lease space and invest. Its visitors are business owners, tenants and investors.",
+      "Before they call, those visitors want to know one thing: does this team really know the local market?",
+      "## What went into this commercial real estate website design?",
+      "KORVANE built the brand site around that question. The site shows the firm's market knowledge in public: published reports on local submarkets, guides by asset type and tools a visitor can use before speaking to anyone. Services, the property inventory and the contact route all sit one click from the home page.",
+      "## Which pages and features does the site have?",
+      "- Service pages for buyers and sellers, tenants and investors",
+      "- A property inventory",
+      "- Published market reports, with a submarket tracker on the home page",
+      "- Asset guides that explain each kind of commercial property",
+      "- Market tools and a blog",
+      "- An AI assistant that answers visitor questions",
+      "- A \"tell us what you need\" button that stays on screen, so a visitor can start a conversation from any page",
+      "- An FAQ with structured data",
+      "## Why publish the research?",
+      "Commercial clients hire people they believe know the market better than they do. A line on a home page cannot show that. Published research can, because a visitor reads it and judges for themselves.",
+      "The reports also give search engines and AI assistants something real to read and cite when someone asks about the local market.",
+      "Anyone can say they know the market. This site shows the work."
+    ],
+    "faq": [
+      [
+        "What should a commercial real estate website include?",
+        "It should include clear services for each kind of client, a property inventory, proof of market knowledge such as reports or guides, and an easy way to start a conversation. Commercial buyers check a firm out before they call, so the site has to answer their first questions without needing a meeting."
+      ],
+      [
+        "Is an AI assistant on a business website worth it?",
+        "It can be, when it answers real questions from the site's own content. On this build the assistant helps visitors find services, listings and market information without filling in a form first. It works well next to clear pages, not in place of them, because people and search engines still read the pages."
+      ],
+      [
+        "Why would a real estate firm publish market reports for free?",
+        "Reports show expertise in a way a sales line cannot. A visitor reads the figures and the reasoning, then decides whether the firm knows its market. Reports also give search engines and AI assistants useful pages to cite, which can put the firm in front of people researching the area."
+      ],
+      [
+        "Can KORVANE add an AI assistant to my website?",
+        "Yes. KORVANE can add an assistant that answers visitor questions from your own pages, planned with the rest of the site so it sends people to the right page or form. Like any extra beyond a five-page site, it is quoted at a fixed price in writing before any work starts."
+      ],
+      [
+        "How do you build trust on a B2B property website?",
+        "Show the work. Publish research, explain each service in plain words, name the area you cover and make every next step obvious. A visitor who has read a market report and an asset guide already knows more about how the firm thinks than one who has only read a slogan."
+      ]
+    ],
+    "links": [
+      [
+        "custom website design",
+        "website-design.html"
+      ],
+      [
+        "AEO and AI search",
+        "aeo-ai-seo.html"
+      ],
+      [
+        "blog writing that brings in searchers",
+        "blog-writing.html"
+      ]
     ]
   },
   {
@@ -53,6 +245,69 @@
       "SEO copy",
       "Lead magnet",
       "FAQ schema"
+    ],
+    "case": "case-seo-landing-page",
+    "keyword": "seo landing page example",
+    "meta_title": "SEO Landing Page Example: A Live Build | KORVANE",
+    "meta_desc": "A long-form landing page KORVANE wrote and built to rank for owner-financed land searches: question headings, a comparison table, an FAQ and a free guide.",
+    "h1": "SEO landing page example: one long page written to rank",
+    "line": "A long-form landing page for owner-financed Florida land, written to rank in search and turn readers into leads.",
+    "answer": "This SEO landing page example is a live KORVANE build for a Florida company that sells land on owner financing. It is one long page that answers buyer questions in order: how owner financing works, how it compares with a bank loan, what the payments look like and how to start. A free land guide turns readers into leads.",
+    "feat_alt": "A comparison table that sets a bank loan against owner financing, step by step",
+    "body": [
+      "## What does this business do?",
+      "The client sells vacant Florida land and finances it directly, so a buyer pays the seller each month instead of a bank. People search for exactly that, with phrases about owner-financed land and buying land without a bank.",
+      "## How was this SEO landing page example built?",
+      "KORVANE wrote and built a single page to rank for those searches. Each main heading is a question buyers type into Google, answered straight away underneath. The page ends with a form that sends the reader a free land guide.",
+      "## What is on the page?",
+      "- A short menu that jumps to each part: the comparison, the numbers, how it works and the FAQ",
+      "- Question headings, each one a search buyers make",
+      "- A bank-versus-owner comparison table",
+      "- The payment numbers set out plainly, with nothing tucked into fine print",
+      "- Sections on where the land is and who buys it",
+      "- Steps from picking a lot to holding the deed",
+      "- An FAQ with structured data",
+      "- A free guide download form",
+      "## Why write a landing page this long?",
+      "Because the searcher wants the whole answer. Someone asking how to buy land without a bank wants to understand the deal before they hand over an email address. A long page that answers each question in turn earns that, and it gives Google and AI assistants a full, clear page to show.",
+      "The question headings do two jobs. Readers skim them to find their question, and answer engines can lift each heading with the paragraph under it.",
+      "A short page asks for trust. A long page that answers everything earns it."
+    ],
+    "faq": [
+      [
+        "What is an SEO landing page?",
+        "An SEO landing page is a single page written to rank for one search and to turn the people who find it into leads. It answers the searcher's question in full, uses that search phrase in its headings, and ends with one clear next step, such as a free guide or a call."
+      ],
+      [
+        "How long should an SEO landing page be?",
+        "As long as the searcher needs and no longer. For a big decision like buying land, that means covering how it works, the costs, the risks and the steps. Check what ranks for your search today, then answer the same questions more clearly. Padding a page to hit a word count does not help."
+      ],
+      [
+        "Should landing page headings be written as questions?",
+        "Often, yes. Question headings match the way people search and the way they talk to AI assistants. When each heading is a real buyer question with a direct answer underneath, readers find their answer fast and search engines can show that part of the page on its own."
+      ],
+      [
+        "Why offer a free guide on a landing page?",
+        "A free guide gives readers who are not ready to call a reason to leave their email. It turns an anonymous visit into a lead you can follow up with. The guide should answer a question the page raises, so asking for it feels like the natural next step rather than a trade."
+      ],
+      [
+        "How is a search landing page different from an ad landing page?",
+        "A search landing page is written to be found, so it carries more text and answers many related questions. An ad landing page gets its visitors from the ad, so it can stay short and focus on one action. This build is the search kind. Our conversion landing page build shows the short kind."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "SEO for small businesses",
+        "seo-services.html"
+      ],
+      [
+        "landing page or website: which you need",
+        "journal_landing-page-vs-website.html"
+      ]
     ]
   },
   {
@@ -67,6 +322,69 @@
       "Conversion design",
       "Lead form",
       "Speed"
+    ],
+    "case": "case-lead-generation-landing-page",
+    "keyword": "lead generation landing page example",
+    "meta_title": "Lead Generation Landing Page Example | KORVANE",
+    "meta_desc": "A live single-offer landing page KORVANE built for a Florida land company: one promise, trust badges, quick facts and a claim form on the first screen.",
+    "h1": "Lead generation landing page example: one offer, one form",
+    "line": "A fast single-offer landing page for Florida land, with the claim form on the first screen.",
+    "answer": "This lead generation landing page example is a live KORVANE build for a Florida land company. It makes one promise, backs it with trust badges and a quick-facts panel, and puts a short claim form on the first screen. Everything below the form answers the doubts that stop people filling it in.",
+    "feat_alt": "The quick facts panel near the top of the owner-financed land page",
+    "body": [
+      "## What does this business do?",
+      "The client sells Florida land on owner financing. This page has one job: getting a visitor to claim a land credit and a free land guide. Some visitors arrive ready to act, so the page lets them do it straight away.",
+      "## How was this lead generation landing page example built?",
+      "KORVANE built a single-offer page with no menu to wander off into. The header holds only a phone number. The first screen carries the promise, the trust badges, the quick facts and the claim form, and the page is kept light so it loads fast on a phone.",
+      "## What is on the page?",
+      "- One headline that states the offer",
+      "- Trust badges and a quick-facts panel next to the form",
+      "- A short claim form above the fold, meaning on the first screen before any scrolling",
+      "- A section on why buying land is hard, then how owner financing works, step by step",
+      "- The monthly cost in plain words, and owner financing set against a bank loan",
+      "- An introduction to the person who answers the phone",
+      "- A section on what happens if a buyer picks the wrong lot",
+      "- An FAQ that answers the last doubts, then the form again",
+      "## Why keep it to one offer?",
+      "Every extra link is a way out. A page with one promise and one form gives the visitor nothing to do except decide.",
+      "The rest of the page is there for the people who scroll. It answers their doubts in the order they come up: is this real, what does it cost, who am I dealing with, and what if I change my mind.",
+      "A website gives people choices. A landing page gives them one good one."
+    ],
+    "faq": [
+      [
+        "What makes a lead generation landing page work?",
+        "One clear offer, a form that asks for little and proof close to the form. Then answers to the doubts that stop people, placed in the order they come up. This page puts the offer, trust badges, quick facts and the form on the first screen, so a ready visitor can act without scrolling at all."
+      ],
+      [
+        "Should a landing page have a menu?",
+        "Usually not. A menu gives visitors other places to go, and every click away is a visitor who did not fill in the form. This page has no menu, only a phone number in the header, so people can either claim the offer or call. Keep the full menu for the main website."
+      ],
+      [
+        "How many fields should a landing page form have?",
+        "As few as you can act on. Ask only for what you need to follow up, often a name, an email and a phone number. Every extra field gives people one more reason to stop. If you need more detail, ask for it on the first call instead of in the form."
+      ],
+      [
+        "Why put the form above the fold?",
+        "Above the fold means the part of the page a visitor sees before scrolling. Some people arrive ready to act, and a form on the first screen lets them do it at once. The rest of the page then serves the visitors who need more reassurance before they are willing to fill it in."
+      ],
+      [
+        "Does a fast landing page really matter?",
+        "Yes. People who tap an ad or a link on a phone leave when a page is slow to appear. This page is kept light so the offer and the form show up quickly. Speed is also part of how Google judges page experience, so a fast page helps in search as well as with visitors."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "sales funnels",
+        "sales-funnels.html"
+      ],
+      [
+        "website speed and conversion fixes",
+        "website-optimization.html"
+      ]
     ]
   },
   {
@@ -81,6 +399,69 @@
       "Quiz funnel",
       "Lead magnet",
       "Buyer FAQ"
+    ],
+    "case": "case-quiz-funnel-landing-page",
+    "keyword": "quiz funnel landing page",
+    "meta_title": "Quiz Funnel Landing Page: A Live Build | KORVANE",
+    "meta_desc": "A story-led landing page KORVANE built for Florida land buyers: what the county allows, what land really costs, then a short quiz for a free report.",
+    "h1": "Quiz funnel landing page: a story that ends in a free report",
+    "line": "A story-led landing page for Florida land buyers that trades a short quiz for a free report on their county and plan.",
+    "answer": "This quiz funnel landing page is a live KORVANE build for a Florida land company. It tells the story of what buyers should know before signing: what their county allows, what cheap land really costs and how owner financing works. A short quiz then gives each visitor a free report for their own county and plan.",
+    "feat_alt": "A dark story section asking what cheap Florida land really costs, above an aerial photo of cleared lots",
+    "body": [
+      "## What does this business do?",
+      "The client sells Florida land on owner financing. Cheap land can come with costs and county rules a buyer only finds out about later. The client wanted a page that puts those facts in the open before anyone buys.",
+      "## How was this quiz funnel landing page built?",
+      "KORVANE built a dark, story-led page that moves from night towards first light as the reader scrolls, one buyer question at a time. At the end, a short quiz asks about the buyer's county and plans, and trades the answers for a free report.",
+      "## What is on the page?",
+      "- A story told in time stamps, from before dawn to daylight",
+      "- What cheap Florida land really costs, from taxes to septic, power and a survey",
+      "- How owner financing works, in short steps",
+      "- What a buyer can put on the land: an RV, a home or a homestead",
+      "- Why the owner finances the land herself",
+      "- The company's lot swap promise, in plain words",
+      "- An FAQ with the questions buyers actually ask",
+      "- The quiz and the free report at the end",
+      "## Why use a quiz instead of a plain form?",
+      "A plain form asks for something and gives a vague promise back. A quiz gives the visitor something specific to them: a report about their county and their plan. People share details more readily when what comes back is about their own situation, and the client learns what each lead is planning before the first call.",
+      "The story does the warming up. By the time readers reach the quiz, they have seen the hidden costs and the county rules, so the report feels like the obvious next step.",
+      "A form asks for an email. A quiz gives an answer first."
+    ],
+    "faq": [
+      [
+        "What is a quiz funnel?",
+        "A quiz funnel is a page, or a short run of pages, that asks a visitor a few questions and then gives them a result based on their answers in exchange for their contact details. It works because the result is personal, and the answers tell the business what each lead wants before anyone picks up the phone."
+      ],
+      [
+        "When does a quiz work better than a contact form?",
+        "A quiz works better when buyers have different situations that change the answer, such as which county they are in or what they plan to build. A contact form works when the next step is the same for everyone. If you ask the same few questions on every first call, a quiz can ask them first."
+      ],
+      [
+        "What is a story-led landing page?",
+        "A story-led landing page walks the reader through a problem in order, like chapters, before it makes its offer. This build uses the hours before dawn as its thread, with each section revealing another thing a land buyer should know. The story keeps people reading until the offer makes sense."
+      ],
+      [
+        "Does a long, animated landing page hurt speed or SEO?",
+        "It does not have to. Keep the text in the page's HTML, size images for phones and load the motion after the words. Then the page reads well to search engines and AI assistants, and the animation adds feeling without hiding anything. Test it on a real phone before it goes live."
+      ],
+      [
+        "Can KORVANE build a quiz or calculator into a page?",
+        "Yes. Quizzes, calculators and other small tools can sit inside a landing page or a full site. KORVANE plans the questions with you, decides what the visitor gets back and sends the results to wherever your leads go. Extras like this are quoted at a fixed price in writing before work starts."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "sales funnels",
+        "sales-funnels.html"
+      ],
+      [
+        "whether a small business needs a sales funnel",
+        "journal_what-is-a-sales-funnel.html"
+      ]
     ]
   }
 ]

@@ -1,4 +1,4 @@
-/* UNLEESH — work detail template */
+/* KORVANE: work detail template */
 
 /* hero: title set over the case still */
 .pj-ui { justify-content: space-between; }
@@ -7,7 +7,7 @@
 .pj-back svg { width: 16px; height: 16px; transform: rotate(180deg); transition: transform var(--d-fast) var(--ease-out); }
 .pj-back:hover svg { transform: rotate(180deg) translateX(4px); }
 .pj-index { font-family: var(--f-mono); font-size: var(--t-label-l); letter-spacing: 0.1em; white-space: nowrap; }
-.pj-index em { font-style: normal; color: var(--ink-2); padding: 0 4px; }
+.pj-index em { font-style: normal; color: var(--white); padding: 0 4px; }
 .pj-title-row { display: grid; grid-template-columns: minmax(0, 8fr) minmax(260px, 4fr); gap: var(--gap); align-items: end; }
 .pj-h1 { font-size: clamp(40px, 7vw, 120px); line-height: 0.85; mix-blend-mode: exclusion; }
 .pj-side { display: flex; flex-direction: column; gap: 16px; padding-bottom: 8px; }
@@ -29,7 +29,7 @@
   padding: var(--section) var(--gutter) clamp(48px, 6vw, 96px);
 }
 .pj-overviews .ov .bracket-label { display: block; margin-bottom: 16px; }
-.pj-overviews .ov p { color: var(--ink-2); font-weight: 300; max-width: 42ch; }
+.pj-overviews .ov p { color: var(--white); font-weight: 300; max-width: 42ch; }
 
 .pj-tags { display: flex; flex-wrap: wrap; margin: 0 var(--gutter) var(--section); border-top: 1px solid var(--line); }
 .pj-tags li { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; padding: 14px 24px; border-right: 1px solid var(--line); border-bottom: 1px solid var(--line); }
@@ -94,10 +94,10 @@
 .pj-pager a:hover { background: var(--bg-3); }
 .pj-pager svg { width: 22px; height: 22px; }
 .pj-share { display: flex; gap: 24px; }
-.pj-share a { color: var(--ink-2); transition: color var(--d-fast); }
+.pj-share a { color: var(--white); transition: color var(--d-fast); }
 .pj-share a:hover { color: var(--white); }
 .pj-share svg { width: 22px; height: 22px; }
-.pj-contact { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; color: var(--ink-2); }
+.pj-contact { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; color: var(--white); }
 .pj-contact a { color: var(--ink); }
 
 @media (max-width: 1023px) {
@@ -113,3 +113,17 @@
   .pj-top .chip { order: 3; }
   .pj-h1 { font-size: clamp(36px, 11vw, 64px); }
 }
+
+/* shared inner-page text set full white on this page (inner.css still greys it elsewhere) */
+body[data-page="project"] :is(.bracket-label, .in-para, .in-eyebrow, .in-strip .gloss, .in-stats span, .acc-panel p, .acc-head .gloss, .acc-head .acc-idx, .acc-head svg) { color: var(--white); }
+
+/* concept page additions: hero action, section headings in the label style, quote links */
+.pj-cta { display: inline-block; margin-top: 20px; padding: 12px 20px; border: 1px solid var(--white); font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); transition: background var(--d-fast), color var(--d-fast); }
+.pj-cta:hover, .pj-cta:focus-visible { background: var(--white); color: var(--bg); }
+.pj-overviews .ov h2.bracket-label { font-weight: 400; font-stretch: 100%; line-height: 1.4; letter-spacing: 0.08em; }
+.pj-note .in-statement { max-width: 32ch; }
+.pj-note-links { grid-column: 4 / 12; margin-top: 8px; }
+@media (max-width: 1023px) { .pj-note-links { grid-column: 1 / -1; } }
+.pj-side { min-width: 0; }
+.pj-side .bracket-label { white-space: normal; }
+.pj-top .chip { color: var(--white); border-color: var(--white); }

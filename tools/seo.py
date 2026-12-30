@@ -24,8 +24,8 @@ ROOT = os.path.dirname(HERE)
 
 SITE = {
     'url': 'https://unleeshai.com',
-    'name': 'UnleeshAI',
-    'wordmark': 'UNLEESH',
+    'name': 'KORVANE',
+    'wordmark': 'KORVANE',
     'email': 'hello@unleeshai.com',
     'city': '',        # remote studio: no city or region is published
     'region': '',
@@ -33,9 +33,9 @@ SITE = {
     'area_served': 'United States',
     'founded': '2026',
     'locale': 'en_US',
-    'summary': ('UnleeshAI (wordmark UNLEESH) is a remote web design studio serving clients across the US. '
-                'It designs and hand-codes custom websites and landing pages, then grows their visibility '
-                'and conversion with SEO, AEO and AIO (also called GEO or AI SEO), content, and sales funnels.'),
+    # canonical 25-word description (run folder foundation.md): keep word for word everywhere
+    'summary': ('KORVANE is a remote web studio that designs and hand-codes custom websites for US businesses, '
+                'then does the SEO and AI search work that gets them found.'),
     'services': ['Custom website design and development', 'Landing pages', 'SEO', 'AEO and AIO',
                  'Sales funnels', 'Blog and content writing', 'Traffic generation', 'Website optimization'],
     'knows_about': ['Custom web design', 'Website design', 'Web development', 'Landing pages',
@@ -48,44 +48,41 @@ SITE = {
 
 OG_W, OG_H = 1200, 630
 TODAY = datetime.date.today().isoformat()
+ARTICLES_UPDATED = '2026-12-30'  # matches the visible 'Last updated' line in tools/article-template.html
 
 # Hand-written copy for the static pages. Titles stay under ~60 chars, descriptions 140-160.
 STATIC = {
     'index.html': dict(
         path='/', kind='home', img='V76',
-        img_alt='UnleeshAI: custom websites built to be found',
-        title='Custom Website Design, SEO, AEO and AI Search | UnleeshAI',
-        desc=('UnleeshAI is a web design studio that builds custom, hand-coded websites and landing pages, '
-              'then gets them found on Google and in AI answers with SEO and AEO.')),
+        img_alt='KORVANE: custom websites built to be found',
+        title='Custom Website Design, SEO and AI Search | KORVANE',
+        desc=('KORVANE designs and hand-codes custom websites for US businesses, live in two to four days '
+              'from $499, then gets them found on Google and in AI answers.')),
     'about.html': dict(
         path='/about.html', kind='AboutPage', img='V36', crumb='About',
-        title='About UnleeshAI: Web Design, SEO and AI Search Studio',
-        desc=('How UnleeshAI works: a remote web design studio for custom websites, SEO, AEO and sales '
-              'funnels, run on a six-phase process from first call to launch.')),
+        title='About KORVANE: Remote Web Design and AI Search Studio',
+        desc=('KORVANE is a remote web studio that hand-codes custom websites for US businesses, then does the SEO and AI search work that gets them found.')),
     'work.html': dict(
         path='/work.html', kind='CollectionPage', img='V40M', crumb='Work',
-        title='Web Design Portfolio: Live Sites and Concepts | UnleeshAI',
-        desc=('The UnleeshAI web design portfolio: live client websites we built and shipped, plus ten '
-              'concept flagships across ten sectors, all hand-coded.')),
+        title='Web Design Portfolio: Live Sites and Concepts | KORVANE',
+        desc=('The KORVANE web design portfolio: six live sites built for real estate businesses, then ten self-initiated concept sites, each labelled as a concept.')),
     'services.html': dict(
         path='/services.html', kind='CollectionPage', img='V09', crumb='Services',
-        title='Web Design, SEO and AI Search Services | UnleeshAI',
-        desc=('Eight services from one studio: custom website design, landing pages, SEO, AEO and AI SEO, '
-              'sales funnels, blog writing, website optimization and traffic generation.')),
+        title='Web Design, SEO and AI Search Services | KORVANE',
+        desc=('KORVANE services: custom websites from $499, landing pages, sales funnels, speed fixes, SEO, AI search, blog writing and traffic. Fixed quotes.')),
     'lab.html': dict(
         path='/lab.html', kind='CollectionPage', img='V55', crumb='Labs',
-        title='Labs: AI Visual & Web Motion Experiments | UnleeshAI',
-        desc=('UnleeshAI Labs: 25 experiments in web motion design, AI motion imagery and '
-              'commercial image generation, filterable by stream with a captioned lightbox.')),
+        title='KORVANE Labs: Web Motion and AI Visual Experiments',
+        desc=('KORVANE Labs: 25 self-initiated experiments in web motion design, AI video loops and product image generation. None were made for a client.')),
     'contact.html': dict(
         path='/contact.html', kind='ContactPage', img='V21', crumb='Contact',
-        title='Contact UnleeshAI: Get a Website, SEO or AEO Quote',
-        desc=('Send UnleeshAI a brief for a website, landing page, SEO or AI search project. Five-page sites '
-              'from $499, most live in 2 to 4 days. Replies in two working days.')),
+        title='Contact KORVANE: Get a Website, SEO or AEO Quote',
+        desc=('Send KORVANE a brief for a website, landing page, SEO or AI search project. Five-page sites '
+              'from $499. A real person replies within two working days.')),
     'blog.html': dict(
         path='/blog.html', kind='Blog', img='V28', crumb='Journal',
-        title='Journal: Web Design, SEO and AI Search Answers | UnleeshAI',
-        desc=('The UnleeshAI journal: plain answers on website cost, SEO timelines, AEO, landing pages '
+        title='Journal: Web Design, SEO and AI Search Answers | KORVANE',
+        desc=('The KORVANE journal: plain answers on website cost, SEO timelines, AEO, landing pages '
               'and sales funnels, plus field notes on web design and motion.')),
 }
 
@@ -176,7 +173,7 @@ WEBSITE_ID = SITE['url'] + '/#website'
 def org_node():
     node = {
         '@type': 'Organization', '@id': ORG_ID,
-        'name': SITE['name'], 'alternateName': SITE['wordmark'],
+        'name': SITE['name'], **({'alternateName': SITE['wordmark']} if SITE['wordmark'] != SITE['name'] else {}),
         'url': SITE['url'] + '/', 'email': SITE['email'],
         'logo': {'@type': 'ImageObject', 'url': abs_url('/assets/icons/icon-512.png'), 'width': 512, 'height': 512},
         'image': abs_url('/assets/og/index.jpg'),
@@ -198,7 +195,7 @@ def org_node():
 
 def website_node():
     return {'@type': 'WebSite', '@id': WEBSITE_ID, 'url': SITE['url'] + '/', 'name': SITE['name'],
-            'alternateName': SITE['wordmark'], 'publisher': {'@id': ORG_ID}, 'inLanguage': 'en'}
+            **({'alternateName': SITE['wordmark']} if SITE['wordmark'] != SITE['name'] else {}), 'publisher': {'@id': ORG_ID}, 'inLanguage': 'en'}
 
 
 def crumbs(url, trail):
@@ -225,7 +222,7 @@ def faq_node(page_html, url):
     if not pairs:
         return None
     return {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
-        {'@type': 'Question', 'name': re.sub(r'\b(aeo|aio|seo|geo|ai)\b', lambda m: m.group(1).upper(), ' '.join(text_of(q)).capitalize()),
+        {'@type': 'Question', 'name': ' '.join(text_of(q)),
          'acceptedAnswer': {'@type': 'Answer', 'text': ' '.join(text_of(a))}} for q, a in pairs]}
 
 
@@ -248,7 +245,7 @@ def lab_node(title, cat, slot, still, date):
         node['contentUrl'] = abs_url(f'/assets/img/{slot}.webp')
     else:
         node['contentUrl'] = abs_url(f'/assets/video/{slot}.mp4')
-        node['description'] = f'{title.title()}: a {LAB_STREAMS.get(cat, cat).lower()} loop from UnleeshAI Labs.'
+        node['description'] = f'{title.title()}: a {LAB_STREAMS.get(cat, cat).lower()} loop from {SITE["name"]} Labs.'
         node['thumbnailUrl'] = abs_url('/assets/og/lab.jpg')
     return node
 
@@ -313,13 +310,16 @@ def head_block(p):
 
 
 def apply_head(filename, p):
-    path = os.path.join(ROOT, filename)
-    s = read(path)
-    for pat in STRIP:
-        s = re.sub(pat, '', s, flags=re.S)
-    anchor = re.search(r'<meta name="viewport"[^>]*>\n', s)
-    s = s[:anchor.end()] + head_block(p) + s[anchor.end():]
-    write(path, s)
+    # the home page is rebuilt from tools/nd-template.html, so its head goes into the template too
+    targets = [filename] + (['tools/nd-template.html'] if filename == 'index.html' else [])
+    for t in targets:
+        path = os.path.join(ROOT, t)
+        s = read(path)
+        for pat in STRIP:
+            s = re.sub(pat, '', s, flags=re.S)
+        anchor = re.search(r'<meta name="viewport"[^>]*>\n', s)
+        s = s[:anchor.end()] + head_block(p) + s[anchor.end():]
+        write(path, s)
 
 
 # ------------------------------------------------------------------ pages
@@ -332,7 +332,7 @@ def static_pages(projects, articles):
         extra = {}
         if filename == 'work.html':
             live = live_sites()
-            shipped = [{'@type': 'ListItem', 'position': i, 'item': {
+            shipped = [{'@type': 'ListItem', 'position': i, 'url': abs_url(f'/{s["case"]}.html'), 'item': {
                 '@type': 'WebSite', 'name': s['title'], 'url': s['url'], 'description': s['desc'],
                 'genre': s['sector'], 'creator': {'@id': ORG_ID},
                 'image': abs_url(f'/assets/img/live/{s["slug"]}-desk.webp')}}
@@ -357,7 +357,7 @@ def static_pages(projects, articles):
         graph.append(page_node(m['kind'], url, m['title'], m['desc'], abs_url('/' + og), extra))
         if m['kind'] != 'home':
             graph.append(crumbs(url, [(m['crumb'], m['path'])]))
-        if filename == 'contact.html':
+        if filename in ('contact.html', 'about.html', 'lab.html', 'services.html'):
             faq = faq_node(read(os.path.join(ROOT, filename)), url)
             if faq:
                 graph.append(faq)
@@ -371,8 +371,8 @@ def case_pages(projects):
         filename, path = f'work_{p["slug"]}.html', f'/work_{p["slug"]}.html'
         url, name = abs_url(path), p['title'].title()
         og = og_image(p['banner'], f'work_{p["slug"]}')
-        title = f'{name}: {p["type"]} Concept | UnleeshAI'
-        desc = clip(f'{p["line"]} A studio concept by UnleeshAI.')
+        title = f'{name}: {p["type"]} Concept | {SITE["name"]}'
+        desc = clip(f'{p["line"]} A studio concept by {SITE["name"]}.')
         work = {'@type': 'CreativeWork', '@id': url + '#work', 'name': name, 'headline': p['line'],
                 'description': f'{p["ov1"]} {p["result"]}', 'genre': p['type'],
                 'keywords': ', '.join(p['services']), 'creator': {'@id': ORG_ID},
@@ -381,6 +381,9 @@ def case_pages(projects):
         graph = [org_node(), website_node(),
                  page_node('WebPage', url, title, desc, abs_url('/' + og), {'mainEntity': {'@id': url + '#work'}}),
                  work, crumbs(url, [('Work', '/work.html'), (name, path)])]
+        faq = faq_node(read(os.path.join(ROOT, filename)), url)
+        if faq:
+            graph.append(faq)
         pages.append((filename, dict(path=path, title=title, desc=desc, og=og, graph=graph,
                                      img_alt=f'{name}: {p["type"]} concept by {SITE["wordmark"]}')))
     return pages
@@ -392,11 +395,11 @@ def article_pages(articles):
         filename, path = f'journal_{a["slug"]}.html', f'/journal_{a["slug"]}.html'
         url = abs_url(path)
         og = og_image(a['img'], f'journal_{a["slug"]}')
-        title = a['title'] if len(a['title']) > 52 else f'{a["title"]} | UnleeshAI'
+        title = a['title'] if len(a['title']) > 52 else f'{a["title"]} | {SITE["name"]}'
         desc = clip(a['deck'])
         words = sum(len(plain(b).split()) for b in a['body'])
         post = {'@type': 'BlogPosting', '@id': url + '#article', 'headline': a['title'], 'description': a['deck'],
-                'datePublished': iso(a['date']), 'dateModified': iso(a['date']), 'articleSection': a['cat'],
+                'datePublished': iso(a['date']), 'dateModified': ARTICLES_UPDATED, 'articleSection': a['cat'],
                 'wordCount': words, 'timeRequired': f'PT{a["read"].split()[0]}M', 'inLanguage': 'en',
                 'image': abs_url('/' + og), 'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID},
                 'isPartOf': {'@id': abs_url('/blog.html') + '#webpage'},
@@ -444,9 +447,15 @@ def service_pages(services):
 
 
 def not_found_page():
-    return ('404.html', dict(path='/404.html', title='Page not found | UnleeshAI',
-                             desc='This page does not exist. Head back to the UnleeshAI home page, the work or the journal.',
-                             og='assets/og/index.jpg', robots='noindex, follow', img_alt='UNLEESH studio', graph=None))
+    return ('404.html', dict(path='/404.html', title='Page not found | KORVANE',
+                             desc='This page does not exist. Head back to the KORVANE home page, the work or the journal.',
+                             og='assets/og/index.jpg', robots='noindex, follow', img_alt='KORVANE studio', graph=None))
+
+
+def thank_you_page():
+    return ('thank-you.html', dict(path='/thank-you.html', title='Thanks, your message is in | KORVANE',
+                                   desc='Your message reached KORVANE. A real person replies within two working days.',
+                                   og='assets/og/index.jpg', robots='noindex, follow', img_alt='KORVANE studio', graph=None))
 
 
 # ------------------------------------------------------------------ site files
@@ -475,7 +484,7 @@ AI_AGENTS = ['GPTBot', 'OAI-SearchBot', 'ChatGPT-User', 'ClaudeBot', 'Claude-Sea
 def robots():
     ai = '\n\n'.join(f'User-agent: {a}\nAllow: /' for a in AI_AGENTS)
     write(os.path.join(ROOT, 'robots.txt'),
-          '# UnleeshAI: search engines and AI answer engines are welcome to crawl and cite this site.\n'
+          '# KORVANE: search engines and AI answer engines are welcome to crawl and cite this site.\n'
           'User-agent: *\nAllow: /\nDisallow: /tools/\nDisallow: /docs/\nDisallow: /assets/raw/\nDisallow: /assets/raw-tech/\n\n'
           f'{ai}\n\nSitemap: {SITE["url"]}/sitemap.xml\n')
 
@@ -488,7 +497,7 @@ def live_sites():
 
 def llms(projects, articles):
     u = SITE['url']
-    lines = [f'# {SITE["name"]} ({SITE["wordmark"]})', '', f'> {SITE["summary"]}', '',
+    lines = [f'# {SITE["name"]}' + (f' ({SITE["wordmark"]})' if SITE['wordmark'] != SITE['name'] else ''), '', f'> {SITE["summary"]}', '',
              f'- Website: {u}/', f'- Email: {SITE["email"]}',
              (f'- Location: {SITE["city"]}, {SITE["region"]}, USA' if SITE['city']
               else f'- Location: Remote studio, serving clients across the {SITE["area_served"]}'),
@@ -504,7 +513,8 @@ def llms(projects, articles):
     lines += ['', '## Services', '']
     lines += [f'- [{s["name"]}]({u}/{s["slug"]}.html): {s["deck"]}' for s in load_services()]
     lines += ['', '## Live websites built by the studio', '']
-    lines += [f'- [{s["title"]}]({s["url"]}): {s["sector"]}. {s["desc"]}' for s in live_sites()]
+    lines += [f'- [{s["title"]}]({abs_url("/" + s["case"] + ".html")}): {s["sector"]}. {s["line"]} Live site: {s["url"]}'
+              for s in live_sites()]
     lines += ['', '## Concept case studies', '']
     lines += [f'- [{p["title"].title()}]({u}/work_{p["slug"]}.html): {p["type"]}. {p["line"]}' for p in projects]
     lines += ['', '## Journal', '']
@@ -547,6 +557,7 @@ def main():
              + case_pages(projects) + article_pages(articles))
     if os.path.exists(os.path.join(ROOT, '404.html')):
         pages.append(not_found_page())
+        pages.append(thank_you_page())
     for filename, p in pages:
         apply_head(filename, p)
     sitemap(pages, articles)

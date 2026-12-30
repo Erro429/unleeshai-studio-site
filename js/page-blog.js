@@ -1,4 +1,4 @@
-/* UNLEESH — journal index: row reveal, cursor previews, subscribe strip */
+/* KORVANE: journal index: row reveal, cursor previews, subscribe strip */
 import { reducedMotion } from './core.js';
 import { initInner, initRowPreview } from './inner.js';
 import { deliver } from './forms.js';

@@ -1,4 +1,4 @@
-/* UNLEESH — contact: kinetic header drift, form validation, modals */
+/* KORVANE: contact: kinetic header drift, form validation, modals */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
 import { initInner } from './inner.js';

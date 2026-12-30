@@ -1,16 +1,17 @@
-/* UNLEESH — design tokens */
+/* KORVANE: design tokens */
 :root {
   /* colour */
   --bg: #030303;
   --bg-2: #0a0a0a;
   --bg-3: #111111;
-  --ink: #ededed;
-  --ink-2: #9a9a9a;
-  --ink-3: #5c5c5c;
+  /* black and white only (owner, Dec 30): no grey text */
+  --ink: #ffffff;
+  --ink-2: #ffffff;
+  --ink-3: #ffffff;
   --line: rgba(255, 255, 255, 0.12);
   --line-strong: rgba(255, 255, 255, 0.28);
   --white: #ffffff;
-  --error: #ff4d4d;
+  --error: #ffffff;
 
   /* type */
   --f-display: "Archivo", "Inter Tight", sans-serif;

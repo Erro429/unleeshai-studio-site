@@ -1,4 +1,4 @@
-/* UNLEESH — Nudot-exact home: archive of selected works.
+/* KORVANE: Nudot-exact home: archive of selected works.
    Sticky title, six works rise over it: clip-wipe entrance, per-item scrubbed drift, title exits upward. */
 const SPEEDS = [12, 18, 10, 20, 15, 22];   // per-item drift in yPercent: the different depths
 

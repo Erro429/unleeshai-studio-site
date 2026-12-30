@@ -1,0 +1,44 @@
+/* KORVANE: live build case page (case-*.html), layered on article.css */
+
+/* main button: white pill, inverts on hover */
+.cs-visit {
+  display: inline-flex; align-items: center; justify-content: center; gap: 10px; align-self: flex-start;
+  min-height: 52px; padding: 0 28px; border: 1px solid var(--white); border-radius: 999px;
+  background: var(--white); color: #000; font-family: var(--f-mono); font-size: var(--t-label);
+  letter-spacing: 0.08em; text-transform: uppercase; transition: background 0.3s, color 0.3s;
+}
+.cs-visit svg { width: 16px; height: 16px; }
+.cs-visit:hover { background: transparent; color: var(--white); }
+.cs-visit:focus-visible { outline: 2px solid var(--white); outline-offset: 4px; }
+
+.cs-chips { display: flex; flex-wrap: wrap; gap: 6px; max-width: 260px; }
+.cs-chips li { font-family: var(--f-mono); font-size: var(--t-label-s); text-transform: uppercase; letter-spacing: 0.06em; color: var(--white); border: 1px solid var(--line-strong); border-radius: 99px; padding: 4px 10px; }
+.ar-body .ar-meta li span { color: var(--white); }
+
+/* screenshots: two desktop captures, one phone capture beside them */
+.cs-gallery { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 16px; margin: 20px 0; }
+.cs-shot { margin: 0; display: flex; flex-direction: column; gap: 10px; min-width: 0; }
+.cs-shot img { display: block; width: 100%; height: auto; border: 1px solid var(--line-strong); border-radius: 6px; background: #111; }
+.cs-shot.is-wide { grid-column: 1; }
+.cs-shot.is-phone { grid-column: 2; grid-row: 1 / span 2; align-self: start; position: sticky; top: 120px; }
+.cs-shot figcaption { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.08em; text-transform: uppercase; color: var(--white); }
+
+.cs-action { display: flex; flex-direction: column; gap: 18px; margin-top: 28px; padding: 32px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
+.cs-action h2 { margin-top: 0; }
+.ar-col .cs-after { font-size: 15px; }
+.cs-cases { margin-top: -8px; }
+
+@media (max-width: 767px) {
+  .cs-gallery { grid-template-columns: minmax(0, 1fr); }
+  .cs-shot.is-wide, .cs-shot.is-phone { grid-column: 1; grid-row: auto; position: static; }
+  .cs-shot.is-phone { width: 60%; justify-self: center; }
+  .cs-visit { width: 100%; }
+}
+
+/* the hero plate is a screenshot full of its own text: push it back so the h1 reads first */
+.cs-hero .in-plate.is-dim img { opacity: 0.28; filter: saturate(0.5) blur(3px); }
+/* phones: long single words in the h1 (MARKETPLACE, GENERATION) must fit the column */
+@media (max-width: 767px) {
+  .cs-hero .ar-title-row > * { min-width: 0; }
+  .cs-hero .ar-h1 { font-size: clamp(26px, 7.8vw, 56px); overflow-wrap: anywhere; }
+}

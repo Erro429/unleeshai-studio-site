@@ -1,4 +1,4 @@
-/* UNLEESH — motion core: Lenis + GSAP wiring, shared primitives */
+/* KORVANE: motion core: Lenis + GSAP wiring, shared primitives */
 export const reducedMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
 export let lenis = null;

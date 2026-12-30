@@ -1,4 +1,4 @@
-/* UNLEESH — bootstrap: chrome + per-page init */
+/* KORVANE: bootstrap: chrome + per-page init */
 import {
   initSmoothScroll, initReveals, initRolls, initCounters, initStatus,
   initCursorDot, initBackTop, initScrollInd,

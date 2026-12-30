@@ -1,4 +1,4 @@
-/* UNLEESH — shared chrome: header, menu overlay, footer, preloader, transition layer */
+/* KORVANE: shared chrome: header, menu overlay, footer, preloader, transition layer */
 import { icon } from './icons.js';
 import { stopScroll, startScroll, reducedMotion, seenPreloader, markPreloaderSeen, makeRoll, lenis } from './core.js';
 

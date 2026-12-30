@@ -3,6 +3,7 @@
 
   work.html            <- tools/work-template.html    + tools/projects.json
   work_<slug>.html     <- tools/detail-template.html  + tools/projects.json
+  case-<slug>.html     <- tools/live-template.html    + tools/live.json (one page per live client build)
   blog.html            <- tools/journal-template.html + tools/journal.json
   journal_<slug>.html  <- tools/article-template.html + tools/journal.json
   services.html        <- tools/services-template.html + tools/services.json
@@ -102,7 +103,7 @@ def work_card(p, i, n):
         f'          <div class="wk-media reveal-img"><img src="assets/img/{p["img"]}.webp{V}" alt="{esc(p["title"])}" loading="{"eager" if i < 2 else "lazy"}">{video}</div>\n'
         f'          <div class="wk-meta">\n'
         f'            <span class="wk-idx tabular">{i + 1:02d} <em>//</em> {n:02d}</span>\n'
-        f'            <h2 class="wk-title display">{esc(p["title"])}</h2>\n'
+        f'            <h3 class="wk-title display">{esc(p["title"])}</h3>\n'
         f'            <p class="wk-sub">{esc(p["sub"])}</p>\n'
         f'            <span class="wk-tags bracket-label">( {esc(p["type"])} · Concept )</span>\n'
         f'          </div>\n'
@@ -114,7 +115,7 @@ def work_row(p, i, n):
     return (
         f'        <a class="wk-row" href="work_{p["slug"]}.html" data-img="{p["img"]}" data-cursor-label="VIEW">'
         f'<span class="idx tabular">{i + 1:02d}</span>'
-        f'<h2 class="display">{esc(p["title"])}</h2>'
+        f'<span class="wk-row-title display">{esc(p["title"])}</span>'  # list view repeats the grid, so no second heading
         f'<span class="sector">{esc(p["type"])}</span>'
         f'<span class="year tabular">Concept</span>'
         f'<svg class="in-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg>'
@@ -131,17 +132,19 @@ def strip_thumb(p, i):
 
 ARROW_OUT = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" '
              'stroke-linecap="round" aria-hidden="true"><path d="M7 17L17 7M9 7h8v8"/></svg>')
+ARROW_IN = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" '
+            'stroke-linecap="round" aria-hidden="true"><path d="M4 12h16M13 5l7 7-7 7"/></svg>')
 
 
 def live_card(site, i, n):
-    """One shipped site: desktop capture in a browser frame, phone capture on top, link to the live URL."""
-    s, title = site['slug'], esc(site['title'])
+    """One shipped site: desktop capture in a browser frame, phone capture on top, link to its case page."""
+    s, title, page = site['slug'], esc(site['title']), f'{site["case"]}.html'
     chips = ''.join(f'<li>{esc(b)}</li>' for b in site['built'])
     return (
         f'        <article class="lv-card">\n'
-        f'          <a class="lv-frame" href="{site["url"]}" target="_blank" rel="noopener" data-cursor-label="VISIT" '
-        f'aria-label="Open the live site: {title} ({esc(site["host"])}), opens in a new tab">\n'
-        f'            <span class="lv-bar" aria-hidden="true"><i></i><i></i><i></i><span class="lv-url mono">{esc(site["host"])}</span></span>\n'
+        f'          <a class="lv-frame" href="{page}" data-cursor-label="VIEW" '
+        f'aria-label="{title}: see what we built">\n'
+        f'            <span class="lv-bar" aria-hidden="true"><i></i><i></i><i></i><span class="lv-url mono">{esc(site["sector"])}</span></span>\n'
         f'            <img class="lv-desk" src="assets/img/live/{s}-desk.webp{V}" width="1440" height="900" '
         f'alt="{title}: desktop home screen" loading="lazy">\n'
         f'            <img class="lv-mob" src="assets/img/live/{s}-mob.webp{V}" width="600" height="1298" '
@@ -153,7 +156,7 @@ def live_card(site, i, n):
         f'            <span class="bracket-label">( {esc(site["sector"])} · Live )</span>\n'
         f'            <p class="lv-desc">{esc(site["desc"])}</p>\n'
         f'            <ul class="lv-chips">{chips}</ul>\n'
-        f'            <a class="lv-link mono" href="{site["url"]}" target="_blank" rel="noopener" data-roll>Visit live site {ARROW_OUT}</a>\n'
+        f'            <a class="lv-link mono" href="{page}" data-roll>See the build {ARROW_IN}</a>\n'
         f'          </div>\n'
         f'        </article>'
     )
@@ -193,9 +196,89 @@ def build_details(projects):
             'NEXT_BANNER': next_p['banner'], 'NEXT_TYPE': esc(next_p['type']),
             'NEXT_INDEX': f'{((i + 1) % n) + 1:02d}',
         }
+        m['FAQ'] = ''.join(
+            f'      <div class="acc-row"><button class="acc-head" aria-expanded="false"><span class="acc-idx">{k:02d}</span>'
+            f'<h3>{esc(q)}</h3><svg viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14 5v18M5 14h18"/></svg></button>'
+            f'<div class="acc-panel"><div class="acc-inner"><p>{esc(a)}</p></div></div></div>\n'
+            for k, (q, a) in enumerate(p.get('faq', []), 1))
         for k, still in enumerate(p['stills'], 1):
             m[f'S{k}'] = still
         write(f'work_{p["slug"]}.html', fill(tpl, m))
+
+
+# ---------------------------------------------------------------- live build case pages
+def live_gallery(site):
+    """Real screenshots of the live site: desktop home, one feature section, phone home."""
+    s, t = site['slug'], esc(site['title'])
+    fig = lambda name, w, h, alt, cap, cls='': (
+        f'<figure class="cs-shot{cls}"><img src="assets/img/live/{s}-{name}.webp{V}" width="{w}" height="{h}" '
+        f'alt="{esc(alt)}" loading="lazy"><figcaption>{cap}</figcaption></figure>')
+    return ('      <div class="cs-gallery">'
+            + fig('desk', 1440, 900, f'{site["title"]}: the home page on a desktop screen', 'Home page, desktop', ' is-wide')
+            + fig('feat', 1440, 900, site['feat_alt'], 'Inside the site, desktop', ' is-wide')
+            + fig('mob', 600, 1298, f'{site["title"]}: the home page on a phone', 'Home page, phone', ' is-phone')
+            + '</div>\n')
+
+
+def case_body(site):
+    """Body copy with the screenshot gallery placed before the third section heading."""
+    blocks = site['body']
+    heads = [k for k, b in enumerate(blocks) if b.startswith('## ')]
+    cut = heads[2] if len(heads) > 2 else len(blocks)
+    out = prose(blocks[:cut]) + live_gallery(site) + prose(blocks[cut:])
+    return out.replace('<p class="ar-lead">', '<p>')  # the answer block above is the page lead
+
+
+def build_live_cases(live):
+    n = len(live)
+    tpl = read('live-template.html')
+    for i, x in enumerate(live):
+        nxt, prv = live[(i + 1) % n], live[(i - 1) % n]
+        faq = ''.join(f'      <h3>{esc(q)}</h3>\n      <p>{rich(a)}</p>\n' for q, a in x['faq'])
+        links = ''.join(f'<li><a href="{href}">{esc(text)}</a></li>' for text, href in x['links'])
+        others = ''.join(f'<li><a href="{o["case"]}.html">{esc(o["title"])} live build</a></li>' for o in live if o is not x)
+        write(f'{x["case"]}.html', fill(tpl, {
+            'META_TITLE': esc(x['meta_title']), 'META_DESC': esc(x['meta_desc']),
+            'SLUG': x['slug'], 'URL': esc(x['url']), 'TITLE': esc(x['title']), 'SECTOR': esc(x['sector']),
+            'H1': esc(x['h1']), 'LINE': esc(x['line']), 'ANSWER': esc(x['answer']), 'ARROW': ARROW_OUT,
+            'CHIPS': ''.join(f'<li>{esc(b)}</li>' for b in x['built']),
+            'BODY': case_body(x), 'FAQ': faq, 'LINKS': links, 'CASES': others,
+            'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}',
+            'NEXT': f'{nxt["case"]}.html', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_SLUG': nxt['slug'],
+            'NEXT_SECTOR': esc(nxt['sector']),
+            'PREV': f'{prv["case"]}.html', 'PREV_TITLE': esc(prv['title']),
+        }))
+
+
+def live_case_seo(live):
+    """Head tags and JSON-LD for the case pages, in the same (filename, page) shape seo.py builds for work_<slug>."""
+    pages = []
+    for x in live:
+        filename, path = f'{x["case"]}.html', f'/{x["case"]}.html'
+        url = seo.abs_url(path)
+        og = seo.og_image(f'live/{x["slug"]}-desk', x['case'])
+        work = {'@type': 'WebSite', '@id': url + '#work', 'name': x['title'], 'url': x['url'],
+                'description': x['answer'], 'genre': x['sector'], 'keywords': ', '.join(x['built']),
+                'creator': {'@id': seo.ORG_ID}, 'image': seo.abs_url(f'/assets/img/live/{x["slug"]}-desk.webp'),
+                'mainEntityOfPage': {'@id': url + '#webpage'}}
+        faq = {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
+            {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': seo.plain(a)}}
+            for q, a in x['faq']]}
+        graph = [seo.org_node(), seo.website_node(),
+                 seo.page_node('WebPage', url, x['meta_title'], x['meta_desc'], seo.abs_url('/' + og),
+                               {'mainEntity': {'@id': url + '#work'}}),
+                 work, faq, seo.crumbs(url, [('Work', '/work.html'), (x['title'], path)])]
+        pages.append((filename, dict(path=path, title=x['meta_title'], desc=x['meta_desc'], og=og, graph=graph,
+                                     img_alt=f'{x["title"]}: a live build by KORVANE')))
+    return pages
+
+
+def register_live_cases(live):
+    """seo.main() has a fixed page list. Chaining the case pages onto seo.case_pages gives them head tags,
+    JSON-LD and sitemap rows without editing seo.py. shortcut: llms.txt still lists the live sites by their
+    external URL, fix that in seo.llms() when seo.py is next edited."""
+    concepts = seo.case_pages
+    seo.case_pages = lambda projects: concepts(projects) + live_case_seo(live)
 
 
 # ---------------------------------------------------------------- journal
@@ -296,12 +379,14 @@ def main():
     live = json.loads(read('live.json'))
     build_work(projects, live)
     build_details(projects)
+    build_live_cases(live)
     if os.path.exists(os.path.join(HERE, 'journal-template.html')):
         build_journal(articles)
     if os.path.exists(os.path.join(HERE, 'article-template.html')):
         build_articles(articles)
     if os.path.exists(os.path.join(HERE, 'services.json')):
         build_services(json.loads(read('services.json')))
+    register_live_cases(live)
     seo.main()       # head tags, JSON-LD, sitemap, robots, llms.txt
     imgattrs.main()  # alt text and intrinsic width/height on every <img>: always last
 

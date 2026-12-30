@@ -1,4 +1,4 @@
-/* UNLEESH — journal entry: reading progress, paragraph reveals, share, next-entry drift */
+/* KORVANE: journal entry: reading progress, paragraph reveals, share, next-entry drift */
 import { reducedMotion } from './core.js';
 import { initInner } from './inner.js';
 

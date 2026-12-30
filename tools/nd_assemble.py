@@ -14,14 +14,14 @@ def esc(s):
 
 
 def live_cards():
-    # same source as the Work page (tools/live.json), so the two never disagree
+    # same source as the Work page (tools/live.json), so the two never disagree; each card opens its case page
     out = []
     for i, x in enumerate(load('live.json'), 1):
         out.append(
-            f'    <li class="nd-live-card" data-nd-in><a href="{esc(x["url"])}" target="_blank" rel="noopener">'
+            f'    <li class="nd-live-card" data-nd-in><a href="{esc(x["case"])}.html">'
             f'<span class="nd-live-img"><img src="assets/img/live/{x["slug"]}-desk.webp" alt="{esc(x["title"])} for a {esc(x["sector"].split(" · ")[0].lower())} client, home page" width="1440" height="900" loading="lazy" decoding="async"></span>'
             f'<span class="nd-live-meta"><span class="nd-x-num">{i:02d}</span><span class="nd-live-name">{esc(x["title"])}</span>'
-            f'<span class="nd-live-sector">{esc(x["sector"])}</span><span class="nd-live-host">{esc(x["host"])} <span aria-hidden="true">&#8599;</span><span class="sr-only">(opens in a new tab)</span></span></span></a></li>')
+            f'<span class="nd-live-sector">{esc(x["sector"])}</span><span class="nd-live-host">See the build <span aria-hidden="true">&#8594;</span></span></span></a></li>')
     return '\n'.join(out)
 
 

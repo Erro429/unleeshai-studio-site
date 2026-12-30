@@ -1,4 +1,4 @@
-/* UNLEESH — NUDOT brief blocks: entry point (added 2026-09-03).
+/* KORVANE: NUDOT brief blocks: entry point (added 2026-09-03).
    Runs after the approved page init. Global chrome additions mount once;
    the section modules mount whenever the [data-nx] block is on the page. */
 import { initNxChrome, decorateHome } from './nx-chrome.js';

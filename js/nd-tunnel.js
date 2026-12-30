@@ -1,4 +1,4 @@
-/* UNLEESH nd tunnel (Nudot-exact): one progress value over the 600vh track drives every phase,
+/* KORVANE nd tunnel (Nudot-exact): one progress value over the 600vh track drives every phase,
    smoothed by a 0.1 lerp per tick on top of Lenis, exactly like the reference dark-wrapper ticker.
    0 to 0.12 curtain rises over the hero, 0.12 to 0.44 keyword wave, 0.44 to 0.60 cube tumbles in
    under the marquee, 0.60 to 0.78 spin, 0.78 to 1 zoom to black. Phones get the spinning cube card. */

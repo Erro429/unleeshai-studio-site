@@ -1,4 +1,4 @@
-/* UNLEESH — Nudot-exact home: footer. Replaces the chrome footer on this page,
+/* KORVANE: Nudot-exact home: footer. Replaces the chrome footer on this page,
    plays the entrance timeline once, then scrubs the © mark and the metal plate. */
 export function init(root) {
   // chrome.js mounts its own .site-footer after <main>; this page uses ours instead

@@ -1,4 +1,4 @@
-/* UNLEESH — shared internal-page system (about, work, labs, journal, contact, cases)
+/* KORVANE: shared internal-page system (about, work, labs, journal, contact, cases)
    Same language as the home page: sticky ambient hero with masthead words,
    a solid body that slides over it, hairline strips, bracket labels,
    cursor previews and a closing LET'S TALK band. */
@@ -101,6 +101,18 @@
 .in-head .in-para { grid-column: 4 / 13; align-self: start; }
 .in-para a { color: var(--ink); text-decoration: underline; text-underline-offset: 4px; text-decoration-color: var(--line-strong); }
 .in-para a:hover { color: var(--white); text-decoration-color: var(--white); }
+
+/* ---------- services hub: which-service table (white on black) ---------- */
+.sv-table-wrap { overflow-x: auto; }
+.sv-table { width: 100%; border-collapse: collapse; font-size: var(--t-body); line-height: 1.5; color: var(--white); }
+.sv-table th, .sv-table td { text-align: left; vertical-align: top; padding: 18px 16px 18px 0; border-bottom: 1px solid var(--line-strong); }
+.sv-table th { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.08em; text-transform: uppercase; font-weight: 400; }
+.sv-table td a { text-decoration: underline; text-underline-offset: 4px; }
+.sv-table td a:hover { text-decoration-thickness: 2px; }
+.sv-pick + .in-section .in-para { margin-top: 1em; color: var(--white); }
+.sv-faq .acc-head h3 { font-family: var(--f-body); font-weight: 400; font-stretch: 100%; text-transform: none; letter-spacing: 0; line-height: 1.3; font-size: clamp(19px, 1.9vw, 28px); }
+.sv-faq .acc-panel p, .sv-faq .acc-head .gloss, .sv-faq .acc-head .acc-idx, .sv-faq .acc-head svg { color: var(--white); }
+@media (max-width: 767px) { .sv-faq .acc-head .gloss { display: none; } }
 
 /* ---------- accordion (about services, contact FAQ) ---------- */
 .accordion { padding: 0 var(--gutter); }

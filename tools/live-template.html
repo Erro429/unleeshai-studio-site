@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#030303">
+  <meta name="format-detection" content="telephone=no">
+  <title>%%META_TITLE%%</title>
+  <meta name="description" content="%%META_DESC%%">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@125,300..800&family=Doto:ROND,wght@100,700;100,900&family=Inter:wght@300;400&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/pages/nudot.css">
+  <link rel="stylesheet" href="css/pages/inner.css">
+  <link rel="stylesheet" href="css/pages/article.css">
+  <link rel="stylesheet" href="css/pages/case.css">
+</head>
+<!-- one live client build: built by tools/build.py from tools/live.json, same chrome as a service page -->
+<body data-page="service">
+
+<main>
+  <section class="in-hero ar-hero cs-hero">
+    <div class="in-plate is-dim"><img src="assets/img/live/%%SLUG%%-desk.webp?v=2" alt=""></div>
+    <div class="in-scrim"></div>
+    <div class="in-ui ar-ui">
+      <div class="ar-top">
+        <a class="ar-back" href="work.html#live"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M4 12h16M13 5l7 7-7 7"/></svg><span data-roll>Live builds</span></a>
+        <span class="ar-index tabular">%%INDEX%% <em>//</em> %%COUNT%%</span>
+        <span class="chip">( Live build · %%SECTOR%% )</span>
+      </div>
+      <div class="ar-title-row">
+        <h1 class="ar-h1 display" data-reveal-lines>%%H1%%</h1>
+        <div class="ar-side">
+          <p class="ar-deck">%%LINE%%</p>
+          <a class="cs-visit" href="%%URL%%" target="_blank" rel="noopener">Visit the live site %%ARROW%%<span class="sr-only"> (opens in a new tab)</span></a>
+        </div>
+      </div>
+    </div>
+    <div class="scroll-ind">
+      <svg viewBox="0 0 12 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M6 1v20M1.5 17L6 22l4.5-5"/></svg>
+      <span>READ</span>
+    </div>
+  </section>
+
+  <div class="in-body">
+    <div class="in-strip">
+      <span>Live build %%INDEX%%</span>
+      <span class="gloss">( %%SECTOR%% )</span>
+      <span>Live now</span>
+      <span class="ar-share"><a href="contact.html#brief">Start your brief</a></span>
+    </div>
+
+    <article class="ar-body">
+      <aside class="ar-aside">
+        <div class="ar-aside-in">
+          <span class="bracket-label">( Live build %%INDEX%% )</span>
+          <p class="ar-aside-title">%%TITLE%%</p>
+          <ul class="ar-meta">
+            <li><span>Sector</span>%%SECTOR%%</li>
+            <li><span>Status</span>Live</li>
+            <li><span>Built by</span>KORVANE</li>
+          </ul>
+          <ul class="cs-chips">%%CHIPS%%</ul>
+          <div class="ar-progress" aria-hidden="true"><i></i></div>
+          <a class="ar-aside-next" href="%%URL%%" target="_blank" rel="noopener">Visit the live site<span class="sr-only"> (opens in a new tab)</span></a>
+          <a class="ar-aside-next" href="%%NEXT%%">Next build: %%NEXT_TITLE%%</a>
+        </div>
+      </aside>
+      <div class="ar-col">
+        <p class="ar-lead">%%ANSWER%%</p>
+%%BODY%%
+        <div class="cs-action">
+          <h2>Want a site like this?</h2>
+          <p>Tell us what your business needs and what the site has to do. A real person replies within two working days, and you get a fixed quote and ship date in writing before any work starts.</p>
+          <a class="cs-visit" href="contact.html#brief">Start your brief</a>
+          <p class="cs-after">Prefer to look first? <a href="%%URL%%" target="_blank" rel="noopener">Visit the live site<span class="sr-only"> (opens in a new tab)</span></a> and click around.</p>
+        </div>
+        <h2>Common questions</h2>
+%%FAQ%%
+        <h2>Related services and live builds</h2>
+        <ul class="ar-list">%%LINKS%%</ul>
+        <ul class="ar-list cs-cases">%%CASES%%</ul>
+      </div>
+    </article>
+
+    <a class="ar-next" href="%%NEXT%%" data-cursor-label="OPEN">
+      <div class="ar-next-media"><img src="assets/img/live/%%NEXT_SLUG%%-desk.webp?v=2" alt="" loading="lazy"></div>
+      <div class="ar-next-ui">
+        <span class="bracket-label">( Next live build · %%NEXT_SECTOR%% )</span>
+        <span class="ar-next-title display">%%NEXT_TITLE%%</span>
+      </div>
+    </a>
+
+    <div class="ar-foot">
+      <nav class="ar-pager" aria-label="Live build navigation">
+        <a href="%%PREV%%" aria-label="Previous live build: %%PREV_TITLE%%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M14 7l-5 5 5 5"/></svg></a>
+        <a href="work.html#live" aria-label="All live builds"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="7" height="7"/><rect x="14" y="3" width="7" height="7"/><rect x="3" y="14" width="7" height="7"/><rect x="14" y="14" width="7" height="7"/></svg></a>
+        <a href="%%NEXT%%" aria-label="Next live build: %%NEXT_TITLE%%"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"><path d="M10 7l5 5-5 5"/></svg></a>
+      </nav>
+    </div>
+
+    <section class="in-cta">
+      <video src="assets/video/V34.mp4?v=2" autoplay muted loop playsinline></video>
+      <span class="bracket-label">( Fixed quote before any work )</span>
+      <a class="in-cta-link" href="contact.html#brief" data-cursor-label="TALK">LET'S TALK<span class="dot"></span></a>
+      <div class="in-cta-row">
+        <a href="services.html" data-roll>All services</a>
+        <a href="work.html" data-roll>See the work</a>
+        <a href="mailto:hello@unleeshai.com">hello@unleeshai.com</a>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrollTrigger.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/Flip.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.13.0/ScrambleTextPlugin.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.14/dist/lenis.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

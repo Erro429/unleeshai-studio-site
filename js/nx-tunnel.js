@@ -1,4 +1,4 @@
-/* UNLEESH — NX §5 keyword tunnel: one pinned ~5000px scroll-scrubbed sequence.
+/* KORVANE: NX §5 keyword tunnel: one pinned ~5000px scroll-scrubbed sequence.
    Clip-path curtain wipes the section open from the bottom as it arrives; then
    progress 0..1 drives: two sine-wave keyword columns (focused word brightens,
    flips to its bracket gloss and swaps a shared thumbnail), a dot-matrix "U"

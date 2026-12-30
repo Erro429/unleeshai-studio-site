@@ -1,4 +1,4 @@
-/* UNLEESH — journal index */
+/* KORVANE: journal index */
 
 /* featured entry in the hero */
 .bl-feat {
@@ -13,7 +13,7 @@
 .bl-feat:hover .bf-media img { transform: scale(1.05); }
 .bf-copy { display: flex; flex-direction: column; gap: 8px; padding-right: 12px; }
 .bf-title { font-size: clamp(18px, 1.6vw, 24px); font-weight: 500; line-height: 1.25; letter-spacing: -0.01em; }
-.bf-deck { font-size: 13px; font-weight: 300; color: var(--ink-2); line-height: 1.5; }
+.bf-deck { font-size: 13px; font-weight: 300; color: var(--white); line-height: 1.5; }
 .bf-read { margin-top: 4px; }
 
 /* rows */
@@ -24,10 +24,10 @@
   transition: background var(--d-fast), padding-left var(--d-fast) var(--ease-out);
 }
 .bl-row:hover { background: var(--bg-3); padding-left: 28px; }
-.bl-row .b-date { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; color: var(--ink-2); }
+.bl-row .b-date { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; color: var(--white); }
 .bl-row .b-cat { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.1em; text-transform: uppercase; }
 .bl-row .b-title { font-size: clamp(18px, 1.7vw, 26px); font-weight: 400; line-height: 1.25; letter-spacing: -0.01em; }
-.bl-row .b-read { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.08em; color: var(--ink-2); text-align: right; }
+.bl-row .b-read { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.08em; color: var(--white); text-align: right; }
 .bl-row .b-arr { justify-self: end; }
 
 /* subscribe strip */
@@ -39,14 +39,14 @@
 .bs-form { position: relative; display: flex; align-items: center; border-bottom: 1px solid var(--line-strong); }
 .bs-form input {
   flex: 1; height: 72px; background: transparent; border: 0; outline: none;
-  color: var(--ink); font-family: var(--f-body); font-size: clamp(18px, 1.8vw, 28px); font-weight: 300;
+  color: var(--white); font-family: var(--f-body); font-size: clamp(18px, 1.8vw, 28px); font-weight: 300;
 }
-.bs-form input::placeholder { color: var(--ink-2); }
+.bs-form input::placeholder { color: var(--white); }
 .bs-form button { width: 56px; height: 56px; display: grid; place-items: center; border: 1px solid var(--line-strong); transition: background var(--d-fast), color var(--d-fast); }
 .bs-form button svg { width: 22px; height: 22px; }
 .bs-form button:hover { background: var(--white); color: var(--bg); }
 .bs-form.is-error { border-bottom-color: var(--error); }
-.bs-toast { position: absolute; left: 0; top: 100%; margin-top: 12px; opacity: 0; color: var(--ink-2); }
+.bs-toast { position: absolute; left: 0; top: 100%; margin-top: 12px; opacity: 0; color: var(--white); }
 
 @media (max-width: 1023px) {
   .bl-row { grid-template-columns: 100px 1fr 32px; row-gap: 6px; }
@@ -59,3 +59,8 @@
   .bl-row { grid-template-columns: 1fr 32px; }
   .bl-row .b-date { grid-column: 1 / -1; }
 }
+
+/* white text everywhere: the shared intro paragraph is grey in inner.css */
+.in-intro .in-para, .in-intro .in-para a { color: var(--white); }
+.in-intro .in-para + .in-para { margin-top: 16px; }
+body[data-page="blog"] .bracket-label, body[data-page="blog"] .in-strip, body[data-page="blog"] .in-strip .gloss, body[data-page="blog"] .in-lists ul { color: var(--white); }

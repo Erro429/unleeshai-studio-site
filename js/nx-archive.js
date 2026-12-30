@@ -1,4 +1,4 @@
-/* UNLEESH — NX §6b ARCHIVE: a clean 3-line giant title pinned for a long
+/* KORVANE: NX §6b ARCHIVE: a clean 3-line giant title pinned for a long
    scroll distance while large project photographs slide in diagonally from
    alternating corners (top-left, then bottom-right), each holding and then
    leaving before the next arrives, cycling through eight images. */

@@ -1,4 +1,4 @@
-/* UNLEESH — shared internal-page motion: sticky hero choreography, body seams,
+/* KORVANE: shared internal-page motion: sticky hero choreography, body seams,
    cursor previews, accordion, parallax bands, live clock. Every page module
    calls initInner() first, then adds its own pieces. */
 import { reducedMotion, revealChars, lenis } from './core.js';

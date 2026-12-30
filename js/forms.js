@@ -1,4 +1,4 @@
-/* UNLEESH: form delivery, shared by the Contact brief and the Journal subscribe strip.
+/* KORVANE: form delivery, shared by the Contact brief and the Journal subscribe strip.
 
    FORM_ENDPOINT is the one line to change when a backend exists. Point it at any URL that
    accepts a JSON POST and answers with a 2xx status: a form service, an n8n webhook, your own handler.

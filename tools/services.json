@@ -2,9 +2,9 @@
  {
   "slug": "website-design",
   "name": "Custom Website Design",
-  "title": "Custom Website Design",
+  "title": "Custom Website Design Services",
   "chip": "Web Design",
-  "type": "Website design and development",
+  "type": "Custom website design and development",
   "img": "V38",
   "fig": "V39",
   "price": "From $499",
@@ -14,49 +14,66 @@
    "price": "499",
    "note": "Starting price for a custom five-page website"
   },
-  "meta_title": "Custom Website Design from $499 | UnleeshAI",
-  "meta_desc": "Custom website design, hand-coded with no templates. A five-page site starts at $499 and most go live in 2 to 4 days, with SEO foundations built in.",
-  "deck": "Custom website design means a site drawn and coded for your business alone, with no template underneath. Ours start at $499 for five pages and most go live in two to four days.",
+  "meta_title": "Custom Website Design Services from $499 | KORVANE",
+  "meta_desc": "Custom website design services from KORVANE: five hand-coded pages from $499 on a fixed quote. Most sites go live two to four days after the brief.",
+  "deck": "A custom website planned, designed and hand-coded for one business, with no template underneath. Five pages start at $499, and most go live in two to four days.",
   "body": [
-   "Custom website design is a website planned, designed and coded for one business, instead of a template with a new logo dropped in. At UNLEESH every site is hand-coded. A five-page website starts at $499, and most builds go live two to four days after we agree the brief, three on average.",
-   "The quiet fear with any new website is paying for something that looks fine and changes nothing. So we start from the job the site has to do: who needs to find it, what they need to believe, and what they should do next. The design follows from that, not the other way round.",
-   "## What you get",
-   "- A site designed around your offer and your buyer, not a theme chosen from a gallery",
-   "- Hand-written code: no page builder, no plugin stack, nothing to rent month after month",
-   "- Layouts that work on a phone first, then scale up to a desktop",
-   "- Search foundations from the first commit: page titles, descriptions, structured data, a sitemap and clean headings",
-   "- Pages structured so AI assistants can read and quote them, covered in [AEO and AI SEO](aeo-ai-seo.html)",
-   "- Motion and imagery where they earn their place, and a speed budget that holds on a two-year-old phone",
-   "- The code and the domain are yours when we are done",
-   "## How the build works",
-   "It starts with a short brief: what the business does, who you want to reach and what the site should get them to do. We reply with a fixed quote and a ship date. Day one is structure, copy and the visual direction. Day two is the home page in the browser, then the remaining pages. Day three is you looking at a working site instead of a mock-up, and telling us what to change before it goes live.",
-   "Because you see the real thing early, feedback is about the site and not about a slide of the site. That is most of why the timeline is days instead of weeks.",
-   "## What it costs",
-   "A five-page website starts at $499. Past that we do not guess. More pages, online booking, payments, a product catalogue, a members area or a content system all change the work, so we price them once we know what you need. The quote is fixed and in writing, and it does not move unless the scope does. The longer answer is in [how much a website costs in 2026](journal_how-much-does-a-website-cost.html).",
-   "## Who it is for",
-   "Businesses whose current site undersells them, new businesses that need to look established from day one, and owners who are tired of a builder site that looks like everyone else's. If you only need one page for a campaign, a [landing page](landing-page-design.html) is the better fit. If you already have a site you like and it is slow or invisible, look at [website optimization](website-optimization.html) or [SEO](seo-services.html) instead.",
-   "You can see six live client builds and ten concept sites on the [Work page](work.html)."
+   "Custom website design services from KORVANE plan, design and hand-code a site for one business, with no template or page builder underneath. A five-page site starts at $499 on a fixed quote, and most go live two to four days after the brief is agreed. You own the code and the domain when it's done.",
+   "Most owners shopping for a website share one worry: paying for something that looks fine and changes nothing. Most sites fail the same way: a theme picked from a gallery, the business squeezed into it, and a home page that talks about the company instead of the buyer. That's the method failing, not the owner who trusted it.",
+   "## What do KORVANE custom website design services include?",
+   "- A design planned around your offer and your buyer, not a theme from a gallery",
+   "- Five pages of hand-written code, with no page builder and no plugin stack to rent month after month",
+   "- Layouts built for a phone first, then scaled up to a desktop",
+   "- Search basics from the first commit: page titles, descriptions, structured data, a sitemap and clean headings",
+   "- Pages laid out so AI assistants can read and quote them, the groundwork that [answer engine optimization](aeo-ai-seo.html) builds on",
+   "- Copy and art-directed imagery, if you don't have your own",
+   "- The code and the domain in your name",
+   "More pages, online booking, payments, a product catalogue, a members area or a content system are quoted on top, at a fixed price, once KORVANE knows what you need.",
+   "## How does a custom website build work?",
+   "A KORVANE build runs in four steps, and you click through a working site before anything goes live.",
+   "### 1. The brief and one call",
+   "You say what the business does, who you want to reach and what the site should get them to do. Then there's one 40-minute call. If KORVANE isn't the right studio for the job, you hear that on the call, along with who to try.",
+   "### 2. A fixed quote and a ship date",
+   "KORVANE replies with a fixed price and a ship date, in writing, before any work starts. The price moves only if the scope does.",
+   "### 3. Days one and two",
+   "Day one is structure, copy and the visual direction. Day two is the home page in the browser, then the rest of the pages.",
+   "### 4. Day three: review, then launch",
+   "On day three you review a working site instead of a slide of one, say what to change, and it goes live. Most builds land two to four days after the brief is agreed, three on average.",
+   "Feedback on the real thing is quicker than feedback on a picture of it. That's most of why the timeline is days instead of weeks.",
+   "## What goes wrong with a template website?",
+   "Templates are built to fit everyone, which means they fit nobody in particular. Four things usually follow:",
+   "- The layout decides what you say, so the page argues for the theme instead of your offer",
+   "- Builder code is heavy, and phones pay for it in load time",
+   "- You rent the site, so leaving the platform means starting over",
+   "- It looks like every other business that picked the same theme",
+   "The longer argument is in [the case against page builders](journal_case-against-page-builders.html).",
+   "## How much does a custom website cost?",
+   "A five-page website from KORVANE starts at $499. Past five pages, KORVANE doesn't guess. Each extra piece changes the work, so it's priced once the scope is clear, on a fixed quote in writing. For what the other routes cost, from website builders to large agencies, read [how much a website costs in 2026](journal_how-much-does-a-website-cost.html).",
+   "## Who is a custom website for?",
+   "- Businesses whose current site undersells them",
+   "- New businesses that need to look established from day one",
+   "- Owners who are tired of a builder site that looks like everyone else's",
+   "Some jobs fit better elsewhere. One page for one campaign is a [landing page](landing-page-design.html). A site you like that's slow needs [website speed optimization](website-optimization.html). A site you like that nobody finds needs [SEO services for small business](seo-services.html).",
+   "## Can I see websites KORVANE has built?",
+   "Yes. Six live client builds are on the [Work page](work.html), described by industry: brand sites, a land marketplace and landing pages for real estate and land businesses. Open them on your phone. That's the test that matters.",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
   ],
   "faq": [
    [
-    "How much does a custom website cost?",
-    "A five-page custom website from UNLEESH starts at $499. Larger sites and sites with booking, payments or a catalogue are quoted at a fixed price once we know what needs building."
+    "Which five pages does a small business website need?",
+    "Most small businesses start with a home page, a services page, an about page, a contact page and one page for the question buyers ask most, such as pricing, service areas or an FAQ. If one service brings in most of the money, give it its own page instead. The brief is where KORVANE and you decide the five together."
    ],
    [
-    "How long does it take to build a website?",
-    "Two to four days from an agreed brief to launch, and three is the average. The exact ship date is written into your quote before any work starts."
+    "Can I edit a hand-coded website after launch?",
+    "Yes. You own the code, so KORVANE or any developer you choose can change it. If you want to edit text and add pages yourself without touching code, a content system can be added, quoted at a fixed price. Say in the brief how often you expect to change things, and KORVANE will tell you whether one is worth it."
    ],
    [
-    "Do you use templates or page builders?",
-    "No. Every site is designed for the business and hand-coded. There is no template, no page builder and no plugin stack underneath, which is why the pages load fast and why you own the code."
+    "Is a custom website better than Wix or Squarespace?",
+    "It depends on budget and time. A builder is cheaper to start, and you pay a monthly fee for as long as the site exists. A custom site costs more up front, carries less code, doesn't look like the theme next door and belongs to you. With a tiny budget and free evenings, a builder is the better choice."
    ],
    [
-    "Will my website show up on Google?",
-    "The foundations are built in: titles, descriptions, structured data, a sitemap, fast pages and clear headings. Ranking for competitive searches takes ongoing work, which is what our [SEO service](seo-services.html) covers."
-   ],
-   [
-    "Do I own the website when it is finished?",
-    "Yes. The code and the domain are yours. You are not renting the site from us or from a platform."
+    "Can KORVANE build a website for a business that has not launched yet?",
+    "Yes. New businesses that need to look established from day one are one of the three fits for a custom site. You don't need finished copy or photos. KORVANE can write the copy and art-direct the imagery, so the site is ready when the business is, instead of waiting on an About page nobody has written."
    ]
   ],
   "fig_alt": "Glowing wireframe of a building floating above a tablet of code"
@@ -64,7 +81,7 @@
  {
   "slug": "landing-page-design",
   "name": "Landing Page Design",
-  "title": "Landing Page Design",
+  "title": "Landing Page Design Services",
   "chip": "Landing Pages",
   "type": "Landing page design and development",
   "img": "V21",
@@ -72,167 +89,71 @@
   "price": "Fixed quote",
   "time": "Set in the quote",
   "fact": "One offer · one action",
-  "meta_title": "Landing Page Design That Converts | UnleeshAI",
-  "meta_desc": "Landing page design built around one offer and one action. Hand-coded, fast on a phone, with the form and follow-up wired in. Fixed quote before any work.",
-  "deck": "A landing page is a single page built around one offer and one action. We design and hand-code landing pages for ads, email campaigns and launches, with the form and the follow-up wired in.",
+  "meta_title": "Landing Page Design Services, Hand-Coded | KORVANE",
+  "meta_desc": "Landing page design services: one offer, one action, hand-coded to load fast on a phone, with the form and thank-you step wired in. Fixed quote first.",
+  "deck": "One page built around one offer and one action, for an ad, an email or a launch. Hand-coded to load fast on a phone, with the form and the thank-you step wired in.",
   "body": [
-   "A landing page is one page with one job: take a visitor who arrived from a specific place and get them to do one specific thing. We design and hand-code landing pages for ad campaigns, email campaigns, launches and lead magnets. Each one is built around a single offer, a single action and nothing that distracts from either.",
-   "If you are paying for clicks, the quiet fear is that the money is leaking somewhere between the ad and the enquiry. It usually is, and it usually leaks on the page. A home page asks visitors to find what they came for. A landing page hands it to them.",
-   "## What you get",
+   "Landing page design services from KORVANE build one page around one offer and one action, usually for an ad, an email or a launch. Each page is hand-coded so it loads fast on a phone, with the form and the thank-you step wired in. The price and the ship date are fixed in writing before work starts.",
+   "If you pay for clicks, the money usually leaks somewhere between the ad and the enquiry. It And it mostly leaks on the page. Send ad traffic to a home page and you have asked a stranger to hunt for the thing you just promised them. A landing page hands it over.",
+   "## What do KORVANE landing page design services include?",
    "- One page planned around one offer and one call to action",
-   "- A headline that matches the ad or email that sent the visitor, so the click feels continuous",
-   "- Proof placed where the doubt appears: reviews, numbers, guarantees, answers to objections",
-   "- A form, booking calendar or checkout that works on a phone with one thumb",
-   "- A thank-you step that tells people what happens next",
-   "- Tracking on the page so you can see how many visitors act, not only how many arrive",
-   "- Fast load times, because every second of delay costs paid traffic",
-   "## How we build it",
-   "We start with the offer, not the layout. What is being promised, to whom, and what would stop them saying yes. Then we plan the path from the first line to the button, and cut anything that does not move a visitor along it. Navigation, extra links and secondary offers all come out, because every extra link is a way to leave without acting.",
-   "The page is hand-coded, so there is no page-builder weight slowing it down. One of our live builds is exactly this kind of page: a single-offer landing page for an owner-financed land company, shown on the [Work page](work.html).",
-   "## Pricing and timeline",
-   "A landing page is quoted at a fixed price once we know the offer, the copy you already have and what the form needs to connect to. For scale, a full five-page website starts at $499 and goes live in two to four days. The price and the ship date for your page are written into the quote before any work starts.",
-   "## Landing page or website?",
-   "You need a website when people are checking whether you are real. You need a landing page when you are sending traffic somewhere and want it to do one thing. Most businesses end up with both. The comparison is laid out in [landing page vs website](journal_landing-page-vs-website.html). When a landing page needs follow-up emails and a measured path behind it, that is a [sales funnel](sales-funnels.html)."
+   "- A headline that repeats the promise in the ad or email that sent the visitor, so the click feels continuous",
+   "- Proof placed where the doubt shows up, such as reviews and answers to objections",
+   "- A form, booking calendar or checkout that works with one thumb",
+   "- A thank-you step that tells people what happens next, and when",
+   "- Tracking, so you can count how many visitors act and not only how many arrive",
+   "- The copy, written by KORVANE, or yours tightened",
+   "Every item on that list serves the one action. Anything that doesn't gets cut.",
+   "## How is a landing page built?",
+   "### 1. Start with the offer",
+   "What is promised, to whom, and what would stop them saying yes? If the offer is fuzzy, no layout will save it, so this comes first.",
+   "### 2. Plan the path to the button",
+   "Every line between the headline and the button has one job: answer the next doubt. Anything that doesn't move a visitor along comes out, including the menu, extra links and side offers. Every extra link is a polite way to leave.",
+   "### 3. Write it, then design it",
+   "Copy comes first and layout second, so the design carries the argument instead of decorating it.",
+   "### 4. Hand-code it and wire it up",
+   "There's no page builder, so nothing extra slows the first screen. The form connects to your inbox, calendar or CRM, and the thank-you step goes live with the page.",
+   "### 5. Launch and measure",
+   "Once traffic arrives, the page reports how many people act. That number tells you whether to fix the page, the ad or the offer.",
+   "## Why do most landing pages underperform?",
+   "- The headline doesn't match the ad, so the click feels like a wrong turn",
+   "- The page is a copy of the home page with the menu left on",
+   "- The form asks for ten things when three would do",
+   "- A page builder adds seconds before anything shows on a phone",
+   "- Nobody measures it, so nobody knows which of the above is the problem",
+   "A pretty page that nobody acts on is a poster. A landing page has a job.",
+   "## Has KORVANE built landing pages that are live?",
+   "Yes. Three of the six live builds on the [Work page](work.html) are landing pages for a land business: a single-offer page with a short claim form above the fold, a long-form page written to rank in search, and a story-led page that trades a four-question quiz for a free report.",
+   "## How much does landing page design cost?",
+   "KORVANE quotes each landing page at a fixed price once it knows the offer, the copy you already have and what the form connects to. For scale, a full five-page website starts at $499. The price and the ship date are in the quote before any work starts.",
+   "## Landing page, website or sales funnel?",
+   "A website explains the whole business to people checking whether you're real. A landing page does one thing for people you sent there on purpose. The full comparison is in [landing page vs website](journal_landing-page-vs-website.html). When the page needs follow-up emails behind it, that's a [sales funnel](sales-funnels.html). When you need the whole site, start with [custom website design](website-design.html).",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
   ],
   "faq": [
    [
-    "What is a landing page?",
-    "A landing page is a single web page built around one offer and one action, such as requesting a quote, booking a call or buying a product. Visitors usually arrive on it from an ad, an email or a social post."
+    "Can a landing page live on my existing website?",
+    "Usually, yes. It can sit at an address on your own domain, such as yourdomain.com/offer, so the link in the ad matches your brand. How it gets there depends on where your current site is hosted, which is part of what the quote covers. It can also stand alone if you don't have a website yet."
    ],
    [
-    "How is a landing page different from a home page?",
-    "A home page introduces the whole business and lets visitors explore. A landing page removes navigation and side offers on purpose so the visitor does one thing."
+    "Should every ad campaign get its own landing page?",
+    "Every offer should. If two ads promise the same thing to the same people, one page can serve both. If they promise different things, or speak to different buyers, each needs a page that repeats its own promise. Otherwise the visitor lands on a headline that doesn't match the ad they just clicked, and leaves."
    ],
    [
-    "Do I need a website before I get a landing page?",
-    "No. A landing page can stand alone for a campaign. A full website helps when people look you up before they buy, which is why most businesses end up with both."
+    "How do I know if my landing page is working?",
+    "Count the share of visitors who do the one thing the page asks, such as sending the form. That share is the conversion rate. Compare it before and after each change, and change one thing at a time. If people arrive and nobody acts, look at the offer and the headline before the colours."
    ],
    [
-    "Can you write the copy for the page?",
-    "Yes. We write the headline, the offer and the body copy, or tighten what you already have. Copy is part of the build, not an extra."
+    "Can the landing page form send leads to my CRM or email tool?",
+    "Yes. The form can send each enquiry to your inbox, a booking calendar, a CRM or an email tool, so a lead never sits unread in a dashboard. Name the tools you use in the brief, because what the form connects to is one of the things that sets the fixed price of the page."
    ]
   ],
   "fig_alt": "Folding phone displayed upright on a black plinth under one beam of light"
  },
  {
-  "slug": "seo-services",
-  "name": "SEO Services",
-  "title": "SEO Services",
-  "chip": "SEO",
-  "type": "Search engine optimization",
-  "img": "V37",
-  "fig": "V25",
-  "price": "Fixed quote",
-  "time": "Months, not weeks",
-  "fact": "Technical · on-page · local",
-  "meta_title": "SEO Services: Technical, On-Page and Local | UnleeshAI",
-  "meta_desc": "SEO services that get your business found on Google: technical fixes, on-page optimization, local search and content. Fixed quotes and honest timelines.",
-  "deck": "SEO is the work that gets your website shown when people search for what you sell. We handle the technical fixes, the page-by-page optimization, local search and the content, and we report on enquiries, not vanity numbers.",
-  "body": [
-   "SEO, or search engine optimization, is the work that gets your website shown when someone searches for what you sell. Our SEO service covers the technical foundations, on-page optimization, local search and the content that earns rankings. We quote each piece at a fixed price and we tell you up front that results take months, not weeks.",
-   "Most owners who ask about SEO have been burned once: a monthly fee, a report full of charts, and a phone that did not ring any more than before. So we report in the order that matters: impressions, then clicks, then enquiries. Enquiries are the only number that pays a bill.",
-   "## What the work includes",
-   "- A technical audit: crawl errors, broken links, slow pages, missing or duplicate titles, thin pages, mobile problems",
-   "- On-page optimization: titles, descriptions, headings, internal links and copy matched to what people actually search",
-   "- Structured data so search engines understand your business, services, prices and FAQs",
-   "- Local SEO: Google Business Profile, consistent name, address and phone details, local landing pages",
-   "- Keyword research built on buyer intent, not on the biggest number in a tool",
-   "- New pages and articles for the searches you should be winning, through [blog writing](blog-writing.html)",
-   "- Reporting from Google Search Console and analytics, in plain language",
-   "## How long SEO takes",
-   "Plan on months. Google's own guidance on hiring an SEO says to expect four months to a year before improvements are in place and the benefit shows. The first month is foundations. Months two and three are content. From month four the compounding starts: pages move from page three to page two to the bottom of page one. The month-by-month version is in [how long SEO takes to work](journal_how-long-does-seo-take.html).",
-   "Two things shorten the wait. A fast, well-built site gives every page a better start. And specific searches move sooner than broad ones: a page about one service in one place will rank long before a page about an entire industry.",
-   "## Pricing",
-   "SEO is quoted at a fixed price for a defined piece of work: an audit, a set of pages to optimize, a local search setup, a month of content. You know the cost and the deliverable before anything starts. Ongoing work is quoted the same way: a defined month of deliverables, written down.",
-   "## SEO and AI search",
-   "More buyers now ask ChatGPT, Claude, Perplexity or Google's AI Overviews instead of scrolling a results page. The two kinds of search reward much of the same work, and we build for both. The AI side is covered in [AEO and AI SEO](aeo-ai-seo.html).",
-   "One of our live builds is a long-form page written to rank for owner-financed land searches in Florida. It is on the [Work page](work.html)."
-  ],
-  "faq": [
-   [
-    "What is SEO?",
-    "SEO, or search engine optimization, is the practice of improving a website so it appears higher in search results when people look for what the business offers. It covers technical health, page content, local listings and links from other sites."
-   ],
-   [
-    "How long does SEO take to work?",
-    "Usually months, not weeks. Google's own guidance says four months to a year. Impressions tend to move first, then clicks, then enquiries."
-   ],
-   [
-    "How much does SEO cost?",
-    "We quote SEO at a fixed price for a defined piece of work, such as an audit, a set of pages or a month of content, once we have looked at your site and your market."
-   ],
-   [
-    "Do you do SEO for websites you did not build?",
-    "Yes. We start with an audit of the existing site, fix what is holding it back and then build on it. If the site itself is the problem, we will say so."
-   ],
-   [
-    "Is SEO still worth it now that people use AI?",
-    "Yes. AI assistants lean on pages that rank well and read clearly, so good SEO helps in both places. We treat [AEO and AI SEO](aeo-ai-seo.html) as part of the same job."
-   ]
-  ],
-  "fig_alt": "Aisle of server racks in a data centre with one cabinet lit from inside"
- },
- {
-  "slug": "aeo-ai-seo",
-  "name": "AEO and AI SEO",
-  "title": "AEO and AI SEO",
-  "chip": "AI Search",
-  "type": "Answer engine optimization",
-  "img": "V26",
-  "fig": "V18",
-  "price": "Fixed quote",
-  "time": "Weeks to months",
-  "fact": "AEO · AIO · GEO · AI SEO",
-  "meta_title": "AEO and AI SEO Services (AIO, GEO) | UnleeshAI",
-  "meta_desc": "AEO, AIO, GEO and AI SEO services: get your business named by ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews. Structure, content and consistency.",
-  "deck": "AEO is answer engine optimization: getting your business named when someone asks an AI assistant instead of a search engine. It is also called AIO, GEO or AI SEO. We build it into your site and your content.",
-  "body": [
-   "AEO stands for answer engine optimization. It is the work of getting your business named, quoted or linked when someone asks ChatGPT, Claude, Perplexity, Gemini or Google's AI Overviews a question. You will also hear it called AIO (AI Overview optimization), GEO (generative engine optimization) or simply AI SEO. They describe the same job, and we do all of it.",
-   "The quiet fear is simple: a buyer asks an assistant who to hire, and the assistant names three of your competitors. Search engines hand out a list of ten. Answer engines hand out a recommendation of two or three. You want to be in the recommendation.",
-   "## What the work includes",
-   "- An AI visibility check: we ask the assistants the questions your buyers ask and record who gets named",
-   "- Structured data that states plainly who you are, what you sell, what it costs and where you work",
-   "- Pages rewritten to answer first: the direct answer in the opening lines, the detail after",
-   "- Question-style headings and FAQ sections that match the way people phrase prompts",
-   "- A check that AI crawlers are allowed in, and an llms.txt summary of the site",
-   "- Consistent facts across your site, Google Business Profile, directories and social profiles",
-   "- A plan for mentions you do not control: reviews, forums, local press and industry roundups",
-   "## How assistants decide who to name",
-   "An assistant recommends the business it can describe with confidence. That confidence comes from three places: a site it can read, facts that agree everywhere it looks, and other people vouching for you. Most assistants can also look things up on the live web when they answer, so a page that ranks well and reads clearly has a head start. That is why AEO sits on top of [SEO](seo-services.html) instead of replacing it.",
-   "There is no form to submit and no placement to buy. What you can do is remove every reason an assistant might have to skip you. The full walk-through is in [how to get your business recommended by ChatGPT](journal_get-recommended-by-chatgpt.html), and the terms are untangled in [AEO, GEO and AI SEO explained](journal_what-is-aeo-geo-ai-seo.html).",
-   "## How long it takes",
-   "Expect weeks to months. Assistants refresh what they know on their own schedule, and mentions on other sites take time to build. The on-site work, which is structure, answers and consistency, can be done quickly. We test the same set of questions on a regular schedule so you can see the change.",
-   "## Pricing",
-   "AEO is quoted at a fixed price for a defined piece of work: a visibility check, a set of pages restructured, a full site pass. When we build your site, the structural part is included from the first commit. See [custom website design](website-design.html)."
-  ],
-  "faq": [
-   [
-    "What is AEO?",
-    "AEO is answer engine optimization: improving a website and its wider presence so AI assistants such as ChatGPT, Claude, Perplexity, Gemini and Google AI Overviews name or cite the business in their answers."
-   ],
-   [
-    "Is AEO the same as GEO, AIO and AI SEO?",
-    "Largely, yes. GEO means generative engine optimization, AIO usually means AI Overview optimization, and AI SEO is the plain version. The work overlaps almost completely."
-   ],
-   [
-    "Can you guarantee that ChatGPT will recommend my business?",
-    "No, and nobody honestly can. Assistants choose their own sources. What we can do is make your business easy to read, easy to verify and well vouched for, then measure the change."
-   ],
-   [
-    "Does AEO replace SEO?",
-    "No. It sits on top of it. Pages that rank well and read clearly are the ones assistants tend to draw on, so the two are best done together."
-   ],
-   [
-    "How do I check whether AI assistants mention my business?",
-    "Ask three assistants the questions your customers would ask before hiring someone like you, and write down who gets named. Repeat it monthly. We run this check at the start of every AEO project."
-   ]
-  ],
-  "fig_alt": "Macro view of a processor on a circuit board, its edge glowing white"
- },
- {
   "slug": "sales-funnels",
   "name": "Sales Funnels",
-  "title": "Sales Funnels",
+  "title": "Sales Funnel Agency",
   "chip": "Funnels",
   "type": "Sales funnel design and build",
   "img": "V11",
@@ -240,155 +161,359 @@
   "price": "Fixed quote",
   "time": "Set in the quote",
   "fact": "Offer · capture · follow-up",
-  "meta_title": "Sales Funnel Design and Build | UnleeshAI",
-  "meta_desc": "Sales funnels built on purpose: landing page, capture form, thank-you step and follow-up emails, measured at every stage. Fixed quote before any work.",
-  "deck": "A sales funnel is the path a stranger takes to become a customer, mapped out and built on purpose. We build the landing page, the capture, the thank-you step and the follow-up, and we measure every stage.",
+  "meta_title": "Sales Funnel Agency: Pages, Forms and Follow-Up | KORVANE",
+  "meta_desc": "A sales funnel agency that builds the offer, landing page, capture form and follow-up emails, then measures every step. Fixed quote before any work.",
+  "deck": "The path from first click to customer, built on purpose: the offer, a landing page, the capture, a thank-you step and the follow-up emails, with every step measured.",
   "body": [
-   "A sales funnel is the path a stranger takes to become a customer, mapped out and built on purpose. In practice it is a short chain: something that brings the right people in, a page that makes one offer, a way to act on it, and follow-up for the people who are not ready yet. We design and build that chain and we measure each link.",
-   "Every business already has a funnel. Most were built by accident: someone hears about you, searches your name, lands on a home page, hunts for a phone number and maybe calls. Each step loses people. The quiet fear is not knowing which step, and the honest answer is that without measurement nobody knows.",
-   "## What we build",
-   "- The offer: what a visitor gets in exchange for a click, an email address or a call",
+   "KORVANE works as a sales funnel agency for small businesses. It maps the path from first click to customer, then builds each step: the offer, a landing page, the capture form, a thank-you step and the follow-up emails. Every step is measured, so the biggest drop is easy to see. Each funnel gets a fixed quote.",
+   "Every business already has a funnel. Most just happened: someone hears your name, searches it, lands on a home page, hunts for a phone number and maybe calls. Each step loses people, and without numbers nobody knows which one. The plain-words explainer is [what a sales funnel is](journal_what-is-a-sales-funnel.html).",
+   "## What does KORVANE build as a sales funnel agency?",
+   "- The offer: what a visitor gets for a click, an email address or a call",
    "- A [landing page](landing-page-design.html) built around that one offer",
-   "- The capture: a form, a booking calendar or a checkout that works on a phone",
-   "- A thank-you step that sets the next action instead of ending the conversation",
-   "- A short follow-up sequence that answers the questions people have before they buy",
-   "- Tracking at every stage, so the biggest drop is visible",
-   "## The offer matters more than the pages",
-   "A beautiful page with a weak offer converts worse than a plain page with a strong one. So we start by pressure-testing the offer: is it worth an email address, is it clear in one sentence, does it match what the ad or the search promised. Only then do we draw anything.",
-   "## Follow-up is where the money is",
-   "Few people buy on the first visit. A funnel without follow-up pays to attract visitors and then lets nearly all of them leave with no way to reach them again. Three or four honest emails that answer real objections will often do more than another month of ad spend.",
-   "## Measuring it",
-   "Four numbers, tracked separately: how many people arrive, how many act on the offer, how many respond to follow-up, how many become customers. The step with the biggest drop gets fixed first. Without those four numbers every change is a guess.",
-   "## Pricing",
-   "A funnel is quoted at a fixed price once we know the offer, the number of steps and what the capture has to connect to, such as your CRM, your calendar or your email tool. Getting visitors into the top of it is covered in [traffic generation](traffic-generation.html). The plain-words explainer is [what a sales funnel is](journal_what-is-a-sales-funnel.html)."
+   "- The capture: a form, booking calendar or checkout that works on a phone",
+   "- A thank-you step that sets up the next action instead of ending the conversation",
+   "- A short run of follow-up emails that answer the questions people have before they buy",
+   "- Tracking at every stage, so the weakest step shows up in the numbers",
+   "Each piece is small on its own. The value is in how they connect, and in knowing exactly where people drop out.",
+   "## How does KORVANE build a sales funnel?",
+   "### 1. Test the offer",
+   "Is it worth an email address? Can you say it in one sentence? Does it match what the ad or the search promised? This comes before any design, because a strong offer on a plain page beats a weak one on a lovely page.",
+   "### 2. Map the steps on one page",
+   "Where people come from, what they see, what they're asked to do, and what happens if they aren't ready yet.",
+   "### 3. Build the pages and the capture",
+   "The landing page and the thank-you step are hand-coded, and the form is wired to the tools you already use, such as your CRM, your calendar or your email tool.",
+   "### 4. Write the follow-up",
+   "Three or four honest emails that answer real objections. They will often do more than another month of ad spend.",
+   "### 5. Measure, then fix the worst step",
+   "Arrivals, offer takers, replies to follow-up and new customers are counted separately. The step with the biggest drop gets fixed first.",
+   "## Where do sales funnels usually break?",
+   "- The offer asks for too much too soon, like a sales call from a stranger",
+   "- The ad promises one thing and the page talks about another",
+   "- The thank-you page is a dead end",
+   "- There's no follow-up, so everyone who was not ready on day one is gone for good",
+   "- The software got bought before anyone tested the offer",
+   "Funnel software doesn't sell anything. A clear offer does.",
+   "## Has KORVANE built a funnel that's live?",
+   "Yes. One of the live builds on the [Work page](work.html) is a quiz funnel for a land business. A story-led page explains what a buyer's county allows and what the land really costs, then trades a four-question quiz for a free report.",
+   "## How much does a sales funnel cost?",
+   "KORVANE quotes each funnel at a fixed price once it knows the offer, the number of steps and what the capture connects to. Getting people into the top of the funnel is a separate job, covered in [traffic generation](traffic-generation.html).",
+   "## Is a sales funnel right for your business?",
+   "A funnel fits when you already know who buys and what they want, and you're ready to send people somewhere on purpose. If people can't find you at all, start with [SEO services for small business](seo-services.html). If the site loses visitors everywhere, start with [website speed optimization](website-optimization.html).",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
   ],
   "faq": [
    [
-    "What is a sales funnel?",
-    "A sales funnel is the sequence of steps that turns a stranger into a customer: attention, an offer, a way to act on it, and follow-up. Building one on purpose means each step can be measured and improved."
+    "Do sales funnels really work?",
+    "A funnel is a plan, so it works as well as the offer and the traffic inside it. A wanted offer, shown to the right people, with follow-up for those not ready yet, works. A weak offer doesn't improve by adding steps. The value of building one on purpose is that the numbers show which step is failing."
    ],
    [
-    "Does a small business need a sales funnel?",
-    "Yes, because it already has one. The question is whether it was designed or happened by accident. A simple funnel with a clear offer, a working form and a few follow-up messages is enough for most small businesses."
+    "How many follow-up emails should a sales funnel send?",
+    "Three or four is enough for most small businesses. Each one answers one real question or doubt a buyer has, such as price, timing or proof, and each ends with the same single next step. Past that, people stop reading. Send fewer emails that each say something, not more emails that say nothing."
    ],
    [
-    "What is the difference between a landing page and a sales funnel?",
-    "A landing page is one page. A funnel is the whole path: the landing page, the capture, the thank-you step and the follow-up that comes after."
+    "What is a lead magnet?",
+    "A lead magnet is something useful a visitor gets in exchange for an email address, such as a guide, a checklist, a quiz result or a free report. It works when it solves a small version of the problem your paid service solves, so the people who download it are the people who might later buy."
    ],
    [
-    "Do I need special funnel software?",
-    "No. You need a page with one clear offer, a form that works and a way to send follow-up messages. We build the pages and wire them to the tools you already use."
+    "What should a sales funnel agency hand over at the end?",
+    "The live landing page and thank-you step, a working capture form connected to your tools, the follow-up emails loaded and switched on, and tracking you can read yourself. You should be able to see every stage's numbers without asking the agency. If you can't, you're renting a mystery."
    ]
   ],
   "fig_alt": "Finger touching the back of a black tablet, leaving a streak of light"
  },
  {
-  "slug": "blog-writing",
-  "name": "Blog Writing Services",
-  "title": "Blog Writing Services",
-  "chip": "Content",
-  "type": "Blog and content writing",
-  "img": "V56",
-  "fig": "V73",
-  "price": "Fixed quote",
-  "time": "Set in the quote",
-  "fact": "Written to rank and be quoted",
-  "meta_title": "Blog Writing Services for SEO and AI Search | UnleeshAI",
-  "meta_desc": "Blog writing services built for SEO and AI search: articles that answer the questions your buyers type, structured to rank on Google and be quoted.",
-  "deck": "Blog writing that answers the questions your buyers actually type. Each article is planned around a real search, opens with the direct answer, and is structured to rank on Google and be quoted by AI assistants.",
-  "body": [
-   "Our blog writing service produces articles that answer the questions your buyers actually type into Google and ask AI assistants. Each piece is planned around a real search, opens with the direct answer and is structured so it can rank and be quoted. It reads like a person talking, not like a brochure.",
-   "Most business blogs are a graveyard: six posts from two years ago about company news nobody searched for. The quiet fear is spending money on more of the same. The fix is to stop writing about yourself and start answering questions.",
-   "## What you get",
-   "- Topic research: the questions your buyers ask, ranked by how likely the asker is to buy",
-   "- A title written as the question, because that is how people search and how they prompt",
-   "- The direct answer in the first two sentences, then the detail",
-   "- Clear subheadings every few paragraphs, so readers and machines can both find their place",
-   "- Internal links to the service or product the article supports",
-   "- A page title, description and structured data for every article",
-   "- Your voice, your facts and no invented statistics",
-   "## How we choose topics",
-   "We start with cost, time and comparison questions, because the people asking them are close to buying. How much does it cost. How long does it take. Which option is right for me. Is it worth it. An article that answers one of those clearly will do more than ten posts of general advice.",
-   "Then we look at what already ranks and what the AI assistants say when asked the same question. If the existing answers are vague, there is room. If they are excellent, we pick a narrower question you can own.",
-   "## Written for search and for AI answers",
-   "The structure that helps an article rank is the same structure that makes it quotable: a question as the heading, the answer straight after it, short paragraphs and consistent facts. That is the content half of [SEO](seo-services.html) and of [AEO and AI SEO](aeo-ai-seo.html).",
-   "You can read our own in the [Journal](blog.html). Entries such as [how much a website costs](journal_how-much-does-a-website-cost.html) and [how long SEO takes](journal_how-long-does-seo-take.html) follow exactly this pattern.",
-   "## Pricing",
-   "Blog writing is quoted at a fixed price for a set number of articles, with the topics agreed first. You see the list before anything is written."
-  ],
-  "faq": [
-   [
-    "What does a blog writing service include?",
-    "Topic research, a title built around a real search, the article itself with clear subheadings, internal links, and the page title, description and structured data that go with it."
-   ],
-   [
-    "How does blog writing help SEO?",
-    "Each article is a new page that can rank for a specific question, and it links readers to the service it supports. Over time a set of focused articles brings in searches a small site could never win with service pages alone."
-   ],
-   [
-    "How long should a blog post be?",
-    "As long as the question needs. A cost or how-to question usually takes 800 to 1,500 words to answer properly. Padding does not help. Completeness does."
-   ],
-   [
-    "Who chooses the topics?",
-    "We propose a list based on the questions your buyers search for and ask AI assistants, and you approve it before anything is written. Nothing is published with invented statistics."
-   ]
-  ],
-  "fig_alt": "Person at a desk with three monitors in a dark room beside a tall window"
- },
- {
   "slug": "website-optimization",
   "name": "Website Optimization",
-  "title": "Website Optimization",
+  "title": "Website Speed Optimization Service",
   "chip": "Optimization",
   "type": "Website speed and conversion optimization",
   "img": "V36",
   "fig": "V23",
-  "price": "Fixed quote",
+  "price": "Audit, then fixed quote",
   "time": "Set in the quote",
   "fact": "Speed and conversion fixes",
-  "meta_title": "Website Optimization: Speed and Conversion | UnleeshAI",
-  "meta_desc": "Website optimization for a site you already have: faster load times, better Core Web Vitals and conversion fixes. Audit first, fixed quote, measured results.",
-  "deck": "Website optimization makes the site you already have faster, easier to use and better at turning visitors into enquiries. We audit it, fix what is slowing it down or losing people, and measure the difference.",
+  "meta_title": "Website Speed Optimization Service | KORVANE",
+  "meta_desc": "Website speed optimization service: a written audit of your site on a real phone, then fixed-price fixes for load time, Core Web Vitals and enquiries.",
+  "deck": "Make the site you already have load faster on a phone and turn more visitors into enquiries. A written audit first, ranked by impact, then a fixed quote for the fixes.",
   "body": [
-   "Website optimization is the work of making an existing website faster, easier to use and better at turning visitors into enquiries. We audit the site, fix what is slowing it down or losing people, and measure the before and after. You keep the site you have. It just starts doing its job.",
-   "The quiet fear here is that the whole site needs rebuilding. Sometimes it does, and we will say so. More often a handful of problems account for most of the damage: images several times larger than they need to be, scripts that block the page from showing, a form that is painful on a phone.",
-   "## What we look at",
-   "- Load speed on a real phone on a mobile connection, not only on a desktop",
-   "- Core Web Vitals, the three measurements Google uses for loading, responsiveness and visual stability",
-   "- Images, video and fonts: size, format and how they load",
-   "- Scripts and plugins that are slowing every page for the sake of one feature",
-   "- The path to enquiry: how many taps it takes to call, book or buy",
+   "The KORVANE website speed optimization service makes the site you already have load faster on a phone and turn more visitors into enquiries. It starts with a written audit ranked by impact, then a fixed quote for the fixes. You keep your site and your design. It just stops making people wait.",
+   "It's tempting to assume the whole site needs rebuilding. Sometimes it does, and KORVANE will say so. More often a handful of problems do most of the damage: images several times bigger than they need to be, scripts that hold the page back, and a form that's painful on a phone.",
+   "## What does the website audit check?",
+   "- Load speed on a real phone over mobile data, not only on a desktop",
+   "- Core Web Vitals, the three measurements Google uses for loading, response and layout stability",
+   "- Images, video and fonts: their size, their format and the order they load in",
+   "- Scripts and plugins that slow every page for the sake of one feature",
+   "- The path to an enquiry: how many taps it takes to call, book or buy",
    "- Forms: fields nobody needs, errors nobody can read, buttons too small to press",
-   "- Search basics that are missing: titles, descriptions, headings, structured data",
-   "## Speed",
-   "A slow page loses visitors before they see anything. It also costs you in search, because page experience is one of the things Google measures. Most speed problems come from weight, meaning too much being sent to the browser, and from order, meaning the wrong things being sent first. We reduce the first and fix the second.",
-   "## Conversion",
-   "A fast page that confuses people still loses them. So the second half of the work is the path: is it obvious what you sell, is the next step visible without scrolling on a phone, does the form ask for only what you need. Small changes here often matter more than a redesign.",
-   "## Audit first, then a fixed quote",
-   "We start with an audit and give you a written list of what we found, ordered by how much each fix is likely to help. Then we quote the fixes at a fixed price. You can take the whole list, or the top three.",
-   "## When a rebuild is the better answer",
-   "If the site sits on a platform that cannot be made fast, or the structure fights every fix, patching costs more than starting clean. A custom five-page site starts at $499 and goes live in two to four days. See [custom website design](website-design.html). Once the site is quick, [SEO](seo-services.html) and [traffic generation](traffic-generation.html) have something worth sending people to."
+   "- Missing search basics: titles, descriptions, headings and structured data",
+   "You can run the first two checks yourself today. The free method is in the questions at the end of this page.",
+   "## What scores count as good for Core Web Vitals?",
+   "Core Web Vitals are three measurements of how a page feels to use. Google's [Web Vitals guide on web.dev](https://web.dev/articles/vitals) sets these marks for a good score, measured across 75 percent of real visits:",
+   "- Largest Contentful Paint (LCP), how fast the main content shows: 2.5 seconds or less",
+   "- Interaction to Next Paint (INP), how fast the page responds to a tap: 200 milliseconds or less",
+   "- Cumulative Layout Shift (CLS), how much the layout jumps while it loads: 0.1 or less",
+   "## How does the website speed optimization service run?",
+   "### 1. The audit",
+   "KORVANE tests the site on a phone, measures it, and writes up what it finds in plain words, ordered by how much each fix is likely to help.",
+   "### 2. A fixed quote",
+   "Each fix on the list gets a fixed price. Take the whole list, or only the top three.",
+   "### 3. Speed: weight first, then order",
+   "Most slow pages send too much to the browser, or send the wrong things first. KORVANE cuts the first and reorders the second.",
+   "### 4. The path to an enquiry",
+   "Is it obvious what you sell? Is the next step visible on a phone without scrolling? Does the form ask only for what you need?",
+   "### 5. Before and after",
+   "The same tests run again after the fixes, so you see the change in numbers instead of adjectives.",
+   "## What goes wrong with a quick speed fix?",
+   "- One more caching plugin added on top of the ten that caused the problem",
+   "- A perfect desktop score while phones still wait",
+   "- Images squeezed until they look cheap",
+   "- No change to the form, so the faster page loses the same enquiries",
+   "A faster page that still confuses people just loses them sooner.",
+   "## When is a rebuild the better answer?",
+   "If the site sits on a platform that can't be made fast, or its structure fights every fix, patching costs more than starting clean. A custom five-page site from KORVANE starts at $499 and most go live in two to four days. See [custom website design](website-design.html). Once the site is quick, [SEO services for small business](seo-services.html) and [traffic generation](traffic-generation.html) have somewhere worth sending people.",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
   ],
   "faq": [
    [
-    "What is website optimization?",
-    "Website optimization is improving an existing site so it loads faster, is easier to use and converts more visitors into enquiries or sales. It covers speed, Core Web Vitals, mobile usability, forms and the path to contact."
+    "How much does website speed optimization cost?",
+    "KORVANE prices it in two parts. First an audit, which ends in a written list of problems ranked by how much each fix should help. Then a fixed quote for the fixes you choose, whether that's the whole list or the top three. You know the price of each fix before any work on the site starts."
    ],
    [
-    "How do I know if my website is slow?",
-    "Open it on your phone using mobile data, not wifi. If you are waiting more than a couple of seconds to see the page, so are your visitors. Google's free PageSpeed Insights tool will give you the measurements."
+    "How can I check my website speed for free?",
+    "Open the site on your phone using mobile data, not wifi, and count how long the page takes to show. Then run it through PageSpeed Insights, Google's free tool at pagespeed.web.dev, which reports Core Web Vitals from real visits when the site has enough traffic. Test your busiest page, not only the home page."
    ],
    [
-    "What are Core Web Vitals?",
-    "Core Web Vitals are three measurements Google uses to judge page experience: how quickly the main content loads, how quickly the page responds when you tap, and how much the layout shifts while loading."
+    "Why does my website get traffic but no enquiries?",
+    "Usually one of three reasons. The visitors are the wrong people, the page doesn't match what brought them there, or the next step is hard to find or hard to finish on a phone. Check those three before paying for more traffic, because more visitors through a leaking page means more of them leaving."
    ],
    [
-    "Should I optimize my site or rebuild it?",
-    "Optimize when the problems are specific and fixable, such as heavy images or blocking scripts. Rebuild when the platform or structure fights every fix. Our audit tells you which case you are in."
+    "Will a faster website rank higher on Google?",
+    "It can help, but it won't carry a weak page. Google says Core Web Vitals are used by its ranking systems, and also that it shows the most relevant page even when its page experience is poor. Speed is a tiebreaker between good pages. Its bigger payoff is the visitors who stay long enough to enquire."
+   ],
+   [
+    "What is conversion rate optimization?",
+    "Conversion rate optimization is the work of raising the share of visitors who do what a page asks, such as calling, booking or buying. It means finding where people give up, changing one thing at a time and measuring the result. On a small site, the biggest gains usually come from the form and the first screen."
    ]
   ],
   "fig_alt": "Server rack standing in shallow water in a dark room, lit by a single shaft of light"
+ },
+ {
+  "slug": "seo-services",
+  "name": "SEO Services",
+  "title": "SEO Services for Small Business",
+  "chip": "SEO",
+  "type": "Search engine optimization",
+  "img": "V37",
+  "fig": "V25",
+  "price": "Fixed quote",
+  "time": "Months, not weeks",
+  "fact": "Technical · on-page · local",
+  "meta_title": "SEO Services for Small Business, Fixed Quotes | KORVANE",
+  "meta_desc": "SEO services for small business: technical fixes, page work, local search and content, priced per piece of work and reported as clicks and enquiries.",
+  "deck": "The technical fixes, page-by-page work, local search and content that get a small business found on Google, priced per piece of work and reported as clicks and enquiries.",
+  "body": [
+   "SEO services for small business from KORVANE cover the technical fixes, page-by-page work, local search and content that get a site shown when people search for what you sell. Each piece is priced on a fixed quote, results are reported as impressions, clicks and enquiries, and nobody here promises a ranking date.",
+   "SEO, short for search engine optimization, is the work of getting a website shown in Google when people search for what the business offers. Most owners who ask about it have been burned once: a monthly fee, a report full of charts, and a phone that didn't ring any more than before. So KORVANE reports in the order that pays the bills: impressions, then clicks, then enquiries.",
+   "## What do SEO services for small business include?",
+   "- A technical audit: crawl errors, broken links, slow pages, missing or duplicate titles, thin pages and phone problems",
+   "- Page-by-page work on titles, descriptions, headings, internal links and copy, matched to what people search",
+   "- Structured data that tells search engines what your business is, what it sells and what it costs",
+   "- Local SEO: your Google Business Profile, the same name, address and phone details everywhere, and pages for the areas you serve",
+   "- Keyword research built on buyer intent, not on the biggest number in a tool",
+   "- New pages and articles for searches you should be winning, through [SEO blog writing](blog-writing.html)",
+   "- Plain-language reports from Google Search Console and your analytics",
+   "Not every business needs every item. The audit decides which ones are worth paying for.",
+   "## How does SEO work for a small business?",
+   "### 1. Audit and keyword map",
+   "KORVANE finds what is broken and which searches your buyers actually type, then gives each search one page to own, so your pages stop competing with each other.",
+   "### 2. Fix the foundations",
+   "Technical problems get fixed first, because every page after that depends on them.",
+   "### 3. Rework the pages closest to a sale",
+   "Service and location pages get rewritten to answer the search directly.",
+   "### 4. Fill the gaps",
+   "Searches with no good page on your site get one, usually a service page or an article.",
+   "### 5. Report, then pick the next piece",
+   "Each report covers impressions, clicks and enquiries in plain words, and sets the next piece of work.",
+   "## How long does SEO take for a small business?",
+   "Expect months, not weeks. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take effect in a few hours and others take several months, and suggests waiting a few weeks before judging any change. Specific searches move sooner than broad ones: a page about one service in one town will rank long before a page about a whole industry. The month-by-month version is in [how long SEO takes to work](journal_how-long-does-seo-take.html).",
+   "## What goes wrong with cheap monthly SEO?",
+   "- A monthly fee with no fixed deliverable, so nobody can say what was done",
+   "- Reports built on rankings for searches nobody types",
+   "- Links bought in bulk from sites no buyer reads",
+   "- Hundreds of thin pages written to catch searches, which Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) call scaled content abuse",
+   "- A promise of the first result on Google, which Google itself says no one can guarantee",
+   "If a report needs a glossary to read, it isn't a report. It's a cover story.",
+   "## How much does SEO cost for a small business?",
+   "KORVANE prices SEO as defined pieces of work: an audit, a set of pages, a local search setup or a month of content. You know the cost and the deliverable before anything starts. Ongoing work is quoted the same way, one written month at a time.",
+   "## Does SEO still matter now that people ask AI?",
+   "Yes. Google says the same SEO basics are what get a page used in its AI Overviews and AI Mode, in its [guide to AI features and your website](https://developers.google.com/search/docs/fundamentals/ai-optimization-guide). The extra AI work, such as checking which assistants name you, is covered in [answer engine optimization services](aeo-ai-seo.html).",
+   "## Is SEO right for your business?",
+   "SEO fits a business that people already search for, by service, by problem or by town. One of the live builds on the [Work page](work.html) is a long-form page written to rank for owner-financed land searches. If almost nobody searches for what you sell, paid campaigns and outreach through [traffic generation](traffic-generation.html) will bring enquiries sooner.",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
+  ],
+  "faq": [
+   [
+    "Is SEO worth it for a small business?",
+    "It's worth it when people already search for what you sell, in the places you sell it. Check first: type the searches your customers would use and see who shows up. If competitors appear and you don't, SEO can close the gap. If nobody searches for your service at all, spend on outreach or ads instead."
+   ],
+   [
+    "Can I do SEO for my small business myself?",
+    "Yes, the basics are within reach. Claim your Google Business Profile, give every page a clear title and one clear job, answer the questions buyers ask, and set up Google Search Console to see what people search. Google's free SEO starter guide covers the rest. Hire help when the technical fixes or the writing eat your week."
+   ],
+   [
+    "What is local SEO?",
+    "Local SEO is the part of SEO that gets a business shown for searches tied to a place, such as plumber near me or dentist in a named town. It rests on a complete Google Business Profile, the same name, address and phone number on every listing, reviews, and pages that say which areas you serve."
+   ],
+   [
+    "How do I spot a bad SEO company?",
+    "Watch for a promised first place on Google, a claimed special relationship with Google, or a monthly fee with no list of deliverables. Google's own advice on hiring an SEO says no one can guarantee a top ranking. Ask what they will do each month, how they measure it, and whether they share every change they make."
+   ]
+  ],
+  "fig_alt": "Aisle of server racks in a data centre with one cabinet lit from inside"
+ },
+ {
+  "slug": "aeo-ai-seo",
+  "name": "AEO and AI SEO",
+  "title": "Answer Engine Optimization Services",
+  "chip": "AI Search",
+  "type": "Answer engine optimization",
+  "img": "V26",
+  "fig": "V18",
+  "price": "Fixed quote",
+  "time": "Weeks to months",
+  "fact": "AEO · AIO · GEO · AI SEO",
+  "meta_title": "Answer Engine Optimization Services: AEO, GEO | KORVANE",
+  "meta_desc": "Answer engine optimization services to get your business named in ChatGPT, Perplexity, Gemini and Google AI Overviews. Honest scope, fixed quote.",
+  "deck": "Getting a business named when buyers ask ChatGPT, Claude, Perplexity, Gemini or Google's AI Overviews who to hire. Also called GEO, AIO or AI SEO. Clear answers, structured data and consistent facts.",
+  "body": [
+   "Answer engine optimization services from KORVANE work to get a business named when buyers ask ChatGPT, Claude, Perplexity, Gemini or Google's AI Overviews who to hire. The work is clear answers on your pages, structured data and the same facts everywhere you're listed, on a fixed quote. Nobody can promise an assistant will name you.",
+   "AEO, short for answer engine optimization, is the work of getting a business named when people ask an AI assistant instead of scrolling a results page. It's also called GEO (generative engine optimization), AIO (AI Overview optimization) or AI SEO. The terms are untangled in [AEO, GEO and AI SEO explained](journal_what-is-aeo-geo-ai-seo.html).",
+   "Picture a buyer asking an assistant who to hire and hearing three of your competitors' names. A search page hands out ten links. An assistant hands out two or three names, and you want to be one of them.",
+   "## What do answer engine optimization services include?",
+   "- An AI visibility check: KORVANE asks the assistants your buyers' questions and records who gets named",
+   "- Pages rewritten to answer first, with the direct answer in the opening lines",
+   "- Question-style headings and FAQ sections in the words people use in prompts",
+   "- Structured data that states who you're, what you sell, what it costs and where you work",
+   "- A check that AI crawlers are allowed in, plus an llms.txt summary for the services that read one",
+   "- The same facts across your site, Google Business Profile, directories and social profiles",
+   "- A plan for mentions you don't control: reviews, forums, local press and industry roundups",
+   "## How does an AEO project run?",
+   "### 1. Take a baseline",
+   "KORVANE writes down the questions your buyers ask before hiring someone like you, asks several assistants, and records who gets named and which pages they cite.",
+   "### 2. Fix what the assistants read",
+   "Pages get rewritten to answer first, facts get made consistent, and crawler access gets checked.",
+   "### 3. Fix what other sites say about you",
+   "Listings and profiles get the same description word for word, and KORVANE plans the mentions worth earning.",
+   "### 4. Test again on a schedule",
+   "The same questions get asked again on a regular schedule. Google Search Console's [report on AI features](https://support.google.com/webmasters/answer/16984139) shows clicks from AI Overviews and AI Mode, and Bing's [AI Performance report](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview) counts how often your pages are cited in Copilot answers.",
+   "## Why does AEO start from SEO?",
+   "An assistant names the business it can describe with confidence: a site it can read, facts that agree everywhere, and other people vouching for you. Many assistants look things up on the live web as they answer, so pages that rank and read clearly start ahead. Google says its AI features run on its core ranking systems, which is why this work sits on top of [SEO services for small business](seo-services.html). The on-site part takes weeks. Assistants refresh on their own schedule, and mentions on other sites take months. The step-by-step version is in [how to get your business recommended by ChatGPT](journal_get-recommended-by-chatgpt.html).",
+   "## What goes wrong when AEO is sold as a trick?",
+   "- A \"submission\" to ChatGPT is sold. Nobody sells a placement inside an assistant, and there's nothing to submit",
+   "- An llms.txt file or a schema plugin is treated as the whole job. Google says neither is needed for its AI features",
+   "- Dozens of AI-written pages go up, which Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat as scaled content abuse",
+   "- One lucky answer gets reported, instead of the same questions asked every time",
+   "You can't buy an assistant's confidence. You can earn it.",
+   "## What do AEO services cost?",
+   "KORVANE quotes AEO at a fixed price for a defined piece of work: a visibility check, a set of pages restructured, or a full site pass. When KORVANE builds the site, the structural part is included from the first commit, as part of [custom website design](website-design.html).",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
+  ],
+  "faq": [
+   [
+    "Are AEO services just SEO with a new name?",
+    "Mostly, and an honest agency will say so. Google says the work that gets a page into its AI features is still SEO. The new parts are testing what assistants actually say about you, and chasing consistent facts and mentions on sites you don't own, because assistants read those too. Be wary of anyone selling a secret method."
+   ],
+   [
+    "Do structured data or llms.txt get a business into AI answers?",
+    "Not on their own. Google's guide says its AI features need no special schema markup, and that Google Search itself doesn't read llms.txt files. Both are cheap to add, structured data still helps with rich results, and other services may read llms.txt. Treat them as housekeeping. Clear answers and consistent facts carry the weight."
+   ],
+   [
+    "Can a small local business show up in AI answers?",
+    "Yes. Local questions, such as who fixes roofs in a given town, tend to draw on a small set of sources: the business's own site, its Google Business Profile, reviews and local directories. Getting those four complete and consistent is most of the work, and it's within reach of a business with one person running it."
+   ],
+   [
+    "Should a new business start with AEO or SEO?",
+    "Start with SEO basics and consistent facts, because they serve both. A new site needs to be crawlable, fast and clear about what the business does, where and for whom. Then list the business with the same description everywhere. Assistants need something to read before they can name you, so AI-specific testing comes after."
+   ]
+  ],
+  "fig_alt": "Macro view of a processor on a circuit board, its edge glowing white"
+ },
+ {
+  "slug": "blog-writing",
+  "name": "Blog Writing Services",
+  "title": "SEO Blog Writing Services",
+  "chip": "Content",
+  "type": "Blog and content writing",
+  "img": "V56",
+  "fig": "V73",
+  "price": "Fixed price per set",
+  "time": "Set in the quote",
+  "fact": "Written to rank and be quoted",
+  "meta_title": "SEO Blog Writing Services for Small Business | KORVANE",
+  "meta_desc": "SEO blog writing services: articles planned around real buyer searches, answer first, linked to your services. Topics agreed first, fixed price.",
+  "deck": "Articles that answer the questions your buyers type into Google and ask AI assistants. Each one is planned around a real search, opens with the answer and links to the service it supports.",
+  "body": [
+   "SEO blog writing services from KORVANE produce articles that answer the questions your buyers type into Google and ask AI assistants. Each article is planned around a real search, opens with the direct answer and links to the service it supports. Topics are agreed before anything is written, at a fixed price per set.",
+   "Most business blogs are a graveyard: six posts from two years ago about company news nobody searched for. The last thing anyone wants is to pay for more of the same. The fix is to stop writing about the company and start answering buyers.",
+   "## What do KORVANE SEO blog writing services include?",
+   "- Topic research: the questions your buyers ask, ranked by how close the asker is to buying",
+   "- A title written as the question, because that's how people search and how they prompt",
+   "- The direct answer in the first two sentences, then the detail",
+   "- Subheadings every few paragraphs, so readers and machines can find their place",
+   "- Links to the service or product the article supports",
+   "- A page title, description and structured data for every article",
+   "- Your voice, your facts, and no invented statistics",
+   "## How are blog topics chosen?",
+   "KORVANE starts with cost, time and comparison questions, because the people asking them are close to buying. How much does it cost? How long does it take? Which option fits me? Is it worth it? One clear answer to one of those does more than ten posts of general advice.",
+   "Then KORVANE checks what already ranks and what assistants say to the same question. Vague answers mean there's room. Excellent answers mean picking a narrower question you can own.",
+   "## How does an article get written?",
+   "### 1. Agree the list",
+   "You see and approve the topic list before any writing starts.",
+   "### 2. Brief each article",
+   "Each brief names the question, the reader, the answer and any facts that have to come from you.",
+   "### 3. Write it answer first",
+   "The answer goes in the first two sentences and the detail after, in plain words and short paragraphs.",
+   "### 4. Check every fact",
+   "Every number traces back to you or to a named source. If a fact is missing, the sentence goes.",
+   "### 5. Publish with the basics",
+   "The title, description, structured data and links to the service page go up with the article.",
+   "## What fails with generic blog content?",
+   "- Topics picked because a tool showed a big number, not because a buyer asks them",
+   "- An intro that takes 300 words to reach the answer",
+   "- Statistics nobody can trace",
+   "- Dozens of AI-drafted posts that add nothing, which Google's [spam policies](https://developers.google.com/search/docs/essentials/spam-policies) treat as scaled content abuse",
+   "- No link to the service, so readers learn something and leave",
+   "Google's [guide to helpful content](https://developers.google.com/search/docs/fundamentals/creating-helpful-content) asks whether a page shows first-hand expertise and original information. Every KORVANE article has to clear that bar.",
+   "A post that answers nothing ranks for nothing.",
+   "## Is the same article written for search and for AI answers?",
+   "Yes. The structure that helps an article rank also makes it quotable: the question as the heading, the answer right after it, short paragraphs and facts that match the rest of the site. That's the content half of [SEO services for small business](seo-services.html) and of [answer engine optimization](aeo-ai-seo.html). KORVANE's own articles are in the [Journal](blog.html). [How much a website costs](journal_how-much-does-a-website-cost.html) and [how long SEO takes](journal_how-long-does-seo-take.html) follow this pattern.",
+   "## How much do blog writing services cost?",
+   "KORVANE prices blog writing at a fixed rate for a set number of articles, with the topics agreed first. You see the list before anything is written.",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
+  ],
+  "faq": [
+   [
+    "Are business blogs still worth it?",
+    "A blog that answers buying questions is. A blog of company news mostly isn't, because nobody searches for it. Each useful article is another page that can rank for a specific question and be quoted by an AI assistant, and it hands the reader to the service it supports. Ten good answers beat a hundred updates."
+   ],
+   [
+    "Can I use ChatGPT to write my blog posts?",
+    "You can use it to draft, but a draft isn't the job. Google judges whether a page adds original information and first-hand experience, and its spam policies target pages mass-produced to rank. An AI draft knows nothing about your prices, your process or your customers. Those facts are what make a post worth reading."
+   ],
+   [
+    "How often should a small business publish blog posts?",
+    "As often as you can publish something genuinely useful, and on a steady rhythm. Two strong articles a month that answer real buying questions will do more than weekly filler. Start with the five questions customers ask you most, answer those well, then add to the list as new questions come in."
+   ],
+   [
+    "How long should a blog post be?",
+    "As long as the question needs and no longer. A cost or how-to question usually takes 800 to 1,500 words to answer properly, with the short answer in the first two sentences. Padding doesn't help a page rank. Answering the follow-up questions a reader would ask next does."
+   ],
+   [
+    "Who chooses the blog topics?",
+    "KORVANE proposes a list based on the questions your buyers search for and ask AI assistants, ranked by how close each asker is to buying. You approve, cut or swap topics before anything is written. Nothing goes out with invented statistics, and every fact that has to come from you is flagged first."
+   ]
+  ],
+  "fig_alt": "Person at a desk with three monitors in a dark room beside a tall window"
  },
  {
   "slug": "traffic-generation",
@@ -401,44 +526,53 @@
   "price": "Fixed quote",
   "time": "Depends on the channel",
   "fact": "Search · content · campaigns",
-  "meta_title": "Website Traffic Generation Services | UnleeshAI",
-  "meta_desc": "Traffic generation that brings the right visitors: search, content, AI answers, email and paid campaigns, pointed at pages built to convert. Fixed quotes.",
-  "deck": "Traffic generation is the work of bringing the right visitors to your website: people who are looking for what you sell. We combine search, content, AI answers, email and campaigns, and point them at pages built to convert.",
+  "meta_title": "Traffic Generation: Search, Content, Email, Ads | KORVANE",
+  "meta_desc": "Traffic generation through search, AI answers, content, email and paid ads, pointed at pages built to convert. No bought visitors. Fixed quotes.",
+  "deck": "Bringing the right visitors to your site through search, AI answers, content, email and paid campaigns, each pointed at a page built to turn a visit into an enquiry. No bought visitors.",
   "body": [
-   "Traffic generation is the work of bringing the right visitors to your website, meaning people who are already looking for what you sell. We combine search, content, AI answers, email and paid campaigns, and we point all of it at pages built to turn a visit into an enquiry.",
-   "A website with no visitors is an expensive secret. The quiet fear is the opposite problem: paying for traffic and watching it bounce. So we treat traffic and conversion as one job. There is no point filling a leaky bucket faster.",
-   "## Where the traffic comes from",
-   "- Search: pages and articles that rank for what your buyers type, through [SEO](seo-services.html)",
-   "- AI answers: being named by ChatGPT, Claude, Perplexity and Google AI Overviews, through [AEO and AI SEO](aeo-ai-seo.html)",
-   "- Content: articles that answer buying questions, through [blog writing](blog-writing.html)",
+   "Traffic generation at KORVANE means bringing the right visitors to your site through search, AI answers, content, email and paid campaigns, then pointing each one at a page built to turn a visit into an enquiry. KORVANE doesn't sell visitor packages. Each channel gets a fixed quote, and any ad spend goes straight to the platform.",
+   "A website with no visitors is an expensive secret. The opposite problem is worse: paying for traffic and watching it leave. So KORVANE treats traffic and conversion as one job. There's no point filling a leaky bucket faster.",
+   "## Where does website traffic come from?",
+   "- Search: pages and articles that rank for what buyers type, through [SEO services for small business](seo-services.html)",
+   "- AI answers: being named by assistants, through [answer engine optimization](aeo-ai-seo.html)",
+   "- Content: articles that answer buying questions, through [SEO blog writing](blog-writing.html)",
    "- Email: campaigns to the list you already have, and outreach to the people you want to reach",
    "- Paid campaigns: search and social ads sent to a dedicated [landing page](landing-page-design.html)",
    "- Local: your Google Business Profile, maps and directories, for businesses that serve an area",
-   "## Fast channels and slow channels",
-   "Paid ads and email can bring visitors within days, and they stop when you stop. Search and content take months to build, and they keep working after the work is done. A sensible plan uses a fast channel to bring enquiries now and a slow channel to lower the cost of every enquiry later.",
-   "## Right visitors, not more visitors",
-   "Ten visitors who are ready to buy are worth more than a thousand who are browsing. We choose channels and keywords by intent: what the person was trying to do when they found you. Traffic numbers are easy to inflate. Enquiries are not.",
-   "## Where the traffic lands",
-   "Every campaign points at a page built for it. Ad traffic goes to a landing page that repeats the promise in the ad. Search traffic goes to the page that answers the search. When the landing page has follow-up behind it, that is a [sales funnel](sales-funnels.html). If the site itself is slow or confusing, we fix that first through [website optimization](website-optimization.html).",
-   "## Pricing",
-   "We quote the work at a fixed price once we know which channels fit your business: a campaign set up, a set of pages, a month of content. Any ad spend is paid by you directly to the platform, and it is separate from our fee."
+   "## Which channels are fast and which are slow?",
+   "Paid ads and email can bring visitors within days, and they stop when you stop paying or sending. Search and content take months to build, and they keep working after the work is done. A sensible plan uses a fast channel for enquiries now and a slow one to lower the cost of every enquiry later.",
+   "## Why is bought traffic a waste?",
+   "Search for traffic generation and you will find sellers of visitor packages: thousands of visits for a small fee. Those visits come from people, or programs, who never chose you. They don't enquire, they muddy your analytics, and they teach you nothing about your buyers. KORVANE doesn't sell them and won't recommend them.",
+   "Ten visitors who are ready to buy beat a thousand who are passing through. Visit counts are easy to inflate. Enquiries aren't.",
+   "## How does a traffic plan come together?",
+   "### 1. Check where people will land",
+   "Before anyone gets sent anywhere, the page they land on has to work. If the site is slow or confusing, [website speed optimization](website-optimization.html) comes first.",
+   "### 2. Pick channels by intent",
+   "KORVANE chooses channels by what a person is trying to do when they find you, not by which one has the biggest audience.",
+   "### 3. Give each channel its own page",
+   "Ad traffic goes to a landing page that repeats the ad's promise. Search traffic goes to the page that answers the search. When the landing page has follow-up behind it, that's a [sales funnel](sales-funnels.html).",
+   "### 4. Count enquiries, not visits",
+   "Each channel is judged by the enquiries it brings, so the budget moves to what works.",
+   "## What does traffic generation cost?",
+   "KORVANE quotes the work at a fixed price once it knows which channels fit the business: a campaign setup, a set of pages or a month of content. Not sure where to start? The [services overview](services.html) matches common problems to the right service.",
+   "KORVANE is a remote web studio that designs and hand-codes custom websites and landing pages for businesses across the US. It also does the work that gets them found: SEO, AI search, blog writing and conversion fixes. A five-page site starts at $499, and most go live in two to four days."
   ],
   "faq": [
    [
-    "What is traffic generation?",
-    "Traffic generation is the work of bringing visitors to a website through channels such as search, content, AI answers, email, social media and paid ads. Done well, it brings people who are already looking for what the business sells."
-   ],
-   [
     "What is the fastest way to get traffic to a website?",
-    "Paid ads and email are the fastest, often within days. They stop when the spend stops. Search and content are slower to start and keep bringing visitors long after the work is done."
+    "Paid ads and email to a list you already have are the fastest, often within days. Both stop when the spend or the sending stops. Search and content are slower to start and keep bringing visitors long after the work is done, which is why most small businesses end up running one of each."
    ],
    [
-    "How long does it take to get organic traffic?",
-    "Usually months. Google's own guidance on SEO says four months to a year. Specific, low-competition searches can move sooner than broad ones."
+    "Is ad spend included in the KORVANE price?",
+    "No. Any ad spend is paid by you directly to the platform, such as Google or Meta, and it's separate from the KORVANE fee. The quote covers the work: the campaign setup, the landing page and the tracking. That way you can see exactly what the platform charged and decide the budget yourself."
    ],
    [
-    "Why is my website getting traffic but no enquiries?",
-    "Usually one of three reasons: the visitors are the wrong people, the page does not match what they were promised, or the next step is hard to find or hard to complete. We check all three before recommending more traffic."
+    "How can I get more website traffic for free?",
+    "Start with what costs time instead of money. Complete your Google Business Profile, ask happy customers for reviews, answer the five questions buyers ask you most on your own site, and email your existing customers when you have something useful to say. None of it's instant, and all of it compounds."
+   ],
+   [
+    "How much traffic does a small business website need?",
+    "Work backwards from enquiries. Decide how many enquiries a month you need, then divide by the share of visitors who enquire. As an example, if two in every hundred visitors enquire and you need ten enquiries, you need about five hundred of the right visitors. Raising that share often beats chasing more traffic."
    ]
   ],
   "fig_alt": "Two smartphones on a dark surface with an arc of light particles sweeping past"

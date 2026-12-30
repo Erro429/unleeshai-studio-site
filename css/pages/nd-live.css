@@ -45,3 +45,7 @@
   .nd-live, .nd-guide { --nd-x-pad: 20px; }
   .nd-live-grid { grid-template-columns: 1fr; gap: 36px; }
 }
+
+/* owner: no faded text in the live section, every label full white */
+.nd-live { --nd-x-dim: #fff; }
+.nd-live .nd-x-label, .nd-live .nd-x-num, .nd-live-sector, .nd-live-host { color: #fff; }

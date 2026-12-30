@@ -1,4 +1,4 @@
-/* UNLEESH — labs */
+/* KORVANE: labs */
 
 /* sticky filter strip */
 .lab-bar { position: sticky; top: 0; z-index: 20; background: rgba(3, 3, 3, 0.82); backdrop-filter: blur(10px); }
@@ -7,15 +7,15 @@
 .lab-filters button {
   display: inline-flex; align-items: baseline; gap: 6px;
   font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.06em;
-  text-transform: uppercase; color: var(--ink-2); padding-bottom: 4px;
+  text-transform: uppercase; color: var(--white); padding-bottom: 4px;
   border-bottom: 1px solid transparent; transition: color var(--d-fast), border-color var(--d-fast);
 }
 .lab-filters button:hover { color: var(--ink); }
 .lab-filters button.is-active { color: var(--ink); border-bottom-color: var(--ink); }
-.lab-filters .cnt { font-size: var(--t-label-s); color: var(--ink-2); }
+.lab-filters .cnt { font-size: var(--t-label-s); color: var(--white); }
 
 .lab-intro .lab-tools { margin-top: clamp(24px, 4vw, 48px); padding: 16px 0; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); }
-.lab-tools .mq-item span { font-size: 22px; color: var(--ink-2); }
+.lab-tools .mq-item span { font-size: 22px; color: var(--white); }
 
 /* grid */
 .lab-grid {
@@ -41,12 +41,12 @@
 .lab-card .lc-idx { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.1em; color: var(--white); }
 .lab-card .lc-head { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; margin-top: 10px; }
 .lab-card h3 { font-family: var(--f-mono); font-weight: 400; font-stretch: 100%; font-size: var(--t-label-l); letter-spacing: 0.06em; }
-.lab-card .lc-date { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.06em; color: var(--ink-2); text-transform: uppercase; white-space: nowrap; }
-.lab-card .lc-cat { font-weight: 300; font-size: 12px; color: var(--ink-2); }
+.lab-card .lc-date { font-family: var(--f-mono); font-size: var(--t-label-s); letter-spacing: 0.06em; color: var(--white); text-transform: uppercase; white-space: nowrap; }
+.lab-card .lc-cat { font-weight: 300; font-size: 12px; color: var(--white); }
 .lab-card .lc-view { font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.06em; text-transform: none; width: fit-content; position: relative; margin-top: 4px; }
 .lab-card .lc-view::after { content: ''; position: absolute; left: 0; bottom: -2px; width: 100%; height: 1px; background: var(--ink); transform: scaleX(0); transform-origin: left; transition: transform var(--d-fast) var(--ease-out); }
 .lab-card .lc-view:hover::after { transform: scaleX(1); }
-.lab-card .lc-disc { font-family: var(--f-mono); font-size: 10px; color: var(--ink-2); line-height: 1.5; }
+.lab-card .lc-disc { font-family: var(--f-mono); font-size: 10px; color: var(--white); line-height: 1.5; }
 
 /* lightbox */
 .lightbox {
@@ -62,10 +62,10 @@
   position: absolute; left: var(--gutter); bottom: 32px; display: flex; flex-direction: column; gap: 6px;
   font-family: var(--f-mono); font-size: var(--t-label); letter-spacing: 0.08em; text-transform: uppercase;
 }
-.lightbox .lb-cap .lb-cap-sub { color: var(--ink-2); font-size: var(--t-label-s); }
+.lightbox .lb-cap .lb-cap-sub { color: var(--white); font-size: var(--t-label-s); }
 .lightbox .lb-count { position: absolute; top: 40px; left: var(--gutter); font-family: var(--f-mono); font-size: var(--t-label-l); letter-spacing: 0.1em; }
-.lightbox .lb-count em { font-style: normal; color: var(--ink-2); padding: 0 4px; }
-.lightbox button { position: absolute; color: var(--ink-2); transition: color var(--d-fast); }
+.lightbox .lb-count em { font-style: normal; color: var(--white); padding: 0 4px; }
+.lightbox button { position: absolute; color: var(--white); transition: color var(--d-fast); }
 .lightbox button:hover { color: var(--white); }
 .lightbox .lb-close { top: 32px; right: 32px; } .lightbox .lb-close svg { width: 32px; height: 32px; }
 .lightbox .lb-link { bottom: 32px; right: 32px; } .lightbox .lb-link svg { width: 24px; height: 24px; }
@@ -95,3 +95,16 @@
   .lab-filters button { min-height: 28px; }
   .lab-card .lc-view { padding-block: 6px; margin-top: -2px; margin-bottom: -6px; }
 }
+
+/* shared inner-page text set full white on this page (inner.css still greys it elsewhere) */
+body[data-page="lab"] :is(.bracket-label, .in-para, .in-eyebrow, .in-strip .gloss, .in-stats span, .acc-panel p, .acc-head .gloss, .acc-head .acc-idx, .acc-head svg) { color: var(--white); }
+
+/* the three streams */
+.ls-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: var(--gap); margin-top: 40px; }
+.ls-item { border-top: 1px solid var(--line-strong); padding-top: 20px; display: flex; flex-direction: column; gap: 12px; }
+.ls-item h3 { font-size: clamp(20px, 1.8vw, 26px); line-height: 1; }
+.ls-item p { color: var(--white); font-weight: 300; max-width: 44ch; }
+.lab-streams .ls-rule { margin-top: 40px; }
+.lab-intro .in-statement a { text-decoration: underline; text-underline-offset: 6px; text-decoration-color: var(--line-strong); }
+.lab-faq { padding-bottom: var(--section); }
+@media (max-width: 767px) { .lab-faq .acc-head .gloss { display: none; } .lab-faq .acc-head h3 { font-size: 20px; line-height: 1; } }

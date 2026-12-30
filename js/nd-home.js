@@ -1,4 +1,4 @@
-/* UNLEESH — Nudot-exact home: mounts every section module that exists. */
+/* KORVANE: Nudot-exact home: mounts every section module that exists. */
 const SECTIONS = ['hero', 'tunnel', 'stm', 'ring', 'live', 'guide', 'archive', 'footer'];
 
 export async function init() {
