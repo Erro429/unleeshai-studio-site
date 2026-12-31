@@ -1,6 +1,6 @@
 /* KORVANE: journal index: row reveal, cursor previews, subscribe strip */
 import { reducedMotion } from './core.js';
-import { initInner, initRowPreview } from './inner.js?v=20261231c';
+import { initInner, initRowPreview } from './inner.js?v=20261231d';
 import { deliver } from './forms.js';
 
 export function init() {

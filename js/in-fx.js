@@ -1,7 +1,7 @@
 /* KORVANE: internal-page graphics, in the home page's language (dot-matrix, dust, light)
    but built as their own pieces. FAQ pages opt out by file name.
-   - hero sculpture: a 3D object drawn in dots (shape per page type) that assembles,
-     tilts toward the pointer and scatters as the body scrolls over it
+   - hero: the plate runs through a WebGL shader (js/in-gl.js)
+   - opening chapter: a pinned scroll sequence after the hero (js/in-open.js)
    - signal bands: dot-matrix pulse strips between body sections, driven by scroll speed
    - dust: a few drifting motes that part around the pointer and streak with scroll speed
    - section numbers: dot-matrix 01, 02... that decode as each article heading arrives
@@ -9,15 +9,18 @@
    - halftone reveal: body images resolve from a dot screen
    - closing CTA: the outlined LET'S TALK fills with white as it scrolls in */
 import { reducedMotion, lenis } from './core.js';
+import { loopWhileVisible, fitCanvas, FINE } from './fx-util.js?v=20261231d';
+import { initHeroGL } from './in-gl.js?v=20261231d';
+import { initOpening } from './in-open.js?v=20261231d';
 
-const FINE = matchMedia('(pointer: fine)').matches;
 
 export function initFx() {
   const file = location.pathname.split('/').pop() || 'index.html';
   if (file.startsWith('faq')) return;
   initSectionMap();          // useful with motion off too
   if (reducedMotion) return;
-  initHeroSculpture();
+  initHeroGL();
+  initOpening();
   initSignalBands();
   initDust();
   initSectionNumbers();
@@ -25,138 +28,11 @@ export function initFx() {
   initCtaFill();
 }
 
-/* shared: run a draw loop only while its element is on screen and the tab is visible */
-function loopWhileVisible(el, draw) {
-  let raf = 0;
-  let onScreen = false;
-  const tick = (t) => { draw(t); raf = requestAnimationFrame(tick); };
-  const sync = () => {
-    const run = onScreen && !document.hidden;
-    if (run && !raf) raf = requestAnimationFrame(tick);
-    if (!run && raf) { cancelAnimationFrame(raf); raf = 0; }
-  };
-  new IntersectionObserver(([e]) => { onScreen = e.isIntersecting; sync(); }).observe(el);
-  document.addEventListener('visibilitychange', sync);
-}
-
-function fitCanvas(canvas, w, h) {
-  const dpr = Math.min(devicePixelRatio || 1, 1.5);
-  canvas.width = Math.round(w * dpr);
-  canvas.height = Math.round(h * dpr);
-  const ctx = canvas.getContext('2d');
-  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
-  return ctx;
-}
-
-/* ---------- hero: 3D dot sculpture ---------- */
-function shapeFor() {
-  const page = document.body.dataset.page;
-  const file = location.pathname.split('/').pop();
-  if (file.startsWith('case-') || page === 'work' || page === 'project') return 'lattice';
-  if (page === 'service' || page === 'services') return 'torus';
-  if (page === 'blog' || page === 'article') return 'wave';
-  if (page === 'lab') return 'helix';
-  return 'sphere';
-}
-
-/* points on a unit-ish shape, centred on 0 */
-function shapePoints(kind, n) {
-  const pts = [];
-  const golden = Math.PI * (3 - Math.sqrt(5));
-  for (let i = 0; i < n; i++) {
-    const u = i / n;
-    if (kind === 'sphere') {
-      const y = 1 - 2 * u; const r = Math.sqrt(1 - y * y); const t = golden * i;
-      pts.push([Math.cos(t) * r, y, Math.sin(t) * r]);
-    } else if (kind === 'torus') {
-      const a = (i % 60) / 60 * 6.2832; const b = Math.floor(i / 60) / (n / 60) * 6.2832;
-      pts.push([(1 + 0.38 * Math.cos(a)) * Math.cos(b) * 0.8, 0.38 * Math.sin(a) * 0.8, (1 + 0.38 * Math.cos(a)) * Math.sin(b) * 0.8]);
-    } else if (kind === 'lattice') {
-      const side = Math.round(Math.cbrt(n)); const k = i % (side ** 3);
-      const x = k % side; const y = Math.floor(k / side) % side; const z = Math.floor(k / side / side);
-      const f = (v) => (v / (side - 1) - 0.5) * 1.5;
-      pts.push([f(x), f(y), f(z)]);
-    } else if (kind === 'wave') {
-      const side = Math.round(Math.sqrt(n)); const x = (i % side) / (side - 1) - 0.5; const z = Math.floor(i / side) / (side - 1) - 0.5;
-      pts.push([x * 2.2, 0, z * 2.2]);
-    } else { // helix: two strands with rungs
-      const t = u * 6.2832 * 3; const strand = i % 2 ? Math.PI : 0;
-      pts.push([Math.cos(t + strand) * 0.55, u * 2.2 - 1.1, Math.sin(t + strand) * 0.55]);
-    }
-  }
-  return pts;
-}
-
-function initHeroSculpture() {
-  const hero = document.querySelector('.in-hero');
-  if (!hero) return;
-  const canvas = document.createElement('canvas');
-  canvas.className = 'fx-sculpt';
-  canvas.setAttribute('aria-hidden', 'true');
-  (hero.querySelector('.in-scrim') || hero.firstElementChild).after(canvas);
-
-  const kind = shapeFor();
-  const N = FINE ? 1400 : 700;
-  const home = shapePoints(kind, N);
-  const pts = home.map(([x, y, z]) => ({ x, y, z, sx: (Math.random() - 0.5) * 8, sy: (Math.random() - 0.5) * 8, sz: (Math.random() - 0.5) * 8 }));
-  let ctx; let W = 0; let H = 0; let cx = 0; let cy = 0; let R = 0; let dim = 1;
-  const resize = () => {
-    W = hero.clientWidth; H = hero.clientHeight; ctx = fitCanvas(canvas, W, H);
-    const wide = W > 900;
-    cx = wide ? W * 0.7 : W * 0.5; cy = wide ? H * 0.46 : H * 0.36;
-    R = wide ? Math.min(W, H) * 0.3 : W * 0.38;
-    dim = wide ? 1 : 0.6;   // phones: the text sits over the shape, so keep it softer
-  };
-  resize();
-  new ResizeObserver(resize).observe(hero);
-
-  const tilt = { x: 0, y: 0, tx: 0, ty: 0 };
-  const mouse = { x: -9999, y: -9999 };
-  if (FINE) {
-    hero.addEventListener('pointermove', (e) => {
-      const r = hero.getBoundingClientRect();
-      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
-      tilt.tx = (mouse.y / H - 0.5) * 0.9; tilt.ty = (mouse.x / W - 0.5) * 1.2;
-    });
-    hero.addEventListener('pointerleave', () => { mouse.x = -9999; tilt.tx = 0; tilt.ty = 0; });
-  }
-
-  const born = performance.now();
-  loopWhileVisible(hero, (t) => {
-    const cover = Math.min(1, scrollY / H);     // 0 at the top, 1 once the body covers the hero
-    if (cover >= 1) return;
-    const build = Math.min(1, (t - born) / 2200);
-    const join = (1 - Math.pow(1 - build, 3)) * (1 - cover * cover);  // assemble, then scatter on scroll
-    tilt.x += (tilt.tx - tilt.x) * 0.05; tilt.y += (tilt.ty - tilt.y) * 0.05;
-    const ry = t * 0.00018 + tilt.y; const rx = -0.35 + tilt.x;
-    const cyR = Math.cos(ry); const syR = Math.sin(ry); const cxR = Math.cos(rx); const sxR = Math.sin(rx);
-    ctx.clearRect(0, 0, W, H);
-    ctx.fillStyle = '#fff';
-    for (let i = 0; i < N; i++) {
-      const p = pts[i];
-      let { x, y, z } = p;
-      if (kind === 'wave') y = Math.sin(x * 3 + t * 0.0015) * 0.18 + Math.cos(z * 4 + t * 0.001) * 0.12;
-      x = p.sx + (x - p.sx) * join; y = p.sy + (y - p.sy) * join; z = p.sz + (z - p.sz) * join;
-      const x1 = x * cyR - z * syR; const z1 = x * syR + z * cyR;
-      const y2 = y * cxR - z1 * sxR; const z2 = y * sxR + z1 * cxR;
-      const persp = 2.6 / (2.6 + z2);
-      let px = cx + x1 * R * persp; let py = cy + y2 * R * persp;
-      const dx = px - mouse.x; const dy = py - mouse.y; const d2 = dx * dx + dy * dy;
-      if (d2 < 6400) { const f = (1 - d2 / 6400) * 22 / (Math.sqrt(d2) || 1); px += dx * f; py += dy * f; }
-      const depth = (1 - z2) * 0.5;               // nearer dots are brighter and bigger
-      ctx.globalAlpha = Math.max(0.08, Math.min(1, 0.25 + depth * 0.75)) * (0.35 + 0.65 * join) * dim;
-      const s = 0.8 + depth * 1.6 * persp;
-      ctx.fillRect(px - s / 2, py - s / 2, s, s);
-    }
-    ctx.globalAlpha = 1;
-  });
-}
-
 /* ---------- signal bands: dot-matrix pulse strips between sections ---------- */
 function initSignalBands() {
   const body = document.querySelector('.in-body');
   if (!body) return;
-  const kids = [...body.children].filter((el) => !el.matches('.in-strip, script, .fx-band'));
+  const kids = [...body.children].filter((el) => !el.matches('.in-strip, script, .fx-band, .fx-open, .pin-spacer'));
   const cta = body.querySelector('.in-cta');
   const spots = new Set();
   if (kids[1]) spots.add(kids[1]);                       // after the opening section
@@ -318,7 +194,7 @@ function initSectionMap() {
 
 /* ---------- halftone reveal on body images ---------- */
 function initHalftone() {
-  const imgs = [...document.querySelectorAll('.in-body img')].filter((img) => !img.closest('.in-cta, .ar-next, .nx-mp'));
+  const imgs = [...document.querySelectorAll('.in-body img')].filter((img) => !img.closest('.in-cta, .ar-next, .nx-mp, .fx-open'));
   imgs.forEach((img) => {
     const st = { v: 0 };
     img.classList.add('fx-ht');

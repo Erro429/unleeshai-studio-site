@@ -218,7 +218,59 @@ a:hover > .in-arrow, .roll-parent:hover .in-arrow { transform: rotate(-45deg); }
 @media (min-width: 768px) { .in-hero .scroll-ind { display: none; } }
 
 /* ---------- internal-page graphics (js/in-fx.js) ---------- */
-.fx-sculpt { position: absolute; inset: 0; z-index: 2; width: 100%; height: 100%; pointer-events: none; }
+/* hero plate as a live shader; the still stays underneath as the fallback */
+.fx-gl { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+.in-plate.has-gl > img { visibility: hidden; }
+.in-plate.has-gl > video { opacity: 0.001 !important; }   /* keeps playing to feed the texture */
+.in-plate.is-dim .fx-gl { opacity: 0.55; filter: saturate(0.6); }
+.cs-hero .in-plate.is-dim .fx-gl { opacity: 0.18; filter: saturate(0.5) blur(16px); }
+
+/* opening chapter, pinned after the hero */
+.fx-open {
+  position: relative; height: 100vh; overflow: hidden; background: var(--bg);
+  perspective: 1100px; border-bottom: 1px solid var(--line);
+}
+.fx-open-word {
+  position: absolute; inset: 0; display: flex; align-items: center; justify-content: center;
+  font-family: var(--f-dot); font-weight: 900; font-variation-settings: "ROND" 100;
+  font-size: min(24vw, calc(150vw / var(--len, 6))); line-height: 1; letter-spacing: 0.02em;
+  color: var(--white); text-shadow: 0 0 30px rgba(255, 255, 255, 0.25);
+  transform-style: preserve-3d; pointer-events: none; white-space: nowrap;
+}
+.fx-open-word span { display: inline-block; opacity: 0; will-change: transform, opacity; }
+.fx-open-stage { position: absolute; inset: 0; transform-style: preserve-3d; }
+.fx-open-ring { position: absolute; left: 50%; top: 50%; transform-style: preserve-3d; }
+.fx-open-w {
+  position: absolute; left: 0; top: 0; white-space: nowrap; opacity: 0;
+  font-family: var(--f-display); font-weight: 700; font-stretch: 110%;
+  font-size: clamp(15px, 1.5vw, 24px); letter-spacing: 0.01em; text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.7); will-change: transform, opacity;
+}
+.fx-open-w.is-focus { color: var(--white); }
+.fx-open-w.is-focus::before { content: "( "; }
+.fx-open-w.is-focus::after { content: " )"; }
+.fx-open-card {
+  position: absolute; left: 50%; top: 50%; margin: 0;
+  width: clamp(220px, 25vw, 400px); aspect-ratio: 4 / 5;
+  overflow: hidden; border-radius: 14px; background: var(--bg-3);
+  box-shadow: 0 30px 80px -20px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(255, 255, 255, 0.08);
+  will-change: transform, clip-path;
+}
+.fx-open-card img {
+  position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover;
+  opacity: 0; transform: scale(1.12); transition: opacity 0.6s var(--ease-out), transform 1.2s var(--ease-out);
+}
+.fx-open-card img.is-on { opacity: 1; transform: scale(1); }
+.fx-open-meta, .fx-open-hint {
+  position: absolute; bottom: 28px; font-family: var(--f-mono); font-size: var(--t-label);
+  letter-spacing: 0.08em; text-transform: uppercase;
+}
+.fx-open-meta { left: var(--gutter); display: flex; gap: 18px; }
+.fx-open-hint { right: var(--gutter); opacity: 0; }
+@media (max-width: 767px) {
+  .fx-open-card { width: 50vw; }
+  .fx-open-w { font-size: 12px; }
+}
 .fx-band { position: relative; height: clamp(90px, 10vw, 140px); margin: 0 var(--gutter); }
 .fx-band canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
 .fx-dust { position: fixed; inset: 0; z-index: 800; width: 100%; height: 100%; pointer-events: none; }

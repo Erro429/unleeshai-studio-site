@@ -1,6 +1,6 @@
 /* KORVANE: journal entry: reading progress, paragraph reveals, share, next-entry drift */
 import { reducedMotion } from './core.js';
-import { initInner } from './inner.js?v=20261231c';
+import { initInner } from './inner.js?v=20261231d';
 
 export function init() {
   initInner();
