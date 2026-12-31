@@ -59,28 +59,28 @@ STATIC = {
         desc=('KORVANE designs and hand-codes custom websites for US businesses, live in two to four days '
               'from $499, then gets them found on Google and in AI answers.')),
     'about.html': dict(
-        path='/about.html', kind='AboutPage', img='V36', crumb='About',
+        path='/about', kind='AboutPage', img='V36', crumb='About',
         title='About KORVANE: Remote Web Design and AI Search Studio',
         desc=('KORVANE is a remote web studio that hand-codes custom websites for US businesses, then does the SEO and AI search work that gets them found.')),
     'work.html': dict(
-        path='/work.html', kind='CollectionPage', img='V40M', crumb='Work',
+        path='/work', kind='CollectionPage', img='V40M', crumb='Work',
         title='Web Design Portfolio: Live Sites and Concepts | KORVANE',
         desc=('The KORVANE web design portfolio: live sites and landing pages built for real estate, finance, dental, marketing and AI businesses, then ten self-initiated concept sites, each labelled as a concept.')),
     'services.html': dict(
-        path='/services.html', kind='CollectionPage', img='V09', crumb='Services',
+        path='/services', kind='CollectionPage', img='V09', crumb='Services',
         title='Web Design, SEO and AI Search Services | KORVANE',
         desc=('KORVANE services: custom websites from $499, landing pages, sales funnels, speed fixes, SEO, AI search, blog writing and traffic. Fixed quotes.')),
     'lab.html': dict(
-        path='/lab.html', kind='CollectionPage', img='V55', crumb='Labs',
+        path='/lab', kind='CollectionPage', img='V55', crumb='Labs',
         title='KORVANE Labs: Web Motion and AI Visual Experiments',
         desc=('KORVANE Labs: 25 self-initiated experiments in web motion design, AI video loops and product image generation. None were made for a client.')),
     'contact.html': dict(
-        path='/contact.html', kind='ContactPage', img='V21', crumb='Contact',
+        path='/contact', kind='ContactPage', img='V21', crumb='Contact',
         title='Contact KORVANE: Get a Website, SEO or AEO Quote',
         desc=('Send KORVANE a brief for a website, landing page, SEO or AI search project. Five-page sites '
               'from $499. A real person replies within two working days.')),
     'blog.html': dict(
-        path='/blog.html', kind='Blog', img='V28', crumb='Journal',
+        path='/blog', kind='Blog', img='V28', crumb='Journal',
         title='Journal: Web Design, SEO and AI Search Answers | KORVANE',
         desc=('The KORVANE journal: plain answers on website cost, SEO timelines, AEO, landing pages '
               'and sales funnels, plus field notes on web design and motion.')),
@@ -238,7 +238,7 @@ LAB_STREAMS = {'web': 'Web motion design', 'motion': 'AI motion imagery', 'comme
 def lab_node(title, cat, slot, still, date):
     """One lab experiment; the lightbox deep-links by #slot. Stills carry their image, loops their video."""
     node = {'@type': 'ImageObject' if still else 'VideoObject', 'name': title.title(),
-            'url': abs_url(f'/lab.html#{slot}'), 'genre': LAB_STREAMS.get(cat, cat),
+            'url': abs_url(f'/lab#{slot}'), 'genre': LAB_STREAMS.get(cat, cat),
             'uploadDate': datetime.datetime.strptime(date, '%b %d, %Y').date().isoformat(),
             'creator': {'@id': ORG_ID}}
     if still:
@@ -332,22 +332,22 @@ def static_pages(projects, articles):
         extra = {}
         if filename == 'work.html':
             live = live_sites()
-            shipped = [{'@type': 'ListItem', 'position': i, 'url': abs_url(f'/{s["case"]}.html'), 'item': {
+            shipped = [{'@type': 'ListItem', 'position': i, 'url': abs_url(f'/{s["case"]}'), 'item': {
                 '@type': 'WebSite', 'name': s['title'], 'url': s['url'], 'description': s['desc'],
                 'genre': s['sector'], 'creator': {'@id': ORG_ID},
                 'image': abs_url(f'/assets/img/live/{s["slug"]}-desk.webp')}}
                 for i, s in enumerate(live, 1)]
-            concepts = [{'@type': 'ListItem', 'position': len(live) + i, 'url': abs_url(f'/work_{p["slug"]}.html'),
+            concepts = [{'@type': 'ListItem', 'position': len(live) + i, 'url': abs_url(f'/work_{p["slug"]}'),
                          'name': p['title'].title()} for i, p in enumerate(projects, 1)]
             extra['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(shipped) + len(concepts),
                                    'itemListElement': shipped + concepts}
         if filename == 'services.html':
             svcs = load_services()
             extra['mainEntity'] = {'@type': 'ItemList', 'numberOfItems': len(svcs), 'itemListElement': [
-                {'@type': 'ListItem', 'position': i, 'name': s['name'], 'url': abs_url(f'/{s["slug"]}.html')}
+                {'@type': 'ListItem', 'position': i, 'name': s['name'], 'url': abs_url(f'/{s["slug"]}')}
                 for i, s in enumerate(svcs, 1)]}
         if filename == 'blog.html':
-            extra['blogPost'] = [{'@id': abs_url(f'/journal_{a["slug"]}.html') + '#article'} for a in articles]
+            extra['blogPost'] = [{'@id': abs_url(f'/journal_{a["slug"]}') + '#article'} for a in articles]
             extra['publisher'] = {'@id': ORG_ID}
         if filename == 'lab.html':
             items = lab_items()
@@ -368,7 +368,7 @@ def static_pages(projects, articles):
 def case_pages(projects):
     pages = []
     for p in projects:
-        filename, path = f'work_{p["slug"]}.html', f'/work_{p["slug"]}.html'
+        filename, path = f'work_{p["slug"]}.html', f'/work_{p["slug"]}'
         url, name = abs_url(path), p['title'].title()
         og = og_image(p['banner'], f'work_{p["slug"]}')
         title = f'{name}: {p["type"]} Concept | {SITE["name"]}'
@@ -380,7 +380,7 @@ def case_pages(projects):
                 'creativeWorkStatus': 'Concept', 'mainEntityOfPage': {'@id': url + '#webpage'}}
         graph = [org_node(), website_node(),
                  page_node('WebPage', url, title, desc, abs_url('/' + og), {'mainEntity': {'@id': url + '#work'}}),
-                 work, crumbs(url, [('Work', '/work.html'), (name, path)])]
+                 work, crumbs(url, [('Work', '/work'), (name, path)])]
         faq = faq_node(read(os.path.join(ROOT, filename)), url)
         if faq:
             graph.append(faq)
@@ -392,7 +392,7 @@ def case_pages(projects):
 def article_pages(articles):
     pages = []
     for a in articles:
-        filename, path = f'journal_{a["slug"]}.html', f'/journal_{a["slug"]}.html'
+        filename, path = f'journal_{a["slug"]}.html', f'/journal_{a["slug"]}'
         url = abs_url(path)
         og = og_image(a['img'], f'journal_{a["slug"]}')
         title = a['title'] if len(a['title']) > 52 else f'{a["title"]} | {SITE["name"]}'
@@ -402,10 +402,10 @@ def article_pages(articles):
                 'datePublished': iso(a['date']), 'dateModified': ARTICLES_UPDATED, 'articleSection': a['cat'],
                 'wordCount': words, 'timeRequired': f'PT{a["read"].split()[0]}M', 'inLanguage': 'en',
                 'image': abs_url('/' + og), 'author': {'@id': ORG_ID}, 'publisher': {'@id': ORG_ID},
-                'isPartOf': {'@id': abs_url('/blog.html') + '#webpage'},
+                'isPartOf': {'@id': abs_url('/blog') + '#webpage'},
                 'mainEntityOfPage': {'@id': url + '#webpage'}}
         graph = [org_node(), website_node(), page_node('WebPage', url, title, desc, abs_url('/' + og)), post,
-                 crumbs(url, [('Journal', '/blog.html'), (a['title'], path)])]
+                 crumbs(url, [('Journal', '/blog'), (a['title'], path)])]
         pages.append((filename, dict(path=path, title=title, desc=desc, og=og, graph=graph,
                                      img_alt=a['title'], article={'date': iso(a['date']), 'section': a['cat']})))
     return pages
@@ -424,7 +424,7 @@ def load_services():
 def service_pages(services):
     pages = []
     for s in services:
-        filename, path = f'{s["slug"]}.html', f'/{s["slug"]}.html'
+        filename, path = f'{s["slug"]}.html', f'/{s["slug"]}'
         url = abs_url(path)
         og = og_image(s['img'], s['slug'])
         title, desc = s['meta_title'], clip(s['meta_desc'])
@@ -434,26 +434,26 @@ def service_pages(services):
                'image': abs_url('/' + og), 'mainEntityOfPage': {'@id': url + '#webpage'}}
         if s.get('offer'):
             svc['offers'] = {'@type': 'Offer', 'price': s['offer']['price'], 'priceCurrency': 'USD',
-                             'description': s['offer']['note'], 'url': abs_url('/contact.html')}
+                             'description': s['offer']['note'], 'url': abs_url('/contact')}
         faq = {'@type': 'FAQPage', '@id': url + '#faq', 'mainEntity': [
             {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': plain(a)}}
             for q, a in s['faq']]}
         graph = [org_node(), website_node(),
                  page_node('WebPage', url, title, desc, abs_url('/' + og), {'mainEntity': {'@id': url + '#service'}}),
-                 svc, faq, crumbs(url, [('Services', '/services.html'), (s['name'], path)])]
+                 svc, faq, crumbs(url, [('Services', '/services'), (s['name'], path)])]
         pages.append((filename, dict(path=path, title=title, desc=desc, og=og, graph=graph,
                                      img_alt=f'{s["name"]} by {SITE["wordmark"]}')))
     return pages
 
 
 def not_found_page():
-    return ('404.html', dict(path='/404.html', title='Page not found | KORVANE',
+    return ('404.html', dict(path='/404', title='Page not found | KORVANE',
                              desc='This page does not exist. Head back to the KORVANE home page, the work or the journal.',
                              og='assets/og/index.jpg', robots='noindex, follow', img_alt='KORVANE studio', graph=None))
 
 
 def thank_you_page():
-    return ('thank-you.html', dict(path='/thank-you.html', title='Thanks, your message is in | KORVANE',
+    return ('thank-you.html', dict(path='/thank-you', title='Thanks, your message is in | KORVANE',
                                    desc='Your message reached KORVANE. A real person replies within two working days.',
                                    og='assets/og/index.jpg', robots='noindex, follow', img_alt='KORVANE studio', graph=None))
 
@@ -511,35 +511,35 @@ def llms(projects, articles):
     for filename, m in STATIC.items():
         lines.append(f'- [{m["title"]}]({u}{m["path"]}): {m["desc"]}')
     lines += ['', '## Services', '']
-    lines += [f'- [{s["name"]}]({u}/{s["slug"]}.html): {s["deck"]}' for s in load_services()]
+    lines += [f'- [{s["name"]}]({u}/{s["slug"]}): {s["deck"]}' for s in load_services()]
     faq_path = os.path.join(HERE, 'faq.json')
     if os.path.exists(faq_path):
-        lines += ['', '## Questions buyers ask', '', f'- [Web design FAQ]({u}/faq.html): every question below on one page']
-        lines += [f'- [{x["q"]}]({u}/{x["slug"]}.html): {x["answer"]}' for x in json.loads(read(faq_path))]
+        lines += ['', '## Questions buyers ask', '', f'- [Web design FAQ]({u}/faq): every question below on one page']
+        lines += [f'- [{x["q"]}]({u}/{x["slug"]}): {x["answer"]}' for x in json.loads(read(faq_path))]
     lines += ['', '## Live websites built by the studio', '']
-    lines += [f'- [{s["title"]}]({abs_url("/" + s["case"] + ".html")}): {s["sector"]}. {s["line"]} Live site: {s["url"]}'
+    lines += [f'- [{s["title"]}]({abs_url("/" + s["case"])}): {s["sector"]}. {s["line"]} Live site: {s["url"]}'
               for s in live_sites()]
     lines += ['', '## Concept case studies', '']
-    lines += [f'- [{p["title"].title()}]({u}/work_{p["slug"]}.html): {p["type"]}. {p["line"]}' for p in projects]
+    lines += [f'- [{p["title"].title()}]({u}/work_{p["slug"]}): {p["type"]}. {p["line"]}' for p in projects]
     lines += ['', '## Journal', '']
-    lines += [f'- [{a["title"]}]({u}/journal_{a["slug"]}.html) ({iso(a["date"])}, {a["cat"]}): {a["deck"]}' for a in articles]
+    lines += [f'- [{a["title"]}]({u}/journal_{a["slug"]}) ({iso(a["date"])}, {a["cat"]}): {a["deck"]}' for a in articles]
     lines += ['', '## Optional', '', f'- [Full text of the journal and case studies]({u}/llms-full.txt)', '']
     write(os.path.join(ROOT, 'llms.txt'), '\n'.join(lines))
 
     full = [f'# {SITE["name"]}: full text', '', SITE['summary'], '']
     for s in load_services():
-        full += [f'## Service: {s["name"]}', f'URL: {u}/{s["slug"]}.html', f'Pricing: {s["price"]}. Timeline: {s["time"]}.', '',
+        full += [f'## Service: {s["name"]}', f'URL: {u}/{s["slug"]}', f'Pricing: {s["price"]}. Timeline: {s["time"]}.', '',
                  s['deck'], '']
         full += [('#' + b if b.startswith('## ') else plain(b) if not b.startswith('- ') else '- ' + plain(b)) + '\n' for b in s['body']]
         full += ['### Common questions', '']
         for q, a in s['faq']:
             full += [f'Q: {q}', f'A: {plain(a)}', '']
     for p in projects:
-        full += [f'## Case study: {p["title"].title()} ({p["type"]}, studio concept)', f'URL: {u}/work_{p["slug"]}.html', '',
+        full += [f'## Case study: {p["title"].title()} ({p["type"]}, studio concept)', f'URL: {u}/work_{p["slug"]}', '',
                  p['line'], '', f'Premise: {p["ov1"]}', '', f'Concept: {p["result"]}', '',
                  f'Scope explored: {", ".join(p["services"])}. Proposed stack: {p["stack"]}.', '']
     for a in articles:
-        full += [f'## {a["title"]}', f'URL: {u}/journal_{a["slug"]}.html', f'Published: {iso(a["date"])} · {a["cat"]}', '',
+        full += [f'## {a["title"]}', f'URL: {u}/journal_{a["slug"]}', f'Published: {iso(a["date"])} · {a["cat"]}', '',
                  a['deck'], ''] + [('#' + b if b.startswith('## ') else plain(b) if not b.startswith('- ') else '- ' + plain(b)) + '\n' for b in a['body']]
     write(os.path.join(ROOT, 'llms-full.txt'), '\n'.join(full))
 

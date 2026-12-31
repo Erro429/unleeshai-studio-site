@@ -3,7 +3,7 @@
 KORVANE is a remote web studio that designs and hand-codes custom websites for US businesses, then does the SEO and AI search work that gets them found.
 
 ## Service: Custom Website Design
-URL: https://unleeshai.com/website-design.html
+URL: https://unleeshai.com/website-design
 Pricing: From $499. Timeline: 2 to 4 days.
 
 A custom website planned, designed and hand-coded for one business, with no template underneath. Five pages start at $499, and most go live in two to four days.
@@ -101,7 +101,7 @@ Q: Can KORVANE build a website for a business that has not launched yet?
 A: Yes. New businesses that need to look established from day one are one of the three fits for a custom site. You don't need finished copy or photos. KORVANE can write the copy and art-direct the imagery, so the site is ready when the business is, instead of waiting on an About page nobody has written.
 
 ## Service: Landing Page Design
-URL: https://unleeshai.com/landing-page-design.html
+URL: https://unleeshai.com/landing-page-design
 Pricing: Fixed quote. Timeline: Set in the quote.
 
 One page built around one offer and one action, for an ad, an email or a launch. Hand-coded to load fast on a phone, with the form and the thank-you step wired in.
@@ -193,7 +193,7 @@ Q: Can the landing page form send leads to my CRM or email tool?
 A: Yes. The form can send each enquiry to your inbox, a booking calendar, a CRM or an email tool, so a lead never sits unread in a dashboard. Name the tools you use in the brief, because what the form connects to is one of the things that sets the fixed price of the page.
 
 ## Service: Sales Funnels
-URL: https://unleeshai.com/sales-funnels.html
+URL: https://unleeshai.com/sales-funnels
 Pricing: Fixed quote. Timeline: Set in the quote.
 
 The path from first click to customer, built on purpose: the offer, a landing page, the capture, a thank-you step and the follow-up emails, with every step measured.
@@ -283,7 +283,7 @@ Q: What should a sales funnel agency hand over at the end?
 A: The live landing page and thank-you step, a working capture form connected to your tools, the follow-up emails loaded and switched on, and tracking you can read yourself. You should be able to see every stage's numbers without asking the agency. If you can't, you're renting a mystery.
 
 ## Service: Website Optimization
-URL: https://unleeshai.com/website-optimization.html
+URL: https://unleeshai.com/website-optimization
 Pricing: Audit, then fixed quote. Timeline: Set in the quote.
 
 Make the site you already have load faster on a phone and turn more visitors into enquiries. A written audit first, ranked by impact, then a fixed quote for the fixes.
@@ -378,7 +378,7 @@ Q: What is conversion rate optimization?
 A: Conversion rate optimization is the work of raising the share of visitors who do what a page asks, such as calling, booking or buying. It means finding where people give up, changing one thing at a time and measuring the result. On a small site, the biggest gains usually come from the form and the first screen.
 
 ## Service: SEO Services
-URL: https://unleeshai.com/seo-services.html
+URL: https://unleeshai.com/seo-services
 Pricing: Fixed quote. Timeline: Months, not weeks.
 
 The technical fixes, page-by-page work, local search and content that get a small business found on Google, priced per piece of work and reported as clicks and enquiries.
@@ -474,7 +474,7 @@ Q: How do I spot a bad SEO company?
 A: Watch for a promised first place on Google, a claimed special relationship with Google, or a monthly fee with no list of deliverables. Google's own advice on hiring an SEO says no one can guarantee a top ranking. Ask what they will do each month, how they measure it, and whether they share every change they make.
 
 ## Service: AEO and AI SEO
-URL: https://unleeshai.com/aeo-ai-seo.html
+URL: https://unleeshai.com/aeo-ai-seo
 Pricing: Fixed quote. Timeline: Weeks to months.
 
 Getting a business named when buyers ask ChatGPT, Claude, Perplexity, Gemini or Google's AI Overviews who to hire. Also called GEO, AIO or AI SEO. Clear answers, structured data and consistent facts.
@@ -556,7 +556,7 @@ Q: Should a new business start with AEO or SEO?
 A: Start with SEO basics and consistent facts, because they serve both. A new site needs to be crawlable, fast and clear about what the business does, where and for whom. Then list the business with the same description everywhere. Assistants need something to read before they can name you, so AI-specific testing comes after.
 
 ## Service: Blog Writing Services
-URL: https://unleeshai.com/blog-writing.html
+URL: https://unleeshai.com/blog-writing
 Pricing: Fixed price per set. Timeline: Set in the quote.
 
 Articles that answer the questions your buyers type into Google and ask AI assistants. Each one is planned around a real search, opens with the answer and links to the service it supports.
@@ -653,7 +653,7 @@ Q: Who chooses the blog topics?
 A: KORVANE proposes a list based on the questions your buyers search for and ask AI assistants, ranked by how close each asker is to buying. You approve, cut or swap topics before anything is written. Nothing goes out with invented statistics, and every fact that has to come from you is flagged first.
 
 ## Service: Traffic Generation
-URL: https://unleeshai.com/traffic-generation.html
+URL: https://unleeshai.com/traffic-generation
 Pricing: Fixed quote. Timeline: Depends on the channel.
 
 Bringing the right visitors to your site through search, AI answers, content, email and paid campaigns, each pointed at a page built to turn a visit into an enquiry. No bought visitors.
@@ -725,7 +725,7 @@ Q: How much traffic does a small business website need?
 A: Work backwards from enquiries. Decide how many enquiries a month you need, then divide by the share of visitors who enquire. As an example, if two in every hundred visitors enquire and you need ten enquiries, you need about five hundred of the right visitors. Raising that share often beats chasing more traffic.
 
 ## Case study: Lumen Skincare (Skincare Website, studio concept)
-URL: https://unleeshai.com/work_lumen.html
+URL: https://unleeshai.com/work_lumen
 
 A skincare website concept with editorial product pages, ingredient stories and a checkout that keeps the brand calm.
 
@@ -736,7 +736,7 @@ Concept: The site carries the whole line in one scroll. Each product opens on an
 Scope explored: Brand Audit, Premium UI/UX, Product Site. Proposed stack: GSAP · Lenis · Shopify Hydrogen.
 
 ## Case study: Nocturne Dining (Restaurant Website, studio concept)
-URL: https://unleeshai.com/work_nocturne.html
+URL: https://unleeshai.com/work_nocturne
 
 A restaurant website concept for a candlelit tasting menu, with booking, the menu story and the wine list in one scroll.
 
@@ -747,7 +747,7 @@ Concept: Booking moves out of the third-party widget and into the page, two taps
 Scope explored: Brand Identity, Menu System, Reservation Flow. Proposed stack: GSAP · Lenis · Sanity.
 
 ## Case study: Wilder Camp (Outdoor Gear Website, studio concept)
-URL: https://unleeshai.com/work_wilder.html
+URL: https://unleeshai.com/work_wilder
 
 An outdoor gear website concept set at blue hour, where lantern light sells the tents and a trip planner builds kit lists.
 
@@ -758,7 +758,7 @@ Concept: Products glow against a dark blue sky and stay quiet until the buyer as
 Scope explored: Creative Direction, Catalogue UX, AI Visual Showcase. Proposed stack: WebGL · GSAP · Headless commerce.
 
 ## Case study: Ironflow Lubricants (Industrial Website, studio concept)
-URL: https://unleeshai.com/work_ironflow.html
+URL: https://unleeshai.com/work_ironflow
 
 An industrial website concept for a lubricants maker: close-up footage of the oil, then spec sheets engineers can read.
 
@@ -769,7 +769,7 @@ Concept: Each product page opens on a short close-up loop of the fluid itself, a
 Scope explored: Brand Audit, Product Site, AI Brand Visual. Proposed stack: GSAP · Lenis · Static build.
 
 ## Case study: Cane & Form (Furniture Website, studio concept)
-URL: https://unleeshai.com/work_caneform.html
+URL: https://unleeshai.com/work_caneform
 
 A furniture website concept for a rattan workshop, side-lit so the weave does the selling, with a trade portal built in.
 
@@ -780,7 +780,7 @@ Concept: The collection reads like a slow walk through a lit workshop. Close-ups
 Scope explored: Brand Identity, Collection Site, Motion Design. Proposed stack: GSAP · Three.js · Sanity.
 
 ## Case study: Pull Noodle Bar (Food Ordering Website, studio concept)
-URL: https://unleeshai.com/work_pullnoodle.html
+URL: https://unleeshai.com/work_pullnoodle
 
 A food ordering website concept for a busy noodle bar: three taps to order, the menu as one kitchen scene, a live queue.
 
@@ -791,7 +791,7 @@ Concept: Ordering takes three taps and one short animation: pick a bowl, choose 
 Scope explored: Brand Core, Ordering UX, AI Visual Showcase. Proposed stack: GSAP · Lenis · PWA.
 
 ## Case study: Axiom Precision (Manufacturing Website, studio concept)
-URL: https://unleeshai.com/work_axiom.html
+URL: https://unleeshai.com/work_axiom
 
 A manufacturing website concept for a CNC shop that shows the work up close and turns a CAD upload into a scoped quote.
 
@@ -802,7 +802,7 @@ Concept: Capabilities are shown instead of claimed. Every process page opens on 
 Scope explored: Brand Audit, Premium UI/UX, Motion Design. Proposed stack: WebGL · GSAP · Node quoting API.
 
 ## Case study: Forgeline Steel (Steel Group Website, studio concept)
-URL: https://unleeshai.com/work_forgeline.html
+URL: https://unleeshai.com/work_forgeline
 
 A steel group website concept for six divisions, with foundry orange the only colour across projects, investors and jobs.
 
@@ -813,7 +813,7 @@ Concept: Molten orange against near-black steel became the whole art direction, 
 Scope explored: Group Identity, Corporate Site, AI Brand Visual. Proposed stack: GSAP · Lenis · Multisite CMS.
 
 ## Case study: Clara Aesthetics (Med Spa Website, studio concept)
-URL: https://unleeshai.com/work_clara.html
+URL: https://unleeshai.com/work_clara
 
 A med spa website concept that leads with the room, not the procedure, explains treatments plainly and books in one panel.
 
@@ -824,7 +824,7 @@ Concept: Treatment pages lead with the room, not the procedure. Each one explain
 Scope explored: Brand Identity, Treatment UX, Booking Flow. Proposed stack: GSAP · Lenis · Booking API.
 
 ## Case study: Helios Energy (Solar Energy Website, studio concept)
-URL: https://unleeshai.com/work_helios.html
+URL: https://unleeshai.com/work_helios
 
 A solar energy website concept set at night, where live output appears on a dashboard drawn like the panel field itself.
 
@@ -835,7 +835,7 @@ Concept: Live output data feeds a night-mode dashboard that looks like the panel
 Scope explored: Creative Direction, Data Dashboard, Corporate Site. Proposed stack: WebGL · D3 · GSAP.
 
 ## How much does a website cost for a small business in 2026?
-URL: https://unleeshai.com/journal_how-much-does-a-website-cost.html
+URL: https://unleeshai.com/journal_how-much-does-a-website-cost
 Published: 2026-11-16 · Strategy
 
 A small business website can cost nothing or more than a car. Five things move the price. Here they are, with KORVANE's own number: $499 for five pages.
@@ -907,7 +907,7 @@ What should a small business budget for a website?
 Budget for three things: the build, the running costs and the work that gets the site found. The build is paid once. The domain, hosting and email repeat every year. Search and content work is what brings visitors in, and a site with no plan for it tends to sit unvisited, whatever it cost to make.
 
 ## What is AEO? AEO, GEO and AI SEO explained in plain words
-URL: https://unleeshai.com/journal_what-is-aeo-geo-ai-seo.html
+URL: https://unleeshai.com/journal_what-is-aeo-geo-ai-seo
 Published: 2026-11-16 · Search
 
 Four acronyms, one job: getting your business named when someone asks an AI assistant instead of a search engine. Here is what the work actually is.
@@ -975,7 +975,7 @@ How are AEO results measured?
 Two ways. First, ask the assistants the questions your buyers ask, once a month, and note who gets named. Second, check Google Search Console, which Google says shows how people find your pages through AI Overviews and AI Mode. Enquiries are the number that matters most, so ask every new lead how they found you.
 
 ## How to get your business recommended by ChatGPT
-URL: https://unleeshai.com/journal_get-recommended-by-chatgpt.html
+URL: https://unleeshai.com/journal_get-recommended-by-chatgpt
 Published: 2026-11-16 · Search
 
 You cannot pay for it and you cannot trick it. You can make your business easy to find, easy to understand and easy for other people to vouch for.
@@ -1055,7 +1055,7 @@ Can a new business get recommended by ChatGPT?
 Yes, but expect it to take longer. An assistant needs something to read: a clear site, a Google Business Profile and a few mentions from customers or local sites. A new business can have all three within weeks. Being named in answers usually follows over months, as more of the web starts to describe the business.
 
 ## How long does SEO take? A month-by-month guide
-URL: https://unleeshai.com/journal_how-long-does-seo-take.html
+URL: https://unleeshai.com/journal_how-long-does-seo-take
 Published: 2026-11-16 · Search
 
 Months, not weeks. Here is what happens in each of them, what speeds it up, and how to tell real progress from a nice-looking report.
@@ -1119,7 +1119,7 @@ Can I do SEO myself?
 Much of it, yes. Google says the owner of a small local business can probably do much of the work, starting with its SEO starter guide. The hard parts are time and judgment: knowing which fixes matter and keeping at it for months. Hire help when the hours cost you more than the fee would.
 
 ## Landing page vs website: which one do you need?
-URL: https://unleeshai.com/journal_landing-page-vs-website.html
+URL: https://unleeshai.com/journal_landing-page-vs-website
 Published: 2026-11-16 · Strategy
 
 A website introduces the whole business. A landing page asks for one thing. Knowing which job you are hiring for saves money either way.
@@ -1203,7 +1203,7 @@ How many landing pages does a business need?
 One per offer or campaign, not one per page of your website. If you run a free quote ad and a seasonal discount email, that is two landing pages, because each one promises something different. Start with the campaign that brings in the most enquiries, then add a page each time you add an offer.
 
 ## What is a sales funnel, and does a small business need one?
-URL: https://unleeshai.com/journal_what-is-a-sales-funnel.html
+URL: https://unleeshai.com/journal_what-is-a-sales-funnel
 Published: 2026-11-16 · Strategy
 
 A funnel is the path from stranger to customer, written down and built on purpose. You already have one. The question is whether it leaks.
@@ -1273,7 +1273,7 @@ Can a funnel work without ads?
 Yes. Ads are only one way in. Search, referrals, social posts and a sign at the counter can all send people to the same landing page and offer. Ads speed up the top of the funnel, but the offer, the page and the follow-up decide whether those visitors turn into customers either way.
 
 ## Why your hero section is costing you clients
-URL: https://unleeshai.com/journal_hero-section-costing-clients.html
+URL: https://unleeshai.com/journal_hero-section-costing-clients
 Published: 2026-08-18 · Web Design
 
 The first viewport is a job interview that lasts three seconds. Most premium brands fail it by saying everything at once.
@@ -1289,7 +1289,7 @@ The uncomfortable part is that the fix requires someone to be wrong. The stat ti
 KORVANE plans the first screen of every site around that one decision. If your hero says everything at once and the page gets visits but no enquiries, start with speed and conversion fixes.
 
 ## One key light: the whole aesthetic explained
-URL: https://unleeshai.com/journal_one-key-light.html
+URL: https://unleeshai.com/journal_one-key-light
 Published: 2026-08-02 · AI Visuals
 
 Every image we ship is lit from one direction. Here is why that single constraint does most of the work.
@@ -1305,7 +1305,7 @@ Consistency is not a style. It is the absence of accidents. One key light remove
 KORVANE art-directs the imagery on every custom website to this one rule. The Labs archive shows it at work.
 
 ## AI product photography that passes for a five-figure shoot
-URL: https://unleeshai.com/journal_ai-product-photography-five-figure-shoot.html
+URL: https://unleeshai.com/journal_ai-product-photography-five-figure-shoot
 Published: 2026-07-22 · AI Visuals
 
 Generated imagery is only cheap if you accept the first result. The craft is in the second, third and fourteenth.
@@ -1321,7 +1321,7 @@ The result is imagery that survives being placed next to real photography, which
 KORVANE makes imagery this way for the custom websites it builds. The sketches behind it are in the Labs archive.
 
 ## Scroll is a story, not a scrollbar
-URL: https://unleeshai.com/journal_scroll-is-a-story.html
+URL: https://unleeshai.com/journal_scroll-is-a-story
 Published: 2026-07-10 · Motion
 
 Scroll-driven motion earns its place when it changes what the reader understands, not just what they see.
@@ -1337,7 +1337,7 @@ The third test is the one most sites fail: the page must still read as a page. M
 KORVANE applies all three tests to the motion in every custom website it builds.
 
 ## Custom website vs Wix: which is right for your business?
-URL: https://unleeshai.com/journal_case-against-page-builders.html
+URL: https://unleeshai.com/journal_case-against-page-builders
 Published: 2026-06-28 · Strategy
 
 Wix is cheaper to start and you rent it for as long as the site runs. A custom site costs more up front and is yours. Here is how to choose fairly.
@@ -1405,7 +1405,7 @@ Does a hand-coded website cost more to maintain?
 Not usually for a small site. A hand-coded site has no plugins or platform updates to keep up with, so there is less to break. Hosting and a domain still cost money each year. What changes is who makes edits: on Wix you make them yourself, while on a custom site you ask a developer or add a content system.
 
 ## Motion tokens: a design system for time
-URL: https://unleeshai.com/journal_motion-tokens.html
+URL: https://unleeshai.com/journal_motion-tokens
 Published: 2026-06-15 · Motion
 
 Colour and type have tokens. Motion should too. Here is the small set of durations and curves that runs every page we build.
@@ -1421,7 +1421,7 @@ The payoff is not that the site moves more. It is that the site moves the same w
 The same small set of tokens runs every custom website KORVANE builds.
 
 ## Dark mode is not a theme, it is a stage
-URL: https://unleeshai.com/journal_dark-mode-is-a-stage.html
+URL: https://unleeshai.com/journal_dark-mode-is-a-stage
 Published: 2026-06-01 · Web Design
 
 Designing on near-black is not inverting a light site. It is deciding that the content is the only thing lit.
@@ -1437,7 +1437,7 @@ The reward is that the content gets to be the only bright thing in the room. Tha
 KORVANE designs its own site and many custom websites on this kind of stage.
 
 ## What a brand audit finds, and what skipping one costs
-URL: https://unleeshai.com/journal_brand-audit-findings.html
+URL: https://unleeshai.com/journal_brand-audit-findings
 Published: 2026-05-20 · Strategy
 
 Every project we take on begins with looking before making. The temptation is always to skip it. Here is what gets skipped.
@@ -1453,7 +1453,7 @@ The audit ends in a single page: what the brand is, what it is not, and what the
 In a KORVANE custom website build, that page is day one: structure, copy and visual direction, before any design.
 
 ## When WebGL earns its place on a website
-URL: https://unleeshai.com/journal_webgl-when-it-earns-its-place.html
+URL: https://unleeshai.com/journal_webgl-when-it-earns-its-place
 Published: 2026-05-06 · Motion
 
 A shader is the most expensive way to render a rectangle. Sometimes the rectangle deserves it. Here is the test KORVANE uses before adding WebGL to a page.
@@ -1469,7 +1469,7 @@ The question to ask is not whether the effect is impressive. It is whether the r
 If a site already carries effects that slow it down on a phone, KORVANE speed and conversion fixes start by asking that question of each one.
 
 ## Typography carries the menu: notes from a candlelit concept
-URL: https://unleeshai.com/journal_typography-carries-the-menu.html
+URL: https://unleeshai.com/journal_typography-carries-the-menu
 Published: 2026-04-22 · Concept Notes
 
 On the Nocturne Dining concept there is almost no imagery. What holds the page is type set the way a menu is read.
@@ -1485,7 +1485,7 @@ The lesson we took away: a page does not need a picture to have an atmosphere. I
 See the result in the Nocturne Dining concept. It is a studio concept, not a client site. KORVANE brings the same attention to type to every custom website.
 
 ## Looping video backgrounds: how to hide the seam
-URL: https://unleeshai.com/journal_seamless-loops.html
+URL: https://unleeshai.com/journal_seamless-loops
 Published: 2026-04-08 · AI Visuals
 
 A background loop should be invisible. The moment the reader notices the cut, it has become a distraction.
@@ -1501,7 +1501,7 @@ Encoding matters as much as content. We ship two sizes, mute the audio track ent
 A heavy video is one of the first things KORVANE checks in speed and conversion fixes.
 
 ## Negative space sells: the economics of restraint
-URL: https://unleeshai.com/journal_negative-space-sells.html
+URL: https://unleeshai.com/journal_negative-space-sells
 Published: 2026-03-25 · Strategy
 
 Empty space on a page looks like waste to a spreadsheet and like confidence to a customer. Only one of them is buying.
@@ -1517,7 +1517,7 @@ The measure we use is simple: if a section were removed, would anyone notice? Ev
 KORVANE builds landing pages on the same rule: one offer, one action and room around both.
 
 ## From moodboard to motion in three days
-URL: https://unleeshai.com/journal_moodboard-to-motion-three-days.html
+URL: https://unleeshai.com/journal_moodboard-to-motion-three-days
 Published: 2026-03-11 · Process
 
 The vibe workflow: how a taste-led loop replaces the six-week approval chain without lowering the bar.
@@ -1533,7 +1533,7 @@ The three days are not the whole project. They are the part that decides whether
 This is how a KORVANE custom website build runs. Most go live two to four days after the brief is agreed.
 
 ## Industrial brands deserve cinema too
-URL: https://unleeshai.com/journal_industrial-brands-deserve-cinema.html
+URL: https://unleeshai.com/journal_industrial-brands-deserve-cinema
 Published: 2026-02-26 · Concept Notes
 
 Machining, lubricants, steel. The sectors with the most visually extraordinary work are the ones that show it worst.
@@ -1549,7 +1549,7 @@ The industrial sector is our favourite for exactly this reason. The work is alre
 Axiom is a studio concept, not a client site. KORVANE builds custom websites for industrial businesses with the same idea: show the work.
 
 ## The preloader is the first scene of the film
-URL: https://unleeshai.com/journal_preloader-first-scene.html
+URL: https://unleeshai.com/journal_preloader-first-scene
 Published: 2026-02-12 · Motion
 
 A loading screen is a second of undivided attention. Most sites spend it on a spinner. Here is how KORVANE turns it into the opening scene.
@@ -1565,7 +1565,7 @@ Half a second is not long. It is long enough to tell the reader that everything 
 A preloader should never hide a slow page. If yours does, fix the page first with speed and conversion fixes.
 
 ## Launching KORVANE Labs: our public sketchbook
-URL: https://unleeshai.com/journal_launching-unleesh-labs.html
+URL: https://unleeshai.com/journal_launching-unleesh-labs
 Published: 2026-01-28 · Studio
 
 Twenty-five experiments in web motion and generated imagery, published as they are made. Not portfolio pieces. Sketches.

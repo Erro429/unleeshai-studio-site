@@ -7,7 +7,7 @@
                 swaps to that word's image
    0.84 to 1    the card flies at the viewer, the orbit opens out and the page begins
    Words and images come from the page itself, topped up with studio defaults. */
-import { clamp01, FINE } from './fx-util.js?v=20261231d';
+import { clamp01, FINE } from './fx-util.js?v=20261231e';
 
 const LERP = 0.1;
 const DEFAULT_WORDS = ['Hand-coded', 'No templates', 'Fixed quote', 'Search ready', 'AI answers',

@@ -2,7 +2,7 @@
    The picture develops out of liquid noise once the intro ends, drifts, bends like a
    lens under the pointer with an RGB split, and breaks into a halftone dot screen as
    the body scrolls over it. The original <img>/<video> stays as the no-WebGL fallback. */
-import { loopWhileVisible, whenIntroDone, clamp01, FINE } from './fx-util.js?v=20261231d';
+import { loopWhileVisible, whenIntroDone, clamp01, FINE } from './fx-util.js?v=20261231e';
 
 const VERT = 'attribute vec2 p; varying vec2 v; void main(){ v = p * 0.5 + 0.5; gl_Position = vec4(p, 0.0, 1.0); }';
 const FRAG = `precision mediump float;

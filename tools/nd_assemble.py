@@ -19,7 +19,7 @@ def live_cards():
     out = []
     for x in load('live.json'):
         out.append(
-            f'    <li class="nd-live-card"><a href="{esc(x["case"])}.html">'
+            f'    <li class="nd-live-card"><a href="{esc(x["case"])}">'
             f'<span class="nd-live-stage">'
             f'<span class="nd-live-frame"><span class="nd-live-bar" aria-hidden="true"><i></i><i></i><i></i><b>{esc(x["built"][0])}</b></span>'
             f'<img src="assets/img/live/{x["slug"]}-desk.webp" alt="{esc(x["title"])} home page on a desktop" width="1440" height="900" loading="lazy" decoding="async"></span>'
@@ -34,7 +34,7 @@ def journal_cards(n=3):
     out = []
     for x in load('journal.json')[:n]:   # journal.json is newest first
         out.append(
-            f'      <li class="nd-journal-card" data-nd-in><a href="journal_{x["slug"]}.html">'
+            f'      <li class="nd-journal-card" data-nd-in><a href="journal_{x["slug"]}">'
             f'<span class="nd-journal-img"><img src="assets/img/{x["img"]}.webp" alt="" width="1920" height="2560" loading="lazy" decoding="async"></span>'
             f'<span class="nd-journal-meta">( {esc(x["cat"])} · {esc(x["read"])} )</span>'
             f'<h3 class="nd-journal-title">{esc(x["title"])}</h3><p class="nd-journal-deck">{esc(x["deck"])}</p></a></li>')
@@ -45,7 +45,7 @@ def faq_items():
     # same source as faq.html and the faq-<slug>.html pages, so the short answers never disagree
     return '\n'.join(
         f'      <details data-nd-in{" open" if i == 0 else ""}><summary><h3>{esc(x["q"])}</h3></summary><p>{esc(x["answer"])}</p>'
-        f'<a class="nd-faq-more" href="{esc(x["slug"])}.html">Read the full answer<span class="sr-only">: {esc(x["q"])}</span> <span aria-hidden="true">&#8594;</span></a></details>'
+        f'<a class="nd-faq-more" href="{esc(x["slug"])}">Read the full answer<span class="sr-only">: {esc(x["q"])}</span> <span aria-hidden="true">&#8594;</span></a></details>'
         for i, x in enumerate(load('faq.json')))
 
 

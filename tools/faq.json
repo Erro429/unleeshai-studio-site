@@ -14,7 +14,7 @@
    "A remote web design studio is a studio with no office for clients to visit. At KORVANE the brief, the call, the review and the handover all happen online, by form, email and a link to the working site.",
    "That isn't a compromise. You check the real site in your own browser, on your own phone, at a time that suits you, which is how your buyers will meet it too.",
    "### 1. You send the brief",
-   "Use the form on the [contact page](contact.html#brief) or email hello@unleeshai.com. Say what you sell, who buys it and what the site should get them to do.",
+   "Use the form on the [contact page](contact#brief) or email hello@unleeshai.com. Say what you sell, who buys it and what the site should get them to do.",
    "### 2. A reply within two working days",
    "A real person at KORVANE replies with three questions about your business, so the call can start further along.",
    "### 3. One 40-minute call",
@@ -26,7 +26,7 @@
    "## Does a remote studio cost more or take longer?",
    "No. The KORVANE price and timeline are the same anywhere in the US. A five-page site starts at $499, and most go live two to four days after the brief is agreed. There's no travel in the quote and no meeting to plan your week around.",
    "## What if my business only serves one area?",
-   "Then the site is built around that area. The pages say plainly where you work, the business details match everywhere you're listed, and the search setup points at the towns your buyers search for. Ongoing local search work, such as your Google Business Profile, is part of [SEO services for small business](seo-services.html).",
+   "Then the site is built around that area. The pages say plainly where you work, the business details match everywhere you're listed, and the search setup points at the towns your buyers search for. Ongoing local search work, such as your Google Business Profile, is part of [SEO services for small business](seo-services).",
    "You don't need a studio down the road. You need one that answers the email."
   ],
   "faq": [
@@ -35,7 +35,7 @@
    ["Can a remote studio build a website for a local business?", "Yes. A local business needs a site that says clearly where it works and matches its details everywhere it's listed, and none of that depends on where the studio sits. KORVANE builds the pages around your service area, and local search setup, including your Google Business Profile, can be quoted as its own piece of work."],
    ["Is it safe to hire a web designer I've never met?", "Judge any studio by what you can check. KORVANE puts a fixed quote and ship date in writing before work starts, you review a working site before it launches, and the code and the domain are handed over in your name. You can also open the live client builds on the Work page and try them on your phone."]
   ],
-  "links": [["how a custom website build runs", "website-design.html"], ["SEO services for small business", "seo-services.html"], ["live client builds", "work.html#live"], ["send a brief", "contact.html#brief"]]
+  "links": [["how a custom website build runs", "website-design"], ["SEO services for small business", "seo-services"], ["live client builds", "work#live"], ["send a brief", "contact#brief"]]
  },
  {
   "slug": "faq-what-to-prepare-for-a-website",
@@ -72,7 +72,7 @@
    "### 4. List what you already have",
    "Logo, photos, copy, a current site. A short list is enough at this stage.",
    "### 5. Send it",
-   "Use the [brief form](contact.html#brief) or email hello@unleeshai.com. Short is fine. KORVANE reads every brief and asks follow-up questions before quoting.",
+   "Use the [brief form](contact#brief) or email hello@unleeshai.com. Short is fine. KORVANE reads every brief and asks follow-up questions before quoting.",
    "A clear brief is worth more than a perfect folder of files."
   ],
   "faq": [
@@ -81,7 +81,7 @@
    ["Should I send examples of websites I like?", "Yes, two or three is plenty, with a line on what you like about each one. Maybe it's the photos, the way prices are shown or how short the pages are. That tells KORVANE more about your taste than a list of adjectives, and it helps on day one, when the visual direction is set."],
    ["Can I change my mind about the brief after the call?", "Yes. The brief is where the conversation starts, not a contract. Things often get clearer on the 40-minute call. The fixed quote and ship date come after that call, so they're based on what you actually agreed, and the price only moves later if the scope does."]
   ],
-  "links": [["send a brief", "contact.html#brief"], ["custom website design", "website-design.html"], ["how a website goes from moodboard to motion in three days", "journal_moodboard-to-motion-three-days.html"]]
+  "links": [["send a brief", "contact#brief"], ["custom website design", "website-design"], ["how a website goes from moodboard to motion in three days", "journal_moodboard-to-motion-three-days"]]
  },
  {
   "slug": "faq-rebuild-existing-website",
@@ -97,7 +97,7 @@
    "## When should you rebuild an existing website?",
    "Rebuild an existing website when the problem is the structure, not the surface. If the pages say the wrong things in the wrong order, the platform can't be made fast, or every change fights the theme, patching costs more than starting clean. That's when KORVANE rebuilds the site from scratch in hand-written code.",
    "## When is fixing the site you have the better buy?",
-   "If you like how the site looks and what it says, keep it. A slow site needs [website speed optimization](website-optimization.html). A site nobody finds needs [SEO services for small business](seo-services.html). Both start with a written audit, then a fixed price for each fix.",
+   "If you like how the site looks and what it says, keep it. A slow site needs [website speed optimization](website-optimization). A site nobody finds needs [SEO services for small business](seo-services). Both start with a written audit, then a fixed price for each fix.",
    "## Rebuild or fix: a quick check",
    "| What you see | Better fit | Why |",
    "| You like the design but it's slow on a phone | A speed pass | The structure is fine. The weight and the load order are the problem |",
@@ -118,7 +118,7 @@
    ["How do I know if my website needs a rebuild?", "Open it on your phone and try to do the one thing a buyer should do, such as call or book. If that's slow, confusing, or the page talks about things you no longer sell, those are signs. Or send the link for a free website teardown and get a written list of what to fix first."],
    ["Can a rebuild move my site off Wix or WordPress?", "Yes. KORVANE rebuilds the site in hand-written code, so it no longer depends on a builder, a theme or a stack of plugins. Your copy and photos can move across, and the domain stays yours. The old platform account can be closed once the new site is live on your domain."]
   ],
-  "links": [["website speed optimization", "website-optimization.html"], ["SEO services for small business", "seo-services.html"], ["custom website design", "website-design.html"], ["how much a website redesign costs", "journal_how-much-does-a-website-cost.html"]]
+  "links": [["website speed optimization", "website-optimization"], ["SEO services for small business", "seo-services"], ["custom website design", "website-design"], ["how much a website redesign costs", "journal_how-much-does-a-website-cost"]]
  },
  {
   "slug": "faq-after-website-launch",
@@ -135,11 +135,11 @@
    "The site goes live after your day-three review on the working site. From that point the code and the domain are in your name, so you decide where the site lives and who works on it next. That's what happens after a website launches with KORVANE, and it's the same whether you stay or go.",
    "## What can KORVANE keep doing after launch?",
    "If you want the work to carry on, each piece is quoted at a fixed price before it starts:",
-   "- [SEO](seo-services.html): page-by-page fixes, local search and reports in impressions, clicks and enquiries",
-   "- [AI search visibility](aeo-ai-seo.html): checking which assistants name you, then fixing what they read",
-   "- [Blog writing](blog-writing.html): articles aimed at the searches your buyers make",
-   "- [Speed and conversion fixes](website-optimization.html): faster pages and fewer taps to an enquiry",
-   "- [Traffic generation](traffic-generation.html): campaigns that send people to the site while search builds up",
+   "- [SEO](seo-services): page-by-page fixes, local search and reports in impressions, clicks and enquiries",
+   "- [AI search visibility](aeo-ai-seo): checking which assistants name you, then fixing what they read",
+   "- [Blog writing](blog-writing): articles aimed at the searches your buyers make",
+   "- [Speed and conversion fixes](website-optimization): faster pages and fewer taps to an enquiry",
+   "- [Traffic generation](traffic-generation): campaigns that send people to the site while search builds up",
    "## What should you check in the first month after a website launches?",
    "### 1. Send yourself an enquiry",
    "Fill in every form on the site from a phone and check each one arrives where it should.",
@@ -159,7 +159,7 @@
    ["When should I update my website after it goes live?", "Update it whenever a fact changes: a price, a service, your hours or your phone number. Facts that disagree between your site and your listings confuse buyers and AI assistants alike. Beyond that, add a page when buyers keep asking a question your site doesn't answer yet."],
    ["Can another developer work on a KORVANE website?", "Yes. KORVANE sites are hand-written code with no page builder or private platform underneath, so any web developer can open the files and change them. That's the point of handing you the code: the site never depends on KORVANE staying in the picture."]
   ],
-  "links": [["SEO services for small business", "seo-services.html"], ["answer engine optimization services", "aeo-ai-seo.html"], ["SEO blog writing", "blog-writing.html"], ["how long SEO takes to work", "journal_how-long-does-seo-take.html"]]
+  "links": [["SEO services for small business", "seo-services"], ["answer engine optimization services", "aeo-ai-seo"], ["SEO blog writing", "blog-writing"], ["how long SEO takes to work", "journal_how-long-does-seo-take"]]
  },
  {
   "slug": "faq-free-website-teardown",
@@ -181,7 +181,7 @@
    "- Drop-off: where visitors are likely to give up, such as a slow first screen, an unclear offer or a long form",
    "## How does the teardown work?",
    "### 1. Send your link",
-   "Paste your website link and an email address into the [teardown form](index.html#teardown). Your name is optional.",
+   "Paste your website link and an email address into the [teardown form](/#teardown). Your name is optional.",
    "### 2. A person reviews the site",
    "Not a scanner with a logo on it. A real person at KORVANE opens the site the way a buyer would.",
    "### 3. You get a short list of fixes",
@@ -198,7 +198,7 @@
    ["Will I get a sales pitch with my teardown?", "The teardown is a list of fixes, not a proposal. You can do everything on it yourself or hand it to your own developer. If you'd like KORVANE to do the work, reply and ask for a quote. The form adds you to no newsletter, and you don't have to hire anyone."],
    ["Who is the free website teardown for?", "It suits owners with a live site and a nagging feeling it isn't pulling its weight: visitors but few enquiries, a slow phone load, or nothing showing up when buyers search. If you don't have a website yet, skip the teardown and send a brief for a new build instead."]
   ],
-  "links": [["get your free teardown", "index.html#teardown"], ["website speed optimization", "website-optimization.html"], ["the hero section that's costing you clients", "journal_hero-section-costing-clients.html"], ["send a brief for a new site", "contact.html#brief"]]
+  "links": [["get your free teardown", "/#teardown"], ["website speed optimization", "website-optimization"], ["the hero section that's costing you clients", "journal_hero-section-costing-clients"], ["send a brief for a new site", "contact#brief"]]
  },
  {
   "slug": "faq-can-ai-answers-name-my-business",
@@ -229,7 +229,7 @@
    "### 4. Do you promise a mention by a date?",
    "If the answer is yes, walk away.",
    "## How do you measure AI visibility honestly?",
-   "Write down the questions your buyers ask before they hire someone like you. Ask them in the same assistants on a set schedule and record who gets named and which pages get cited. Google Search Console has a [report on AI features](https://support.google.com/webmasters/answer/16984139), and Bing Webmaster Tools has an [AI Performance report](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview), so part of the picture comes from the engines themselves. The full method is in [answer engine optimization services](aeo-ai-seo.html).",
+   "Write down the questions your buyers ask before they hire someone like you. Ask them in the same assistants on a set schedule and record who gets named and which pages get cited. Google Search Console has a [report on AI features](https://support.google.com/webmasters/answer/16984139), and Bing Webmaster Tools has an [AI Performance report](https://blogs.bing.com/webmaster/February-2026/Introducing-AI-Performance-in-Bing-Webmaster-Tools-Public-Preview), so part of the picture comes from the engines themselves. The full method is in [answer engine optimization services](aeo-ai-seo).",
    "A promise about AI answers is the one thing an agency can't deliver. Clear, matching facts are the thing it can."
   ],
   "faq": [
@@ -238,7 +238,7 @@
    ["Which AI assistants should a small business care about?", "Start with the ones your buyers already use, which you can learn by asking a few of them. The common ones are ChatGPT, Google's AI Overviews and AI Mode, Gemini, Perplexity, Claude and Microsoft Copilot. You don't need a separate plan for each, because they reward the same clear pages and matching facts."],
    ["What should a business never do to get into AI answers?", "Don't hide text meant only for machines, write instructions aimed at AI systems, or publish piles of thin pages written to catch questions. Google's spam policies cover attempts to manipulate its AI answers, and tricks like these can cost you the search visibility you already have."]
   ],
-  "links": [["answer engine optimization services", "aeo-ai-seo.html"], ["AEO, GEO and AI SEO explained", "journal_what-is-aeo-geo-ai-seo.html"], ["how to get your business recommended by ChatGPT", "journal_get-recommended-by-chatgpt.html"], ["SEO services for small business", "seo-services.html"]]
+  "links": [["answer engine optimization services", "aeo-ai-seo"], ["AEO, GEO and AI SEO explained", "journal_what-is-aeo-geo-ai-seo"], ["how to get your business recommended by ChatGPT", "journal_get-recommended-by-chatgpt"], ["SEO services for small business", "seo-services"]]
  },
  {
   "slug": "faq-custom-website-cost",
@@ -279,7 +279,7 @@
    "### 4. The price holds",
    "It changes only if you change the scope.",
    "## Why can a custom site start at $499?",
-   "Most of the cost of a website is time. A KORVANE build runs on a short, fixed process: one call, two days of building, then your review on the working site on day three. There's no theme licence or builder subscription folded into the price. For what the other routes cost, from website builders to large agencies, read [how much a website costs in 2026](journal_how-much-does-a-website-cost.html).",
+   "Most of the cost of a website is time. A KORVANE build runs on a short, fixed process: one call, two days of building, then your review on the working site on day three. There's no theme licence or builder subscription folded into the price. For what the other routes cost, from website builders to large agencies, read [how much a website costs in 2026](journal_how-much-does-a-website-cost).",
    "A fixed price only means something if it stays fixed."
   ],
   "faq": [
@@ -288,7 +288,7 @@
    ["Does the website price include writing the copy?", "Yes, if you don't have your own. KORVANE writes the copy and art-directs the imagery as part of the build, so you don't need finished words or photos to start. If you already have copy or photos you like, bring them, and the pages are built around them instead."],
    ["What should a website quote include?", "A useful quote names the pages, the features, the price, the ship date and who owns the code and the domain at the end. KORVANE sends all of that in writing before work starts. If a quote you're comparing leaves any of those out, ask about it before you sign anything."]
   ],
-  "links": [["custom website design", "website-design.html"], ["how much a website costs in 2026", "journal_how-much-does-a-website-cost.html"], ["landing page design", "landing-page-design.html"], ["send a brief for a fixed quote", "contact.html#brief"]]
+  "links": [["custom website design", "website-design"], ["how much a website costs in 2026", "journal_how-much-does-a-website-cost"], ["landing page design", "landing-page-design"], ["send a brief for a fixed quote", "contact#brief"]]
  },
  {
   "slug": "faq-how-long-to-build-a-website",
@@ -317,7 +317,7 @@
    "- A bigger scope: online booking, payments, a catalogue, a members area or a content system get their own ship date in the quote",
    "- Waiting on decisions: a review that sits for a week turns a three-day build into a ten-day one",
    "- Changing the scope halfway through, which means a new quote",
-   "The longer story of a three-day build is in [from moodboard to motion in three days](journal_moodboard-to-motion-three-days.html).",
+   "The longer story of a three-day build is in [from moodboard to motion in three days](journal_moodboard-to-motion-three-days).",
    "A site you can click through on day three beats a mock-up you approve in week three."
   ],
   "faq": [
@@ -326,7 +326,7 @@
    ["What slows a website build down the most?", "Waiting. A review that sits unanswered for a week turns a three-day build into a ten-day one. Changing the scope halfway through does the same. A build moves fastest when one person on your side can approve changes and the brief names the one action the site has to drive."],
    ["Can I launch my website on a specific date?", "Name the date in your brief, such as an opening day or a campaign start. The ship date in your quote is set in writing before work starts, so you'll know early whether your date works. Leave a little room for your own review, since that's the one step only you can speed up."]
   ],
-  "links": [["how a custom website build runs", "website-design.html"], ["from moodboard to motion in three days", "journal_moodboard-to-motion-three-days.html"], ["landing page design", "landing-page-design.html"], ["send a brief", "contact.html#brief"]]
+  "links": [["how a custom website build runs", "website-design"], ["from moodboard to motion in three days", "journal_moodboard-to-motion-three-days"], ["landing page design", "landing-page-design"], ["send a brief", "contact#brief"]]
  },
  {
   "slug": "faq-website-and-domain-ownership",
@@ -368,7 +368,7 @@
    ["Who should register a business domain name?", "The business itself, in its own name, with a login the owner controls. A designer or developer can be given access to help, but the account should belong to you. That way the domain stays yours if you change studios, staff or hosts, and renewals never depend on someone else remembering."],
    ["Does owning the code mean I have to maintain it?", "Only if you want to. A hand-coded site has no plugins or theme updates to keep up with, so there's less to look after than on a builder site. When you want changes, KORVANE or any developer can make them, and a content system can be added if you'd like to edit text yourself."]
   ],
-  "links": [["custom website design", "website-design.html"], ["the case against page builders", "journal_case-against-page-builders.html"], ["about KORVANE", "about.html"], ["send a brief", "contact.html#brief"]]
+  "links": [["custom website design", "website-design"], ["the case against page builders", "journal_case-against-page-builders"], ["about KORVANE", "about"], ["send a brief", "contact#brief"]]
  },
  {
   "slug": "faq-templates-or-page-builders",
@@ -394,7 +394,7 @@
    "| Looks | Shared with every site on the same theme | Made for one business |",
    "## When is a template the right call?",
    "Sometimes. If the budget is very small and you have evenings free to build it yourself, a builder gets you online for less up front. Pick a simple theme, keep the pages few and the images small, and put your phone number where a thumb can find it.",
-   "The longer argument is in [the case against page builders](journal_case-against-page-builders.html).",
+   "The longer argument is in [the case against page builders](journal_case-against-page-builders).",
    "A template is someone else's answer to a question about your business."
   ],
   "faq": [
@@ -403,7 +403,7 @@
    ["Are website templates bad for SEO?", "Not by themselves. Google ranks pages that answer the search well, whatever built them. The trouble is what templates tend to bring: heavy code that slows phones, layouts that bury the answer and copy bent to fit the theme. A template site can rank. It just starts with more to fix."],
    ["Why do hand-coded websites load faster?", "Because they carry less. A page builder ships code for the blocks and settings it offers, and plugins add more on top. A hand-coded page includes only what that page uses, so a phone has less to download and run before the main content appears. That matters most on mobile data."]
   ],
-  "links": [["the case against page builders", "journal_case-against-page-builders.html"], ["custom website design", "website-design.html"], ["website speed optimization", "website-optimization.html"], ["see the live client builds", "work.html#live"]]
+  "links": [["the case against page builders", "journal_case-against-page-builders"], ["custom website design", "website-design"], ["website speed optimization", "website-optimization"], ["see the live client builds", "work#live"]]
  },
  {
   "slug": "faq-will-my-website-rank-on-google",
@@ -426,7 +426,7 @@
    "- Clean headings: one main heading per page, then sections in order",
    "- Fast pages built for a phone first, the version Google reads",
    "## How long does it take a new website to rank?",
-   "Expect months for competitive searches. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take effect in a few hours and others could take several months, and suggests waiting a few weeks before judging any change. No one can pay Google to move faster: Google says in [how Search works](https://developers.google.com/search/docs/fundamentals/how-search-works) that it doesn't accept payment to rank pages higher. The month-by-month picture is in [how long SEO takes to work](journal_how-long-does-seo-take.html).",
+   "Expect months for competitive searches. Google's [SEO starter guide](https://developers.google.com/search/docs/fundamentals/seo-starter-guide) says some changes take effect in a few hours and others could take several months, and suggests waiting a few weeks before judging any change. No one can pay Google to move faster: Google says in [how Search works](https://developers.google.com/search/docs/fundamentals/how-search-works) that it doesn't accept payment to rank pages higher. The month-by-month picture is in [how long SEO takes to work](journal_how-long-does-seo-take).",
    "## Which searches can a new website win first?",
    "- Your business name, once Google has found the site",
    "- One service in one town, such as emergency plumber in Dayton",
@@ -449,7 +449,7 @@
    ["How many pages does a new website need to rank?", "There's no magic number. A page ranks when it answers one search well, so what matters is one strong page for each service and question your buyers search for. A five-page site can rank for its main service in its own area. Reaching further takes more pages over time."],
    ["Should a new website have a blog?", "Only if you'll keep it going. A blog helps a new site when each post answers a real question buyers search for and links to the page that sells. Three posts from two years ago do the opposite and make the business look closed. Start with service pages, then add articles."]
   ],
-  "links": [["SEO services for small business", "seo-services.html"], ["how long SEO takes to work", "journal_how-long-does-seo-take.html"], ["SEO blog writing", "blog-writing.html"], ["traffic generation", "traffic-generation.html"]]
+  "links": [["SEO services for small business", "seo-services"], ["how long SEO takes to work", "journal_how-long-does-seo-take"], ["SEO blog writing", "blog-writing"], ["traffic generation", "traffic-generation"]]
  },
  {
   "slug": "faq-mobile-friendly-website",
@@ -496,6 +496,6 @@
    ["Should my website have a separate mobile version?", "No. A separate mobile site means two sets of pages to keep in step, and things drift apart. One responsive site that adapts to every screen is simpler to run. Google recommends responsive web design as the easiest pattern to set up and maintain, in its mobile-first indexing guide."],
    ["Why is my website slow on phones but fast on my laptop?", "Phones have slower processors than laptops and often run on mobile data instead of fast wifi. A page heavy with large images, video or scripts can feel fine on a desktop and drag on a phone. Test on a real phone over mobile data, because that's how many of your visitors meet the page."]
   ],
-  "links": [["website speed optimization", "website-optimization.html"], ["custom website design", "website-design.html"], ["landing page design", "landing-page-design.html"], ["see the live client builds on your phone", "work.html#live"]]
+  "links": [["website speed optimization", "website-optimization"], ["custom website design", "website-design"], ["landing page design", "landing-page-design"], ["see the live client builds on your phone", "work#live"]]
  }
 ]

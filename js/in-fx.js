@@ -9,13 +9,13 @@
    - halftone reveal: body images resolve from a dot screen
    - closing CTA: the outlined LET'S TALK fills with white as it scrolls in */
 import { reducedMotion, lenis } from './core.js';
-import { loopWhileVisible, fitCanvas, FINE } from './fx-util.js?v=20261231d';
-import { initHeroGL } from './in-gl.js?v=20261231d';
-import { initOpening } from './in-open.js?v=20261231d';
+import { loopWhileVisible, fitCanvas, FINE } from './fx-util.js?v=20261231e';
+import { initHeroGL } from './in-gl.js?v=20261231e';
+import { initOpening } from './in-open.js?v=20261231e';
 
 
 export function initFx() {
-  const file = location.pathname.split('/').pop() || 'index.html';
+  const file = location.pathname.split('/').pop() || '/';
   if (file.startsWith('faq')) return;
   initSectionMap();          // useful with motion off too
   if (reducedMotion) return;

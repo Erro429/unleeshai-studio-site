@@ -7,21 +7,21 @@ export const EMAIL = 'hello@unleeshai.com';
 export const CITY = 'Remote';
 
 const PAGES = {
-  home:    { file: 'index.html',        name: 'HOME',    sub: 'Custom websites, built to be found.' },
-  about:   { file: 'about.html',        name: 'ABOUT',   sub: 'Websites, Search & Conversion' },
-  work:    { file: 'work.html',         name: 'WORK',    sub: 'Live client builds and concept flagships.' },
-  project: { file: 'work_cont.html',    name: 'PROJECT', sub: 'Studio concept project' },
-  lab:     { file: 'lab.html',          name: 'LABS',    sub: 'Motion and AI visual experiments.' },
-  contact: { file: 'contact.html',      name: 'CONTACT', sub: 'ABOUT A WEBSITE THAT GETS FOUND' },
-  blog:    { file: 'blog.html',         name: 'JOURNAL', sub: 'Answers on web design, SEO and AI search.' },
-  article: { file: 'journal.html',      name: 'ENTRY',   sub: 'Journal entry' },
-  services: { file: 'services.html',    name: 'SERVICES', sub: 'What we build and how we grow it.' },
-  service: { file: 'service.html',      name: 'SERVICE', sub: 'Scope, pricing and answers.' },
+  home:    { file: '/',        name: 'HOME',    sub: 'Custom websites, built to be found.' },
+  about:   { file: 'about',        name: 'ABOUT',   sub: 'Websites, Search & Conversion' },
+  work:    { file: 'work',         name: 'WORK',    sub: 'Live client builds and concept flagships.' },
+  project: { file: 'work_cont',    name: 'PROJECT', sub: 'Studio concept project' },
+  lab:     { file: 'lab',          name: 'LABS',    sub: 'Motion and AI visual experiments.' },
+  contact: { file: 'contact',      name: 'CONTACT', sub: 'ABOUT A WEBSITE THAT GETS FOUND' },
+  blog:    { file: 'blog',         name: 'JOURNAL', sub: 'Answers on web design, SEO and AI search.' },
+  article: { file: 'journal',      name: 'ENTRY',   sub: 'Journal entry' },
+  services: { file: 'services',    name: 'SERVICES', sub: 'What we build and how we grow it.' },
+  service: { file: 'service',      name: 'SERVICE', sub: 'Scope, pricing and answers.' },
 };
 
 /* one page per service, generated from tools/services.json (keep in step with its slugs) */
-const SERVICE_FILES = ['website-design.html', 'landing-page-design.html', 'seo-services.html', 'aeo-ai-seo.html',
-  'sales-funnels.html', 'blog-writing.html', 'website-optimization.html', 'traffic-generation.html'];
+const SERVICE_FILES = ['website-design', 'landing-page-design', 'seo-services', 'aeo-ai-seo',
+  'sales-funnels', 'blog-writing', 'website-optimization', 'traffic-generation'];
 
 /* which page key a link points at (data-driven pages share a prefix) */
 function keyForHref(href) {
@@ -35,12 +35,12 @@ function keyForHref(href) {
 }
 
 const NAV = [
-  { label: '( Index )',     word: 'HOME',    href: 'index.html',   imgs: ['V07', 'V08'] },
-  { label: '( Studio )',    word: 'ABOUT',   href: 'about.html',   imgs: ['V09', 'V10'] },
-  { label: '( Offer )',     word: 'SERVICES', href: 'services.html', imgs: ['V37', 'V38'] },
-  { label: '( Archive )',   word: 'WORK',    href: 'work.html',    imgs: ['V11', 'V12'] },
-  { label: '( Prototype )', word: 'LABS',    href: 'lab.html',     imgs: ['V13', 'V14'] },
-  { label: '( Dialogue )',  word: 'CONTACT', href: 'contact.html', imgs: ['V15', 'V16'] },
+  { label: '( Index )',     word: 'HOME',    href: '/',   imgs: ['V07', 'V08'] },
+  { label: '( Studio )',    word: 'ABOUT',   href: 'about',   imgs: ['V09', 'V10'] },
+  { label: '( Offer )',     word: 'SERVICES', href: 'services', imgs: ['V37', 'V38'] },
+  { label: '( Archive )',   word: 'WORK',    href: 'work',    imgs: ['V11', 'V12'] },
+  { label: '( Prototype )', word: 'LABS',    href: 'lab',     imgs: ['V13', 'V14'] },
+  { label: '( Dialogue )',  word: 'CONTACT', href: 'contact', imgs: ['V15', 'V16'] },
 ];
 
 export function pageKey() { return document.body.dataset.page || 'home'; }
@@ -51,15 +51,15 @@ export function mountHeader() {
   header.className = 'site-header';
   header.innerHTML = `
     <div class="h-bar">
-      <a class="h-logo" href="index.html" aria-label="${BRAND} home"><i class="h-mark" aria-hidden="true"></i>${BRAND}</a>
+      <a class="h-logo" href="/" aria-label="${BRAND} home"><i class="h-mark" aria-hidden="true"></i>${BRAND}</a>
       <nav class="h-links" aria-label="Primary">
         <span class="h-glide" aria-hidden="true"></span>
-        <a href="services.html">Services</a>
-        <a href="work.html">Work</a>
-        <a href="index.html#pricing">Pricing</a>
-        <a href="about.html">About</a>
+        <a href="services">Services</a>
+        <a href="work">Work</a>
+        <a href="/#pricing">Pricing</a>
+        <a href="about">About</a>
       </nav>
-      <a class="h-cta" href="contact.html#brief"><span class="h-cta-l">Start a project</span><span class="h-cta-s">Contact</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
+      <a class="h-cta" href="contact#brief"><span class="h-cta-l">Start a project</span><span class="h-cta-s">Contact</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       <button class="h-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>`;
   document.body.prepend(header);
@@ -85,9 +85,13 @@ function initHeaderLinks(header) {
   const nav = header.querySelector('.h-links');
   const glide = nav.querySelector('.h-glide');
   const links = [...nav.querySelectorAll('a')];
-  const here = location.pathname.split('/').pop() || 'index.html';
-  const current = links.find((a) => a.getAttribute('href') === here) || null;
-  if (current) current.setAttribute('aria-current', 'page');
+  let current = null;
+  const markCurrent = () => {
+    const here = location.pathname.split('/').pop() || '/';
+    current = links.find((a) => a.getAttribute('href') === here) || null;
+    links.forEach((a) => (a === current ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')));
+  };
+  markCurrent();
   const moveTo = (a) => {
     if (!a) { glide.style.opacity = '0'; return; }
     glide.style.width = `${a.offsetWidth}px`;
@@ -102,6 +106,8 @@ function initHeaderLinks(header) {
   nav.addEventListener('focusout', (e) => { if (!nav.contains(e.relatedTarget)) moveTo(current); });
   // fonts change link widths, so place the resting pill once they are in
   document.fonts.ready.then(() => { glide.classList.add('no-anim'); moveTo(current); requestAnimationFrame(() => glide.classList.remove('no-anim')); });
+  // page transitions swap the content without a reload, so follow them
+  document.addEventListener('transition:enter', () => { markCurrent(); moveTo(current); });
 }
 
 /* tuck the bar away while reading down, bring it back on any scroll up */
@@ -142,13 +148,13 @@ export function mountMenu() {
     <aside class="menu-side">
       <div class="ms-words">DESIGN<br><span class="mono ink-2" style="font-stretch:100%;font-weight:400">( Web · SEO · AEO )</span><br>SELLS</div>
       <div class="ms-lists">
-        <ul><li><a href="website-design.html">Custom Websites</a></li><li><a href="landing-page-design.html">Landing Pages</a></li><li><a href="sales-funnels.html">Sales Funnels</a></li><li><a href="website-optimization.html">Website Optimization</a></li></ul>
-        <ul><li><a href="seo-services.html">SEO</a></li><li><a href="aeo-ai-seo.html">AEO and AIO</a></li><li><a href="blog-writing.html">Blog Writing</a></li><li><a href="traffic-generation.html">Traffic Generation</a></li></ul>
+        <ul><li><a href="website-design">Custom Websites</a></li><li><a href="landing-page-design">Landing Pages</a></li><li><a href="sales-funnels">Sales Funnels</a></li><li><a href="website-optimization">Website Optimization</a></li></ul>
+        <ul><li><a href="seo-services">SEO</a></li><li><a href="aeo-ai-seo">AEO and AIO</a></li><li><a href="blog-writing">Blog Writing</a></li><li><a href="traffic-generation">Traffic Generation</a></li></ul>
       </div>
       <div class="ms-links">
-        <a href="about.html" data-roll>About</a><a href="services.html" data-roll>Services</a><a href="work.html" data-roll>Work</a>
-        <a href="lab.html" data-roll>Labs</a><a href="blog.html" data-roll>Blog</a><a href="faq.html" data-roll>FAQ</a>
-        <a href="contact.html" data-roll>Contact</a>
+        <a href="about" data-roll>About</a><a href="services" data-roll>Services</a><a href="work" data-roll>Work</a>
+        <a href="lab" data-roll>Labs</a><a href="blog" data-roll>Blog</a><a href="faq" data-roll>FAQ</a>
+        <a href="contact" data-roll>Contact</a>
       </div>
       <div class="ms-chips">
         <span class="chip">( Hand-Coded Builds )</span><span class="chip">( No Templates )</span>
@@ -158,7 +164,7 @@ export function mountMenu() {
       <a class="mono" href="#" data-email>&nbsp;</a>
       <div class="ms-foot">
         <span>${BRAND} Studio 2026©</span>
-        <span><a href="work.html">Work</a>&ensp;<a href="blog.html">Journal</a>&ensp;<a href="contact.html">Contact</a></span>
+        <span><a href="work">Work</a>&ensp;<a href="blog">Journal</a>&ensp;<a href="contact">Contact</a></span>
       </div>
     </aside>`;
   document.body.appendChild(overlay);
@@ -253,12 +259,12 @@ export function mountFooter() {
       </div>
       <div class="f-grid">
         <div class="f-social mono">
-          <a href="services.html" data-roll>services</a>
-          <a href="work.html" data-roll>work</a>
-          <a href="about.html" data-roll>about</a>
-          <a href="contact.html" data-roll>contact</a>
-          <a href="blog.html" data-roll>blog</a>
-          <a href="faq.html" data-roll>faq</a>
+          <a href="services" data-roll>services</a>
+          <a href="work" data-roll>work</a>
+          <a href="about" data-roll>about</a>
+          <a href="contact" data-roll>contact</a>
+          <a href="blog" data-roll>blog</a>
+          <a href="faq" data-roll>faq</a>
         </div>
       </div>
     </div>

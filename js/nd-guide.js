@@ -129,7 +129,7 @@ function initTeardown(form) {
     deliver('teardown', subject, fields).then((how) => {
       if (how === 'sent') {
         form.reset();
-        location.assign('thank-you.html');
+        location.assign('thank-you');
       } else {
         status.innerHTML = '';
         status.append('Your email app should open with the request written. Send it and we take it from there. Nothing opened? ');

@@ -1,6 +1,6 @@
 /* nd-hero: masthead reveal, WebGL slideshow (noise-warp + RGB-split shader), waveform strip, thumbs.
    Timings follow the reference: reveal timeline, 1.4s expo.inOut transitions, 5s auto-advance. */
-import { BRAND } from './chrome.js?v=20261231d';
+import { BRAND } from './chrome.js?v=20261231e';
 
 const MOBILE = '(max-width: 767px)';
 const SLEEP_VH = 1.1;        // hero stops rendering once scrolled past 110vh

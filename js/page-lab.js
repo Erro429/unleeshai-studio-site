@@ -1,7 +1,7 @@
 /* KORVANE: labs: rendered grid, Flip filtering, captioned lightbox */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
-import { initInner } from './inner.js?v=20261231d';
+import { initInner } from './inner.js?v=20261231e';
 
 const CATS = {
   all: 'ALL',
@@ -174,7 +174,7 @@ function initLightbox(cards) {
   });
   lb.addEventListener('click', (e) => { if (e.target === lb) close(); });
 
-  // deep link: lab.html#V56 opens that experiment
+  // deep link: lab#V56 opens that experiment
   const hash = location.hash.replace('#', '');
   if (hash) {
     const card = cards.find((c) => c.querySelector('.lc-media').dataset.slot === hash);

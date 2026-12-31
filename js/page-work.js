@@ -1,6 +1,6 @@
 /* KORVANE: work archive: hero filmstrip, grid/list views, hover loops, cursor previews */
 import { reducedMotion } from './core.js';
-import { initInner, initRowPreview, scrollToEl } from './inner.js?v=20261231d';
+import { initInner, initRowPreview, scrollToEl } from './inner.js?v=20261231e';
 
 export function init() {
   initInner();

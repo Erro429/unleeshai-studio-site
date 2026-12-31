@@ -110,7 +110,7 @@ def work_card(p, i, n):
     loop = p.get('loop')
     video = (f'<video src="assets/video/{loop}.mp4{V}" muted loop playsinline preload="none"></video>' if loop else '')
     return (
-        f'        <a class="wk-card {kind}" id="case-{p["slug"]}" href="work_{p["slug"]}.html" '
+        f'        <a class="wk-card {kind}" id="case-{p["slug"]}" href="work_{p["slug"]}" '
         f'style="--col: {col}" data-cursor-label="VIEW" data-idx="{i}">\n'
         f'          <div class="wk-media reveal-img"><img src="assets/img/{p["img"]}.webp{V}" alt="{esc(p["title"])}" loading="{"eager" if i < 2 else "lazy"}">{video}</div>\n'
         f'          <div class="wk-meta">\n'
@@ -125,7 +125,7 @@ def work_card(p, i, n):
 
 def work_row(p, i, n):
     return (
-        f'        <a class="wk-row" href="work_{p["slug"]}.html" data-img="{p["img"]}" data-cursor-label="VIEW">'
+        f'        <a class="wk-row" href="work_{p["slug"]}" data-img="{p["img"]}" data-cursor-label="VIEW">'
         f'<span class="idx tabular">{i + 1:02d}</span>'
         f'<span class="wk-row-title display">{esc(p["title"])}</span>'  # list view repeats the grid, so no second heading
         f'<span class="sector">{esc(p["type"])}</span>'
@@ -150,7 +150,7 @@ ARROW_IN = ('<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-w
 
 def live_card(site, i, n):
     """One shipped site: desktop capture in a browser frame, phone capture on top, link to its case page."""
-    s, title, page = site['slug'], esc(site['title']), f'{site["case"]}.html'
+    s, title, page = site['slug'], esc(site['title']), f'{site["case"]}'
     chips = ''.join(f'<li>{esc(b)}</li>' for b in site['built'])
     return (
         f'        <article class="lv-card">\n'
@@ -203,8 +203,8 @@ def build_details(projects):
             'SERVICES_LI': ''.join(f'<li>{esc(s)}</li>' for s in p['services']),
             'STACK': esc(p['stack']),
             'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}',
-            'PREV': f'work_{prev_p["slug"]}.html', 'PREV_TITLE': esc(prev_p['title']),
-            'NEXT': f'work_{next_p["slug"]}.html', 'NEXT_TITLE': esc(next_p['title']),
+            'PREV': f'work_{prev_p["slug"]}', 'PREV_TITLE': esc(prev_p['title']),
+            'NEXT': f'work_{next_p["slug"]}', 'NEXT_TITLE': esc(next_p['title']),
             'NEXT_BANNER': next_p['banner'], 'NEXT_TYPE': esc(next_p['type']),
             'NEXT_INDEX': f'{((i + 1) % n) + 1:02d}',
         }
@@ -248,7 +248,7 @@ def build_live_cases(live):
         nxt, prv = live[(i + 1) % n], live[(i - 1) % n]
         faq = ''.join(f'      <h3>{esc(q)}</h3>\n      <p>{rich(a)}</p>\n' for q, a in x['faq'])
         links = ''.join(f'<li><a href="{href}">{esc(text)}</a></li>' for text, href in x['links'])
-        others = ''.join(f'<li><a href="{o["case"]}.html">{esc(o["title"])} build</a></li>' for o in live if o is not x)
+        others = ''.join(f'<li><a href="{o["case"]}">{esc(o["title"])} build</a></li>' for o in live if o is not x)
         preview = x.get('status') == 'Preview'  # hosted on our preview server, not yet on the client's own domain
         write(f'{x["case"]}.html', fill(tpl, {
             'META_TITLE': esc(x['meta_title']), 'META_DESC': esc(x['meta_desc']),
@@ -257,9 +257,9 @@ def build_live_cases(live):
             'CHIPS': ''.join(f'<li>{esc(b)}</li>' for b in x['built']),
             'BODY': case_body(x), 'FAQ': faq, 'LINKS': links, 'CASES': others,
             'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}',
-            'NEXT': f'{nxt["case"]}.html', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_SLUG': nxt['slug'],
+            'NEXT': f'{nxt["case"]}', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_SLUG': nxt['slug'],
             'NEXT_SECTOR': esc(nxt['sector']),
-            'PREV': f'{prv["case"]}.html', 'PREV_TITLE': esc(prv['title']),
+            'PREV': f'{prv["case"]}', 'PREV_TITLE': esc(prv['title']),
             'KIND': 'Landing page preview' if preview else 'Live build',
             'STATUS': 'Preview' if preview else 'Live', 'STATE': 'Preview online' if preview else 'Live now',
             'VISIT': 'Open the preview' if preview else 'Visit the live site',
@@ -270,7 +270,7 @@ def live_case_seo(live):
     """Head tags and JSON-LD for the case pages, in the same (filename, page) shape seo.py builds for work_<slug>."""
     pages = []
     for x in live:
-        filename, path = f'{x["case"]}.html', f'/{x["case"]}.html'
+        filename, path = f'{x["case"]}.html', f'/{x["case"]}'
         url = seo.abs_url(path)
         og = seo.og_image(f'live/{x["slug"]}-desk', x['case'])
         work = {'@type': 'WebSite', '@id': url + '#work', 'name': x['title'], 'url': x['url'],
@@ -283,7 +283,7 @@ def live_case_seo(live):
         graph = [seo.org_node(), seo.website_node(),
                  seo.page_node('WebPage', url, x['meta_title'], x['meta_desc'], seo.abs_url('/' + og),
                                {'mainEntity': {'@id': url + '#work'}}),
-                 work, faq, seo.crumbs(url, [('Work', '/work.html'), (x['title'], path)])]
+                 work, faq, seo.crumbs(url, [('Work', '/work'), (x['title'], path)])]
         pages.append((filename, dict(path=path, title=x['meta_title'], desc=x['meta_desc'], og=og, graph=graph,
                                      img_alt=f'{x["title"]}: a live build by KORVANE')))
     return pages
@@ -316,13 +316,13 @@ def build_faq(faqs):
             'BODY': prose(x['body']).replace('<p class="ar-lead">', '<p>'),  # the answer block above is the page lead
             'FAQ': faq_items(x['faq']),
             'LINKS': ''.join(f'<li><a href="{href}">{esc(text)}</a></li>' for text, href in x['links']),
-            'OTHERS': ''.join(f'<li><a href="{o["slug"]}.html">{esc(o["q"])}</a></li>' for o in faqs if o is not x),
+            'OTHERS': ''.join(f'<li><a href="{o["slug"]}">{esc(o["q"])}</a></li>' for o in faqs if o is not x),
             'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}', 'UPDATED': FAQ_UPDATED[0], 'UPDATED_ISO': FAQ_UPDATED[1],
-            'NEXT': f'{nxt["slug"]}.html', 'NEXT_Q': esc(nxt['q']), 'NEXT_IMG': nxt['img'],
-            'PREV': f'{prv["slug"]}.html', 'PREV_Q': esc(prv['q']),
+            'NEXT': f'{nxt["slug"]}', 'NEXT_Q': esc(nxt['q']), 'NEXT_IMG': nxt['img'],
+            'PREV': f'{prv["slug"]}', 'PREV_Q': esc(prv['q']),
         }))
     items = ''.join(f'      <h2>{esc(x["q"])}</h2>\n      <p>{esc(x["answer"])}</p>\n'
-                    f'      <p class="fq-more"><a href="{x["slug"]}.html">Read the full answer<span class="sr-only">: {esc(x["q"])}</span></a></p>\n'
+                    f'      <p class="fq-more"><a href="{x["slug"]}">Read the full answer<span class="sr-only">: {esc(x["q"])}</span></a></p>\n'
                     for x in faqs)
     write('faq.html', fill(read('faq-hub-template.html'), {
         'META_TITLE': esc(FAQ_HUB['title']), 'META_DESC': esc(FAQ_HUB['desc']),
@@ -337,16 +337,16 @@ FAQ_HUB = dict(title='Web Design FAQ: Cost, Timeline and Ownership | KORVANE',
 def faq_seo(faqs):
     """Head tags and JSON-LD for faq.html and each faq-<slug>.html, in seo.py's (filename, page) shape."""
     qa = lambda q, a: {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': seo.plain(a)}}
-    hub_url = seo.abs_url('/faq.html')
+    hub_url = seo.abs_url('/faq')
     og = seo.og_image('V21', 'faq')
-    pages = [('faq.html', dict(path='/faq.html', title=FAQ_HUB['title'], desc=FAQ_HUB['desc'], og=og, img_alt='KORVANE web design FAQ', graph=[
+    pages = [('faq.html', dict(path='/faq', title=FAQ_HUB['title'], desc=FAQ_HUB['desc'], og=og, img_alt='KORVANE web design FAQ', graph=[
         seo.org_node(), seo.website_node(),
         seo.page_node('CollectionPage', hub_url, FAQ_HUB['title'], FAQ_HUB['desc'], seo.abs_url('/' + og),
                       {'mainEntity': {'@id': hub_url + '#faq'}, 'dateModified': FAQ_UPDATED[1]}),
         {'@type': 'FAQPage', '@id': hub_url + '#faq', 'mainEntity': [qa(x['q'], x['answer']) for x in faqs]},
-        seo.crumbs(hub_url, [('FAQ', '/faq.html')])]))]
+        seo.crumbs(hub_url, [('FAQ', '/faq')])]))]
     for x in faqs:
-        path = f'/{x["slug"]}.html'
+        path = f'/{x["slug"]}'
         url = seo.abs_url(path)
         og = seo.og_image(x['img'], x['slug'])
         faq = {'@type': 'FAQPage', '@id': url + '#faq',
@@ -355,7 +355,7 @@ def faq_seo(faqs):
                  seo.page_node('WebPage', url, x['meta_title'], x['meta_desc'], seo.abs_url('/' + og),
                                {'mainEntity': {'@id': url + '#faq'}, 'dateModified': FAQ_UPDATED[1],
                                 'author': {'@id': seo.ORG_ID}}),
-                 faq, seo.crumbs(url, [('FAQ', '/faq.html'), (x['q'], path)])]
+                 faq, seo.crumbs(url, [('FAQ', '/faq'), (x['q'], path)])]
         pages.append((f'{x["slug"]}.html', dict(path=path, title=x['meta_title'], desc=x['meta_desc'], og=og, graph=graph,
                                                 img_alt=f'{x["q"]} Answered by KORVANE')))
     return pages
@@ -364,7 +364,7 @@ def faq_seo(faqs):
 # ---------------------------------------------------------------- journal
 def journal_row(a, i):
     return (
-        f'      <a class="bl-row" href="journal_{a["slug"]}.html" data-img="{a["img"]}" data-cursor-label="READ">'
+        f'      <a class="bl-row" href="journal_{a["slug"]}" data-img="{a["img"]}" data-cursor-label="READ">'
         f'<span class="b-date tabular">{a["date"]}</span>'
         f'<span class="b-cat">{esc(a["cat"])}</span>'
         f'<span class="b-title">{esc(a["title"])}</span>'
@@ -405,16 +405,16 @@ def build_articles(articles):
             'SLUG': a['slug'], 'TITLE': esc(a['title']), 'DECK': esc(a['deck']), 'DATE': a['date'],
             'CAT': esc(a['cat']), 'READ': a['read'], 'IMG': a['img'], 'BODY': body_html,
             'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}',
-            'NEXT': f'journal_{nxt["slug"]}.html', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_IMG': nxt['img'],
+            'NEXT': f'journal_{nxt["slug"]}', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_IMG': nxt['img'],
             'NEXT_DATE': nxt['date'], 'NEXT_CAT': esc(nxt['cat']),
-            'PREV': f'journal_{prv["slug"]}.html', 'PREV_TITLE': esc(prv['title']),
+            'PREV': f'journal_{prv["slug"]}', 'PREV_TITLE': esc(prv['title']),
         }))
 
 
 # ---------------------------------------------------------------- services
 def service_row(s, i):
     return (
-        f'      <a class="bl-row" href="{s["slug"]}.html" data-img="{s["img"]}" data-cursor-label="OPEN">'
+        f'      <a class="bl-row" href="{s["slug"]}" data-img="{s["img"]}" data-cursor-label="OPEN">'
         f'<span class="b-date tabular">{i + 1:02d}</span>'
         f'<span class="b-cat">{esc(s["chip"])}</span>'
         f'<span class="b-title">{esc(s["name"])}</span>'
@@ -430,7 +430,7 @@ def build_services(services):
     write('services.html', fill(read('services-template.html'), {
         'COUNT': n,
         'NAME_LI': ''.join(f'<li>{esc(s["name"])}</li>' for s in services),
-        'FEAT_FILE': f'{first["slug"]}.html', 'FEAT_IMG': first['img'], 'FEAT_FACT': esc(first['fact']),
+        'FEAT_FILE': f'{first["slug"]}', 'FEAT_IMG': first['img'], 'FEAT_FACT': esc(first['fact']),
         'FEAT_NAME': esc(first['name']), 'FEAT_DECK': esc(first['deck']),
         'ROWS': '\n'.join(service_row(s, i) for i, s in enumerate(services)),
     }))
@@ -448,8 +448,8 @@ def build_services(services):
             'TITLE': esc(s['title']), 'NAME': esc(s['name']), 'DECK': esc(s['deck']), 'CHIP': esc(s['chip']),
             'FACT': esc(s['fact']), 'PRICE': esc(s['price']), 'TIME': esc(s['time']), 'IMG': s['img'], 'BODY': body,
             'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}',
-            'NEXT': f'{nxt["slug"]}.html', 'NEXT_NAME': esc(nxt['name']), 'NEXT_IMG': nxt['img'], 'NEXT_CHIP': esc(nxt['chip']),
-            'PREV': f'{prv["slug"]}.html', 'PREV_NAME': esc(prv['name']),
+            'NEXT': f'{nxt["slug"]}', 'NEXT_NAME': esc(nxt['name']), 'NEXT_IMG': nxt['img'], 'NEXT_CHIP': esc(nxt['chip']),
+            'PREV': f'{prv["slug"]}', 'PREV_NAME': esc(prv['name']),
         }))
 
 

@@ -1,7 +1,7 @@
 /* KORVANE: contact: kinetic header drift, form validation, modals */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
-import { initInner } from './inner.js?v=20261231d';
+import { initInner } from './inner.js?v=20261231e';
 import { deliver, mailtoHref, FORM_EMAIL } from './forms.js';
 
 export function init() {
@@ -101,7 +101,7 @@ function initForm() {
     deliver('contact', subject, fields).then((how) => {
       const wait = Math.max(0, 900 - (Date.now() - started));
       setTimeout(() => {
-        if (how === 'sent') { clear(); location.assign('thank-you.html'); }
+        if (how === 'sent') { clear(); location.assign('thank-you'); }
         else modal.showEmail(mailtoHref(subject, fields));   // fields stay filled in until the email is really sent
       }, wait);
     });
