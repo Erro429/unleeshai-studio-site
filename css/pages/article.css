@@ -109,3 +109,14 @@
 .ar-col .ar-author-line { font-size: 15px; line-height: 1.6; max-width: 60ch; }
 .ar-author .ar-sign, .ar-side .bracket-label { white-space: normal; letter-spacing: 0.12em; line-height: 1.8; }
 body[data-page="article"] .bracket-label, body[data-page="article"] .in-strip, body[data-page="article"] .in-strip .gloss { color: var(--white); }
+
+/* Dec 31: tables in body copy (FAQ pages) and the FAQ page question line */
+.ar-table { overflow-x: auto; margin: 8px 0 12px; border-top: 1px solid var(--line-strong); }
+.ar-table table { width: 100%; min-width: 520px; border-collapse: collapse; font-size: clamp(15px, 1.1vw, 17px); line-height: 1.5; }
+.ar-table th, .ar-table td { padding: 14px 16px 14px 0; border-bottom: 1px solid var(--line); text-align: left; vertical-align: top; font-weight: 300; }
+.ar-table thead th { font-weight: 500; text-transform: uppercase; letter-spacing: 0.04em; font-size: 13px; }
+.ar-table tbody th { font-weight: 500; }
+.ar-col .fq-ask { font-size: 14px; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: -8px; }
+.ar-col .fq-more a { display: inline-flex; align-items: center; min-height: 44px; }
+.ar-col { min-width: 0; } /* a wide table scrolls inside its box instead of stretching the column */
+@media (max-width: 767px) { .ar-table table { min-width: 0; font-size: 14px; } .ar-table th, .ar-table td { padding: 12px 10px 12px 0; } .ar-table thead th { font-size: 11px; } }

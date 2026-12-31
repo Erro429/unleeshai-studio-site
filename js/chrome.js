@@ -101,7 +101,7 @@ export function mountMenu() {
       </div>
       <div class="ms-links">
         <a href="about.html" data-roll>About</a><a href="services.html" data-roll>Services</a><a href="work.html" data-roll>Work</a>
-        <a href="lab.html" data-roll>Labs</a><a href="blog.html" data-roll>Blog</a>
+        <a href="lab.html" data-roll>Labs</a><a href="blog.html" data-roll>Blog</a><a href="faq.html" data-roll>FAQ</a>
         <a href="contact.html" data-roll>Contact</a>
       </div>
       <div class="ms-chips">
@@ -212,6 +212,7 @@ export function mountFooter() {
           <a href="about.html" data-roll>about</a>
           <a href="contact.html" data-roll>contact</a>
           <a href="blog.html" data-roll>blog</a>
+          <a href="faq.html" data-roll>faq</a>
         </div>
       </div>
     </div>

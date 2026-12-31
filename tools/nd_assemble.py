@@ -42,6 +42,14 @@ def journal_cards(n=3):
     return '\n'.join(out)
 
 
+def faq_items():
+    # same source as faq.html and the faq-<slug>.html pages, so the short answers never disagree
+    return '\n'.join(
+        f'      <details data-nd-in{" open" if i == 0 else ""}><summary><h3>{esc(x["q"])}</h3></summary><p>{esc(x["answer"])}</p>'
+        f'<a class="nd-faq-more" href="{esc(x["slug"])}.html">Read the full answer<span class="sr-only">: {esc(x["q"])}</span> <span aria-hidden="true">&#8594;</span></a></details>'
+        for i, x in enumerate(load('faq.json')))
+
+
 def faq_schema(frag):
     # FAQPage JSON-LD built from the visible FAQ, so schema and page text cannot drift apart
     qa = re.findall(r'<summary><h3>(.*?)</h3></summary><p>(.*?)</p>', frag, re.S)
@@ -54,7 +62,7 @@ def faq_schema(frag):
 
 
 def fill(frag):
-    frag = frag.replace('<!-- nd:live-cards -->', live_cards()).replace('<!-- nd:journal-cards -->', journal_cards())
+    frag = frag.replace('<!-- nd:faq-items -->', faq_items()).replace('<!-- nd:live-cards -->', live_cards()).replace('<!-- nd:journal-cards -->', journal_cards())
     return frag + faq_schema(frag)
 
 

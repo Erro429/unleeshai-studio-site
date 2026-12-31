@@ -512,6 +512,10 @@ def llms(projects, articles):
         lines.append(f'- [{m["title"]}]({u}{m["path"]}): {m["desc"]}')
     lines += ['', '## Services', '']
     lines += [f'- [{s["name"]}]({u}/{s["slug"]}.html): {s["deck"]}' for s in load_services()]
+    faq_path = os.path.join(HERE, 'faq.json')
+    if os.path.exists(faq_path):
+        lines += ['', '## Questions buyers ask', '', f'- [Web design FAQ]({u}/faq.html): every question below on one page']
+        lines += [f'- [{x["q"]}]({u}/{x["slug"]}.html): {x["answer"]}' for x in json.loads(read(faq_path))]
     lines += ['', '## Live websites built by the studio', '']
     lines += [f'- [{s["title"]}]({abs_url("/" + s["case"] + ".html")}): {s["sector"]}. {s["line"]} Live site: {s["url"]}'
               for s in live_sites()]

@@ -146,3 +146,8 @@
   .nd-td-row { animation: none; }
   .nd-steps-list { --p: 1; }
 }
+
+/* Dec 31: each FAQ answer links to its own page */
+.nd-faq .nd-faq-more { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; margin: -12px 0 22px; font-size: 16px; text-decoration: underline; text-underline-offset: 5px; }
+.nd-faq .nd-faq-more:hover { text-decoration-thickness: 2px; }
+.nd-faq-all { margin: clamp(28px, 3vw, 44px) 0 0; }

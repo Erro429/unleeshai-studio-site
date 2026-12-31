@@ -7,10 +7,12 @@
   blog.html            <- tools/journal-template.html + tools/journal.json
   journal_<slug>.html  <- tools/article-template.html + tools/journal.json
   services.html        <- tools/services-template.html + tools/services.json
+  faq.html, faq-<slug>.html <- tools/faq-hub-template.html, tools/faq-template.html + tools/faq.json
   <slug>.html          <- tools/service-template.html  + tools/services.json
 
 Body copy in journal.json and services.json is a list of strings: '## ' and '### ' start a
-subheading, consecutive '- ' lines form a list, [text](url) is a link, anything else is a paragraph.
+subheading, consecutive '- ' lines form a list, consecutive '| ' lines form a table (first row is the
+header), [text](url) is a link, anything else is a paragraph.
 
 Run from anywhere: python tools/build.py
 """
@@ -73,6 +75,16 @@ def prose(blocks, pull='', fig=''):
                 items += f'<li>{rich(blocks[i][2:])}</li>'
                 i += 1
             out += f'      <ul class="ar-list">{items}</ul>\n'
+            continue
+        elif b.startswith('| '):
+            rows = []
+            while i < len(blocks) and blocks[i].startswith('| '):
+                rows.append([c.strip() for c in blocks[i].strip().strip('|').split('|')])
+                i += 1
+            th = ''.join(f'<th scope="col">{rich(c)}</th>' for c in rows[0])
+            tb = ''.join('<tr>' + f'<th scope="row">{rich(r[0])}</th>' + ''.join(f'<td>{rich(c)}</td>' for c in r[1:]) + '</tr>'
+                         for r in rows[1:])
+            out += f'      <div class="ar-table"><table><thead><tr>{th}</tr></thead><tbody>{tb}</tbody></table></div>\n'
             continue
         else:
             cls = ' class="ar-lead"' if paras == 0 else ''
@@ -281,6 +293,70 @@ def register_live_cases(live):
     seo.case_pages = lambda projects: concepts(projects) + live_case_seo(live)
 
 
+# ---------------------------------------------------------------- faq
+FAQ_UPDATED = ('December 31, 2026', '2026-12-31')  # visible "Last updated" line and dateModified in the schema
+
+
+def faq_items(faq):
+    return ''.join(f'      <h3>{esc(q)}</h3>\n      <p>{rich(a)}</p>\n' for q, a in faq)
+
+
+def build_faq(faqs):
+    n = len(faqs)
+    tpl = read('faq-template.html')
+    for i, x in enumerate(faqs):
+        nxt, prv = faqs[(i + 1) % n], faqs[(i - 1) % n]
+        write(f'{x["slug"]}.html', fill(tpl, {
+            'META_TITLE': esc(x['meta_title']), 'META_DESC': esc(x['meta_desc']), 'IMG': x['img'],
+            'H1': esc(x['h1']), 'LINE': esc(x['line']), 'Q': esc(x['q']), 'ANSWER': esc(x['answer']),
+            'BODY': prose(x['body']).replace('<p class="ar-lead">', '<p>'),  # the answer block above is the page lead
+            'FAQ': faq_items(x['faq']),
+            'LINKS': ''.join(f'<li><a href="{href}">{esc(text)}</a></li>' for text, href in x['links']),
+            'OTHERS': ''.join(f'<li><a href="{o["slug"]}.html">{esc(o["q"])}</a></li>' for o in faqs if o is not x),
+            'INDEX': f'{i + 1:02d}', 'COUNT': f'{n:02d}', 'UPDATED': FAQ_UPDATED[0], 'UPDATED_ISO': FAQ_UPDATED[1],
+            'NEXT': f'{nxt["slug"]}.html', 'NEXT_Q': esc(nxt['q']), 'NEXT_IMG': nxt['img'],
+            'PREV': f'{prv["slug"]}.html', 'PREV_Q': esc(prv['q']),
+        }))
+    items = ''.join(f'      <h2>{esc(x["q"])}</h2>\n      <p>{esc(x["answer"])}</p>\n'
+                    f'      <p class="fq-more"><a href="{x["slug"]}.html">Read the full answer<span class="sr-only">: {esc(x["q"])}</span></a></p>\n'
+                    for x in faqs)
+    write('faq.html', fill(read('faq-hub-template.html'), {
+        'META_TITLE': esc(FAQ_HUB['title']), 'META_DESC': esc(FAQ_HUB['desc']),
+        'COUNT': f'{n:02d}', 'UPDATED': FAQ_UPDATED[0], 'ITEMS': items}))
+
+
+FAQ_HUB = dict(title='Web Design FAQ: Cost, Timeline and Ownership | KORVANE',
+               desc='Straight answers to what buyers ask KORVANE first: website cost, build time, ownership, templates, '
+                    'Google rankings, AI answers and phones.')
+
+
+def faq_seo(faqs):
+    """Head tags and JSON-LD for faq.html and each faq-<slug>.html, in seo.py's (filename, page) shape."""
+    qa = lambda q, a: {'@type': 'Question', 'name': q, 'acceptedAnswer': {'@type': 'Answer', 'text': seo.plain(a)}}
+    hub_url = seo.abs_url('/faq.html')
+    og = seo.og_image('V21', 'faq')
+    pages = [('faq.html', dict(path='/faq.html', title=FAQ_HUB['title'], desc=FAQ_HUB['desc'], og=og, img_alt='KORVANE web design FAQ', graph=[
+        seo.org_node(), seo.website_node(),
+        seo.page_node('CollectionPage', hub_url, FAQ_HUB['title'], FAQ_HUB['desc'], seo.abs_url('/' + og),
+                      {'mainEntity': {'@id': hub_url + '#faq'}, 'dateModified': FAQ_UPDATED[1]}),
+        {'@type': 'FAQPage', '@id': hub_url + '#faq', 'mainEntity': [qa(x['q'], x['answer']) for x in faqs]},
+        seo.crumbs(hub_url, [('FAQ', '/faq.html')])]))]
+    for x in faqs:
+        path = f'/{x["slug"]}.html'
+        url = seo.abs_url(path)
+        og = seo.og_image(x['img'], x['slug'])
+        faq = {'@type': 'FAQPage', '@id': url + '#faq',
+               'mainEntity': [qa(x['q'], x['answer'])] + [qa(q, a) for q, a in x['faq']]}
+        graph = [seo.org_node(), seo.website_node(),
+                 seo.page_node('WebPage', url, x['meta_title'], x['meta_desc'], seo.abs_url('/' + og),
+                               {'mainEntity': {'@id': url + '#faq'}, 'dateModified': FAQ_UPDATED[1],
+                                'author': {'@id': seo.ORG_ID}}),
+                 faq, seo.crumbs(url, [('FAQ', '/faq.html'), (x['q'], path)])]
+        pages.append((f'{x["slug"]}.html', dict(path=path, title=x['meta_title'], desc=x['meta_desc'], og=og, graph=graph,
+                                                img_alt=f'{x["q"]} Answered by KORVANE')))
+    return pages
+
+
 # ---------------------------------------------------------------- journal
 def journal_row(a, i):
     return (
@@ -387,6 +463,10 @@ def main():
     if os.path.exists(os.path.join(HERE, 'services.json')):
         build_services(json.loads(read('services.json')))
     register_live_cases(live)
+    faqs = json.loads(read('faq.json'))
+    build_faq(faqs)
+    with_live = seo.case_pages
+    seo.case_pages = lambda projects: with_live(projects) + faq_seo(faqs)
     seo.main()       # head tags, JSON-LD, sitemap, robots, llms.txt
     imgattrs.main()  # alt text and intrinsic width/height on every <img>: always last
 
