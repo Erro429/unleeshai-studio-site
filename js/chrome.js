@@ -51,17 +51,20 @@ export function mountHeader() {
   header.className = 'site-header';
   header.innerHTML = `
     <div class="h-bar">
-      <a class="h-logo" href="index.html" aria-label="${BRAND} home">${BRAND}</a>
+      <a class="h-logo" href="index.html" aria-label="${BRAND} home"><i class="h-mark" aria-hidden="true"></i>${BRAND}</a>
       <nav class="h-links" aria-label="Primary">
+        <span class="h-glide" aria-hidden="true"></span>
         <a href="services.html">Services</a>
         <a href="work.html">Work</a>
         <a href="index.html#pricing">Pricing</a>
         <a href="about.html">About</a>
       </nav>
-      <a class="h-cta" href="contact.html#brief">Contact</a>
+      <a class="h-cta" href="contact.html#brief"><span class="h-cta-l">Start a project</span><span class="h-cta-s">Contact</span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg></a>
       <button class="h-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>`;
   document.body.prepend(header);
+  initHeaderLinks(header);
+  initHeaderScroll(header);
   // keyboard users jump past the header and menu straight to the page
   const main = document.querySelector('main');
   if (main) {
@@ -75,6 +78,49 @@ export function mountHeader() {
       main.focus({ preventScroll: true });
     });
   }
+}
+
+/* current page gets aria-current; a soft pill glides to the hovered link and rests on the current one */
+function initHeaderLinks(header) {
+  const nav = header.querySelector('.h-links');
+  const glide = nav.querySelector('.h-glide');
+  const links = [...nav.querySelectorAll('a')];
+  const here = location.pathname.split('/').pop() || 'index.html';
+  const current = links.find((a) => a.getAttribute('href') === here) || null;
+  if (current) current.setAttribute('aria-current', 'page');
+  const moveTo = (a) => {
+    if (!a) { glide.style.opacity = '0'; return; }
+    glide.style.width = `${a.offsetWidth}px`;
+    glide.style.transform = `translateX(${a.offsetLeft}px)`;
+    glide.style.opacity = '1';
+  };
+  links.forEach((a) => {
+    a.addEventListener('mouseenter', () => moveTo(a));
+    a.addEventListener('focus', () => moveTo(a));
+  });
+  nav.addEventListener('mouseleave', () => moveTo(current));
+  nav.addEventListener('focusout', (e) => { if (!nav.contains(e.relatedTarget)) moveTo(current); });
+  // fonts change link widths, so place the resting pill once they are in
+  document.fonts.ready.then(() => { glide.classList.add('no-anim'); moveTo(current); requestAnimationFrame(() => glide.classList.remove('no-anim')); });
+}
+
+/* tuck the bar away while reading down, bring it back on any scroll up */
+function initHeaderScroll(header) {
+  let last = window.scrollY;
+  let ticking = false;
+  const update = () => {
+    ticking = false;
+    const y = window.scrollY;
+    const menuOpen = document.querySelector('.h-burger.is-open');
+    const hide = y > 240 && y > last + 2 && !menuOpen && !header.contains(document.activeElement);
+    if (hide) header.classList.add('is-tucked');
+    else if (y < last - 2 || y <= 240 || menuOpen) header.classList.remove('is-tucked');
+    header.classList.toggle('is-scrolled', y > 24);
+    last = y;
+  };
+  window.addEventListener('scroll', () => { if (!ticking) { ticking = true; requestAnimationFrame(update); } }, { passive: true });
+  header.addEventListener('focusin', () => header.classList.remove('is-tucked'));
+  update();
 }
 
 /* ---------------- menu overlay ---------------- */

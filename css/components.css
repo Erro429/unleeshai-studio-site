@@ -47,6 +47,11 @@
   font-size: clamp(48px, min(7vw, 11vh), 120px); letter-spacing: -0.02em; line-height: 0.9;   /* 11vh keeps six items on a short laptop screen */
   text-transform: uppercase;
 }
+@media (max-width: 599px) {
+  /* label above the word so long words like SERVICES fit a phone */
+  .menu-nav a { flex-direction: column; gap: 4px; padding: 6px 0; }
+  .menu-nav .m-word { font-size: clamp(34px, 10.5vw, 56px); }
+}
 .menu-preview {
   position: fixed; width: 260px; height: 340px; top: 0; left: 0;
   border-radius: 2px; overflow: hidden; pointer-events: none;
