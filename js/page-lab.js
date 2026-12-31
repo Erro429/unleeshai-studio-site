@@ -1,7 +1,7 @@
 /* KORVANE: labs: rendered grid, Flip filtering, captioned lightbox */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
-import { initInner } from './inner.js';
+import { initInner } from './inner.js?v=20261231c';
 
 const CATS = {
   all: 'ALL',

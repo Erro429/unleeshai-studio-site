@@ -1,7 +1,7 @@
 /* KORVANE: contact: kinetic header drift, form validation, modals */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
-import { initInner } from './inner.js';
+import { initInner } from './inner.js?v=20261231c';
 import { deliver, mailtoHref, FORM_EMAIL } from './forms.js';
 
 export function init() {

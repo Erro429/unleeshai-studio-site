@@ -1,6 +1,6 @@
 /* KORVANE: work detail: sticky stacks, framed page scroller, next-case parallax */
 import { reducedMotion } from './core.js';
-import { initInner } from './inner.js';
+import { initInner } from './inner.js?v=20261231c';
 
 export function init() {
   initInner();

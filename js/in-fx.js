@@ -1,6 +1,8 @@
 /* KORVANE: internal-page graphics, in the home page's language (dot-matrix, dust, light)
    but built as their own pieces. FAQ pages opt out by file name.
-   - hero dot panel: an LED grid over the hero plate, lit by the pointer or a slow scan
+   - hero sculpture: a 3D object drawn in dots (shape per page type) that assembles,
+     tilts toward the pointer and scatters as the body scrolls over it
+   - signal bands: dot-matrix pulse strips between body sections, driven by scroll speed
    - dust: a few drifting motes that part around the pointer and streak with scroll speed
    - section numbers: dot-matrix 01, 02... that decode as each article heading arrives
    - section map: the article's headings as a live list in the sticky sidebar
@@ -15,7 +17,8 @@ export function initFx() {
   if (file.startsWith('faq')) return;
   initSectionMap();          // useful with motion off too
   if (reducedMotion) return;
-  initHeroPanel();
+  initHeroSculpture();
+  initSignalBands();
   initDust();
   initSectionNumbers();
   initHalftone();
@@ -45,53 +48,157 @@ function fitCanvas(canvas, w, h) {
   return ctx;
 }
 
-/* ---------- hero: LED dot panel ---------- */
-function initHeroPanel() {
+/* ---------- hero: 3D dot sculpture ---------- */
+function shapeFor() {
+  const page = document.body.dataset.page;
+  const file = location.pathname.split('/').pop();
+  if (file.startsWith('case-') || page === 'work' || page === 'project') return 'lattice';
+  if (page === 'service' || page === 'services') return 'torus';
+  if (page === 'blog' || page === 'article') return 'wave';
+  if (page === 'lab') return 'helix';
+  return 'sphere';
+}
+
+/* points on a unit-ish shape, centred on 0 */
+function shapePoints(kind, n) {
+  const pts = [];
+  const golden = Math.PI * (3 - Math.sqrt(5));
+  for (let i = 0; i < n; i++) {
+    const u = i / n;
+    if (kind === 'sphere') {
+      const y = 1 - 2 * u; const r = Math.sqrt(1 - y * y); const t = golden * i;
+      pts.push([Math.cos(t) * r, y, Math.sin(t) * r]);
+    } else if (kind === 'torus') {
+      const a = (i % 60) / 60 * 6.2832; const b = Math.floor(i / 60) / (n / 60) * 6.2832;
+      pts.push([(1 + 0.38 * Math.cos(a)) * Math.cos(b) * 0.8, 0.38 * Math.sin(a) * 0.8, (1 + 0.38 * Math.cos(a)) * Math.sin(b) * 0.8]);
+    } else if (kind === 'lattice') {
+      const side = Math.round(Math.cbrt(n)); const k = i % (side ** 3);
+      const x = k % side; const y = Math.floor(k / side) % side; const z = Math.floor(k / side / side);
+      const f = (v) => (v / (side - 1) - 0.5) * 1.5;
+      pts.push([f(x), f(y), f(z)]);
+    } else if (kind === 'wave') {
+      const side = Math.round(Math.sqrt(n)); const x = (i % side) / (side - 1) - 0.5; const z = Math.floor(i / side) / (side - 1) - 0.5;
+      pts.push([x * 2.2, 0, z * 2.2]);
+    } else { // helix: two strands with rungs
+      const t = u * 6.2832 * 3; const strand = i % 2 ? Math.PI : 0;
+      pts.push([Math.cos(t + strand) * 0.55, u * 2.2 - 1.1, Math.sin(t + strand) * 0.55]);
+    }
+  }
+  return pts;
+}
+
+function initHeroSculpture() {
   const hero = document.querySelector('.in-hero');
   if (!hero) return;
   const canvas = document.createElement('canvas');
-  canvas.className = 'fx-panel';
+  canvas.className = 'fx-sculpt';
   canvas.setAttribute('aria-hidden', 'true');
-  const scrim = hero.querySelector('.in-scrim');
-  (scrim || hero.firstElementChild).after(canvas);
+  (hero.querySelector('.in-scrim') || hero.firstElementChild).after(canvas);
 
-  const CELL = 16;
-  let ctx; let W = 0; let H = 0;
-  const resize = () => { W = hero.clientWidth; H = hero.clientHeight; ctx = fitCanvas(canvas, W, H); };
+  const kind = shapeFor();
+  const N = FINE ? 1400 : 700;
+  const home = shapePoints(kind, N);
+  const pts = home.map(([x, y, z]) => ({ x, y, z, sx: (Math.random() - 0.5) * 8, sy: (Math.random() - 0.5) * 8, sz: (Math.random() - 0.5) * 8 }));
+  let ctx; let W = 0; let H = 0; let cx = 0; let cy = 0; let R = 0; let dim = 1;
+  const resize = () => {
+    W = hero.clientWidth; H = hero.clientHeight; ctx = fitCanvas(canvas, W, H);
+    const wide = W > 900;
+    cx = wide ? W * 0.7 : W * 0.5; cy = wide ? H * 0.46 : H * 0.36;
+    R = wide ? Math.min(W, H) * 0.3 : W * 0.38;
+    dim = wide ? 1 : 0.6;   // phones: the text sits over the shape, so keep it softer
+  };
   resize();
   new ResizeObserver(resize).observe(hero);
 
-  const ptr = { x: -9999, y: -9999, tx: -9999, ty: -9999, on: false };
+  const tilt = { x: 0, y: 0, tx: 0, ty: 0 };
+  const mouse = { x: -9999, y: -9999 };
   if (FINE) {
     hero.addEventListener('pointermove', (e) => {
       const r = hero.getBoundingClientRect();
-      ptr.tx = e.clientX - r.left; ptr.ty = e.clientY - r.top;
-      if (!ptr.on) { ptr.x = ptr.tx; ptr.y = ptr.ty; ptr.on = true; }
+      mouse.x = e.clientX - r.left; mouse.y = e.clientY - r.top;
+      tilt.tx = (mouse.y / H - 0.5) * 0.9; tilt.ty = (mouse.x / W - 0.5) * 1.2;
     });
-    hero.addEventListener('pointerleave', () => { ptr.on = false; });
+    hero.addEventListener('pointerleave', () => { mouse.x = -9999; tilt.tx = 0; tilt.ty = 0; });
   }
 
-  let glow = 0;   // eases between scan mode and pointer mode
+  const born = performance.now();
   loopWhileVisible(hero, (t) => {
-    if (scrollY > H * 1.05) return;   // the sticky hero is fully covered by the body
-    ptr.x += (ptr.tx - ptr.x) * 0.12;
-    ptr.y += (ptr.ty - ptr.y) * 0.12;
-    glow += ((ptr.on ? 1 : 0) - glow) * 0.06;
+    const cover = Math.min(1, scrollY / H);     // 0 at the top, 1 once the body covers the hero
+    if (cover >= 1) return;
+    const build = Math.min(1, (t - born) / 2200);
+    const join = (1 - Math.pow(1 - build, 3)) * (1 - cover * cover);  // assemble, then scatter on scroll
+    tilt.x += (tilt.tx - tilt.x) * 0.05; tilt.y += (tilt.ty - tilt.y) * 0.05;
+    const ry = t * 0.00018 + tilt.y; const rx = -0.35 + tilt.x;
+    const cyR = Math.cos(ry); const syR = Math.sin(ry); const cxR = Math.cos(rx); const sxR = Math.sin(rx);
     ctx.clearRect(0, 0, W, H);
     ctx.fillStyle = '#fff';
-    const scanX = ((t * 0.00006) % 1.4 - 0.2) * W;   // a soft vertical band crossing every ~23s
-    const R = 190;
-    for (let y = CELL / 2; y < H; y += CELL) {
-      for (let x = CELL / 2; x < W; x += CELL) {
-        const dx = x - ptr.x; const dy = y - ptr.y;
-        const lit = glow * Math.max(0, 1 - Math.sqrt(dx * dx + dy * dy) / R);
-        const scan = (1 - glow) * Math.max(0, 1 - Math.abs(x - scanX) / 140) * (0.55 + 0.45 * Math.sin(y * 0.05 + t * 0.002));
-        const a = Math.max(lit, scan * 0.6);
-        if (a < 0.03) continue;
-        ctx.globalAlpha = a * 0.55;
-        ctx.beginPath();
-        ctx.arc(x, y, 0.6 + a * 2.2, 0, 6.2832);
-        ctx.fill();
+    for (let i = 0; i < N; i++) {
+      const p = pts[i];
+      let { x, y, z } = p;
+      if (kind === 'wave') y = Math.sin(x * 3 + t * 0.0015) * 0.18 + Math.cos(z * 4 + t * 0.001) * 0.12;
+      x = p.sx + (x - p.sx) * join; y = p.sy + (y - p.sy) * join; z = p.sz + (z - p.sz) * join;
+      const x1 = x * cyR - z * syR; const z1 = x * syR + z * cyR;
+      const y2 = y * cxR - z1 * sxR; const z2 = y * sxR + z1 * cxR;
+      const persp = 2.6 / (2.6 + z2);
+      let px = cx + x1 * R * persp; let py = cy + y2 * R * persp;
+      const dx = px - mouse.x; const dy = py - mouse.y; const d2 = dx * dx + dy * dy;
+      if (d2 < 6400) { const f = (1 - d2 / 6400) * 22 / (Math.sqrt(d2) || 1); px += dx * f; py += dy * f; }
+      const depth = (1 - z2) * 0.5;               // nearer dots are brighter and bigger
+      ctx.globalAlpha = Math.max(0.08, Math.min(1, 0.25 + depth * 0.75)) * (0.35 + 0.65 * join) * dim;
+      const s = 0.8 + depth * 1.6 * persp;
+      ctx.fillRect(px - s / 2, py - s / 2, s, s);
+    }
+    ctx.globalAlpha = 1;
+  });
+}
+
+/* ---------- signal bands: dot-matrix pulse strips between sections ---------- */
+function initSignalBands() {
+  const body = document.querySelector('.in-body');
+  if (!body) return;
+  const kids = [...body.children].filter((el) => !el.matches('.in-strip, script, .fx-band'));
+  const cta = body.querySelector('.in-cta');
+  const spots = new Set();
+  if (kids[1]) spots.add(kids[1]);                       // after the opening section
+  if (kids.length > 4) spots.add(kids[Math.floor(kids.length / 2)]);
+  if (cta) spots.add(cta);                               // lead-in to the closing band
+  [...spots].slice(0, 3).forEach((el) => {
+    const band = document.createElement('div');
+    band.className = 'fx-band';
+    band.setAttribute('aria-hidden', 'true');
+    band.innerHTML = '<canvas></canvas>';
+    el.before(band);
+    drawBand(band, band.firstElementChild);
+  });
+}
+
+function drawBand(band, canvas) {
+  const CELL = 9;
+  let ctx; let W = 0; let H = 0;
+  const resize = () => { W = band.clientWidth; H = band.clientHeight; ctx = fitCanvas(canvas, W, H); };
+  resize();
+  new ResizeObserver(resize).observe(band);
+  let lastY = scrollY; let energy = 0;
+  const seed = Math.random() * 100;
+  loopWhileVisible(band, (t) => {
+    const y = scrollY;
+    energy += (Math.min(1, Math.abs(y - lastY) / 40) - energy) * 0.08;
+    lastY = y;
+    const r = band.getBoundingClientRect();
+    const mid = 1 - Math.min(1, Math.abs(r.top + H / 2 - innerHeight / 2) / (innerHeight / 2));  // peaks mid-screen
+    ctx.clearRect(0, 0, W, H);
+    ctx.fillStyle = '#fff';
+    const rows = Math.floor(H / CELL);
+    for (let x = CELL / 2, c = 0; x < W; x += CELL, c++) {
+      const edge = Math.min(1, Math.min(x, W - x) / (W * 0.18));
+      const n = Math.sin(c * 0.21 + t * 0.0021 + seed) * 0.5 + Math.sin(c * 0.057 - t * 0.0013) * 0.35 + Math.sin(c * 0.6 + t * 0.004) * 0.15;
+      const amp = (0.18 + 0.5 * mid + 0.45 * energy) * edge;
+      const lit = Math.round(Math.abs(n) * amp * rows);
+      for (let k = 0; k < rows; k++) {
+        const fromMid = Math.abs(k - (rows - 1) / 2);
+        const on = fromMid <= lit / 2;
+        ctx.globalAlpha = on ? 0.35 + 0.65 * (1 - fromMid / (rows / 2)) : 0.07;
+        ctx.beginPath(); ctx.arc(x, k * CELL + CELL / 2, on ? 1.7 : 1, 0, 6.2832); ctx.fill();
       }
     }
     ctx.globalAlpha = 1;
@@ -109,10 +216,10 @@ function initDust() {
   resize();
   addEventListener('resize', resize);
 
-  const N = FINE ? 70 : 32;
+  const N = FINE ? 110 : 45;
   const motes = Array.from({ length: N }, () => ({
     x: Math.random() * W, y: Math.random() * H,
-    r: 0.5 + Math.random() * 1.3, a: 0.12 + Math.random() * 0.4,
+    r: 0.6 + Math.random() * 1.6, a: 0.2 + Math.random() * 0.5,
     vx: (Math.random() - 0.5) * 0.12, vy: -0.08 - Math.random() * 0.22,
   }));
   const ptr = { x: -9999, y: -9999 };

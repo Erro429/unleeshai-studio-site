@@ -1,7 +1,7 @@
 /* KORVANE: about page: horizontal service cards, process stage, registry previews */
 import { reducedMotion } from './core.js';
 import { icon } from './icons.js';
-import { initInner, initRowPreview } from './inner.js';
+import { initInner, initRowPreview } from './inner.js?v=20261231c';
 
 export function init() {
   initInner();

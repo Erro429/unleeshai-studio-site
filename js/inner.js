@@ -2,7 +2,7 @@
    cursor previews, accordion, parallax bands, live clock. Every page module
    calls initInner() first, then adds its own pieces. */
 import { reducedMotion, revealChars, lenis } from './core.js';
-import { initFx } from './in-fx.js';
+import { initFx } from './in-fx.js?v=20261231c';
 
 export function initInner() {
   initHero();
