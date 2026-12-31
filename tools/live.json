@@ -463,5 +463,365 @@
         "journal_what-is-a-sales-funnel.html"
       ]
     ]
+  },
+  {
+    "slug": "dental-partner",
+    "status": "Preview",
+    "url": "https://trufit-lp.38.80.122.178.sslip.io/",
+    "host": "trufit-lp preview",
+    "title": "Dental Partner Landing Page",
+    "sector": "Dental · B2B Partners",
+    "desc": "A partner-recruitment landing page that asks dental and orthodontic practices to sell custom sports mouthguards made from the scans they already take: two programs, a margin calculator and a partner form.",
+    "built": [
+      "Landing page",
+      "B2B offer",
+      "Margin calculator",
+      "Partner form"
+    ],
+    "case": "case-b2b-landing-page",
+    "keyword": "b2b landing page",
+    "meta_title": "B2B Landing Page Example: Dental Partners | KORVANE",
+    "meta_desc": "A B2B landing page KORVANE built to recruit dental practices into a mouthguard partner program: two programs, a margin calculator and a partner form.",
+    "h1": "B2B landing page for a dental partner program",
+    "line": "One page that asks dental and orthodontic practices to turn the scans they already take into a product they can sell.",
+    "answer": "This B2B landing page is a KORVANE build for a maker of custom sports mouthguards. It recruits dental and orthodontic practices, and groups of practices, into two partner programs. The page shows the gap in plain terms, explains the three steps, lets a practice work out its own margin and ends with a short partner form.",
+    "feat_alt": "Two program cards side by side, one for practices that resell mouthguards and one for groups that send patients for scans",
+    "body": [
+      "## Who is this B2B landing page for?",
+      "The client makes custom sports mouthguards from a digital scan of the teeth. Many dental practices already take those scans every day. This page asks them to become partners.",
+      "The reader is a dentist, an orthodontist or the person who runs a group of practices. They are busy, they know their own numbers and they have heard a lot of pitches. The page has to make the case quickly, with figures they can check.",
+      "## What is on the page?",
+      "- A short opening that names the offer and the two ways to start",
+      "- A before and after section: what happens today when a patient asks for a mouthguard, and what changes with the program",
+      "- Three steps: send the scan, the client makes the guard, the practice ships it",
+      "- Two program cards, one for practices that resell and one for larger groups that send patients for scans",
+      "- A calculator where a practice enters its own volume and sees its monthly and yearly margin",
+      "- A paper-style order slip, an FAQ and a partner form",
+      "- A sticky button on phones, so the form is one tap away from any section",
+      "## How was it built?",
+      "The page runs on Next.js with no other runtime libraries. Behind it plays a bright sports film where one sport turns into the next. KORVANE made that film with AI and edited it into a loop. Visitors who turn off motion on their device, or save data, see a still frame instead.",
+      "All body text has strong contrast, every button is at least 44 pixels tall, and the content still reads with JavaScript switched off.",
+      "## Why does a B2B offer need its own landing page?",
+      "A partner program asks a business to change how it works, so the reader wants detail before they say yes. A general website spreads that detail across many pages. One page can walk a practice from the problem to its own numbers to a form, in that order, with one clear next step."
+    ],
+    "faq": [
+      [
+        "What makes a good B2B landing page?",
+        "A good B2B landing page names one offer, shows the buyer what changes for their business and gives them numbers they can check. It answers the questions a careful buyer asks before a call, then offers one clear next step. In this build, that step is a short partner form."
+      ],
+      [
+        "Should a B2B landing page include a calculator?",
+        "When the offer is about money, yes. A calculator lets the buyer put in their own figures and see their own result, which they trust more than a claim. Keep it to one or two inputs, show the answer at once and make sure the page still makes sense without it."
+      ],
+      [
+        "How long should a B2B landing page be?",
+        "Long enough to answer the questions a buyer has before they act. A partner program needs the problem, the steps, the programs, the numbers and an FAQ. A simple offer needs less. Cut anything that does not help the reader decide, and keep the form one tap away on phones."
+      ],
+      [
+        "Can a landing page recruit partners instead of customers?",
+        "Yes. The structure is the same: a clear offer, proof it works, the steps and one next action. What changes is the reader. A partner thinks about margin, workload and the risk to their own business, so the page should answer those three things directly and early."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "sales funnels",
+        "sales-funnels.html"
+      ],
+      [
+        "landing page or website: which you need",
+        "journal_landing-page-vs-website.html"
+      ]
+    ]
+  },
+  {
+    "slug": "ad-agency",
+    "status": "Preview",
+    "url": "https://spotlight-lp.38.80.122.178.sslip.io/",
+    "host": "spotlight-lp preview",
+    "title": "Ad Agency Landing Page",
+    "sector": "Marketing · Paid Social",
+    "desc": "A one-page site for a paid social agency that works with direct-to-consumer founders, staged like a theatre show: a spotlight that follows the cursor, six money leaks, the results and one offer of a free recorded audit.",
+    "built": [
+      "Landing page",
+      "Concept art direction",
+      "Scroll film",
+      "Single CTA"
+    ],
+    "case": "case-agency-landing-page",
+    "keyword": "agency landing page",
+    "meta_title": "Agency Landing Page Example: Paid Social | KORVANE",
+    "meta_desc": "An agency landing page KORVANE built for a paid social agency: a theatre concept, a cursor spotlight, six money leaks and one free audit offer.",
+    "h1": "Agency landing page for a paid social agency",
+    "line": "A landing page for an agency that runs Meta ads for direct-to-consumer brands, staged like a theatre show.",
+    "answer": "This agency landing page is a KORVANE build for a paid social agency that runs Meta ads for direct-to-consumer founders. The page is staged like a show in acts: the house lights go down, a spotlight follows the cursor, then the page walks through six ways ad accounts waste money and ends with one offer, a free recorded audit.",
+    "feat_alt": "Six cream cards on a dark stage, each naming one way an ad account wastes money",
+    "body": [
+      "## What does this agency do?",
+      "The client runs paid social ads, mostly on Meta, for founders who sell straight to consumers. Their buyers already spend on ads. Their worry is that the money goes out and the sales do not come back.",
+      "So the page talks about that worry first, and about the agency second.",
+      "## How does the agency landing page work?",
+      "The page is built as a show in acts. Each act does one job.",
+      "- An opening where the house lights dim and a spotlight sweeps across, then opens like an iris",
+      "- A hero where the spotlight follows the visitor's cursor across a dark stage scattered with ad metrics",
+      "- Six leaks: the common ways ad accounts lose money, one card each",
+      "- A mixing board that shows how the agency runs an account, one fader per area",
+      "- A receipts ledger with the results the agency can show",
+      "- Client quotes set as backstage passes",
+      "- An audit card styled like a video player, then a bright finale",
+      "## Why only one call to action?",
+      "Every button on the page asks for the same thing: a free three-minute audit, recorded on video by the founder. There is no form and no booking calendar. That matches how the agency already sells, and it keeps the decision small for the visitor.",
+      "One offer repeated on every screen is easier to say yes to than a menu of choices.",
+      "## How was it built?",
+      "It is plain HTML, CSS and JavaScript with no build step. A film plays behind the page and moves with the scroll. Visitors who ask their device for less motion get a still image and the same words."
+    ],
+    "faq": [
+      [
+        "What should an agency landing page include?",
+        "An agency landing page should open with the buyer's problem, show how the agency fixes it, prove it with real results and end with one next step. Skip the long list of services. A buyer wants to know you understand their problem before they care how many things you can do."
+      ],
+      [
+        "Why use a free audit as the offer?",
+        "A free audit lets a buyer see the agency's thinking on their own account before they pay anything. It is a small ask, so more people say yes, and the agency starts the relationship by being useful. It only works when the audit is real and specific to that buyer."
+      ],
+      [
+        "Can a theme like a theatre show hurt a landing page?",
+        "It can if the theme hides the message. Here every act still has a plain heading and plain text, and the theme only sets the mood around it. A visitor who ignored every effect would still read the problem, the method, the proof and the offer, in that order."
+      ],
+      [
+        "Does an agency landing page need a contact form?",
+        "Not always. A form is one way to start, but some buyers prefer a single link or button. This agency sells through a free recorded audit, so every button leads there. Pick the step your buyers already take, and remove anything that asks them for more than that."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "website design",
+        "website-design.html"
+      ],
+      [
+        "what a sales funnel is",
+        "journal_what-is-a-sales-funnel.html"
+      ]
+    ]
+  },
+  {
+    "slug": "bookkeeping",
+    "status": "Preview",
+    "url": "https://nlcfo-lp.38.80.122.178.sslip.io/",
+    "host": "nlcfo-lp preview",
+    "title": "Bookkeeping Service Landing Page",
+    "sector": "Finance · Bookkeeping",
+    "desc": "A landing page for a monthly bookkeeping service for owner-led businesses: three plans priced up front, the monthly scope in a table, a page for each common question and a free one-page breakdown instead of a sales call.",
+    "built": [
+      "Landing page",
+      "Pricing plans",
+      "FAQ pages",
+      "Lead offer"
+    ],
+    "case": "case-service-landing-page",
+    "keyword": "service landing page",
+    "meta_title": "Service Landing Page Example: Bookkeeping | KORVANE",
+    "meta_desc": "A service landing page KORVANE built for a bookkeeping firm: three plans priced up front, the monthly scope in a table and a free breakdown offer.",
+    "h1": "Service landing page for a bookkeeping firm",
+    "line": "A landing page for a monthly bookkeeping service, written for owners who are tired of doing the books at night.",
+    "answer": "This service landing page is a KORVANE build for a bookkeeping firm that keeps the books for owner-led businesses every month. It shows three plans with their prices up front, sets out what each plan covers, answers common questions on their own pages and offers a free one-page breakdown by email instead of a call.",
+    "feat_alt": "Three pricing cards for the bookkeeping plans, each with its monthly price and what it includes",
+    "body": [
+      "## Who is the page for?",
+      "The reader owns a business and is doing the books themselves, is months behind, or has just lost a bookkeeper. They want the problem gone, and they want to know the cost before they talk to anyone.",
+      "## What is on this service landing page?",
+      "- An opening that names the problem in the owner's own words",
+      "- Three common situations, so each reader finds their own",
+      "- A table of what the firm handles every month and which plan each item starts on",
+      "- A section on the complex work cheaper services hand back, such as sales tax across states and inventory",
+      "- Catch up, cleanup and ongoing options for books in any state",
+      "- Three plans priced up front, with paid extras listed separately",
+      "- An FAQ, with a full page for each of five common questions",
+      "- A form for a free one-page breakdown, and a sticky button on phones",
+      "## Why show the prices?",
+      "Owners shopping for bookkeeping compare on price early. A page that hides the price forces a call just to find it out, and many people never make that call. Showing the plans up front lets a reader rule the firm in, then ask for the breakdown when they are ready.",
+      "## How was it built?",
+      "It is a static page with no build step, so it loads fast and costs little to host. A short film plays behind the opening. The copy follows the client's own rules: no dashes, no jargon and an offer to send something useful instead of asking for a call. Every fact on it comes from the client's own answers to our questionnaire."
+    ],
+    "faq": [
+      [
+        "What makes a service landing page convert?",
+        "A service landing page converts when the reader sees their own problem, understands what they get and knows the price before they have to talk to anyone. Then one small next step, such as a free breakdown sent by email, lets them move forward without the pressure of a sales call."
+      ],
+      [
+        "Should a service business show prices on its landing page?",
+        "Usually, yes. Buyers compare on price early, and a hidden price makes them leave or call just to ask. Showing starting prices, and what each plan covers, filters out poor fits and builds trust with good ones. Extras can be listed separately so the main plans stay simple."
+      ],
+      [
+        "Why give common questions their own pages?",
+        "A page for each question can answer it in full and be found in search on its own. Someone searching for that question lands on the answer, with the service one click away. The landing page keeps the short answers and links to the full ones for readers who want more."
+      ],
+      [
+        "Is a free breakdown better than a call as the next step?",
+        "For many buyers, yes. A call feels like a commitment, while a free one-page breakdown feels like help. The buyer gets something useful, and the business gets an email and a warmer lead. Buyers who want to talk can still ask for a call once they have read it."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "SEO for small businesses",
+        "seo-services.html"
+      ],
+      [
+        "how much a website costs",
+        "journal_how-much-does-a-website-cost.html"
+      ]
+    ]
+  },
+  {
+    "slug": "land-first-light",
+    "status": "Preview",
+    "url": "https://firstlight-lp.38.80.122.178.sslip.io/",
+    "host": "firstlight-lp preview",
+    "title": "Scroll Film Landing Page",
+    "sector": "Real Estate · Land Sales",
+    "desc": "A one-page site for an owner-financed land seller where the whole page sits on a sunrise film that plays as you scroll, from night to first light, with every claim taken from the client's live site.",
+    "built": [
+      "Landing page",
+      "Scroll film",
+      "Brand story",
+      "Lead path"
+    ],
+    "case": "case-scroll-animation-landing-page",
+    "keyword": "scroll animation landing page",
+    "meta_title": "Scroll Animation Landing Page Example | KORVANE",
+    "meta_desc": "A scroll animation landing page KORVANE built for a Florida land seller: a sunrise film that plays as you scroll, with the offer told in six short acts.",
+    "h1": "Scroll animation landing page for a Florida land seller",
+    "line": "A landing page where a sunrise plays as you scroll, for a company that sells Florida land on owner financing.",
+    "answer": "This scroll animation landing page is a KORVANE build for the Florida land seller behind our land company brand site. A sunrise film sits behind the whole page and moves forward as the visitor scrolls, from night over pine flats to full sun. Over it, six short acts explain the offer and lead to the land listings.",
+    "feat_alt": "Four numbered cards over a dawn road, showing the steps from browsing land to walking it",
+    "body": [
+      "## What does this landing page do?",
+      "The client already had a full brand site, which we also built. This page is a shorter way in: one scroll that tells the story of buying land with them and sends people to the listings.",
+      "## How does this scroll animation landing page work?",
+      "The whole page sits on one film of a Florida sunrise. As the visitor scrolls down, the film plays forward, so the sky gets lighter section by section. Scroll back up and it plays in reverse. The sections float over the film on see-through backgrounds, so the land stays in view the whole way.",
+      "- An opening loader styled as first light, with fireflies in the hero",
+      "- The old way: the usual fees of a land purchase, set against one flat fee",
+      "- Four steps from browsing to walking your land",
+      "- The option to swap one lot for another",
+      "- The two counties the company sells in",
+      "- A short quote from the founder, then a full-sun finale",
+      "## Why tell the offer in acts?",
+      "Owner financing is new to most buyers, and a wall of text puts them off. Short acts, each with one idea, let the reader take it in a piece at a time while the film carries them forward. Every fact on the page comes from the client's live site, so the story never promises more than the business does.",
+      "## How was it built?",
+      "It is plain HTML, CSS and JavaScript with no build step. KORVANE made the sunrise film with AI and encoded it so it moves smoothly with the scroll. Visitors who ask their device for less motion get a still frame and the same text."
+    ],
+    "faq": [
+      [
+        "What is a scroll animation landing page?",
+        "It is a landing page where something moves as you scroll, such as a film that plays forward, text that slides in or images that change. The scroll becomes the play button. Done well, it pulls the reader down the page. Done badly, it slows the page and hides the message."
+      ],
+      [
+        "Does scroll animation slow a landing page down?",
+        "It can. A film behind the page is the heaviest part, so it needs to be compressed, sized for phones and loaded after the text. On this build the words load first and the film follows. Visitors who turn off motion on their device get a still frame instead."
+      ],
+      [
+        "When is a scroll film worth it?",
+        "When the story has a clear before and after, and the visuals help tell it. Here the move from night to sunrise matches the move from a confusing purchase to owning land. If the film does not add meaning to the message, a fast page with good photos is the better choice."
+      ],
+      [
+        "Can a scroll animation landing page still rank in search?",
+        "Yes, if the text is real text in the page and not baked into the film or images. Search engines read the headings and paragraphs, not the animation. Keep a clear heading for each section, a plain title and description, and make sure the page loads quickly on phones."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "land company website design",
+        "case-land-company-website.html"
+      ],
+      [
+        "why scroll is a story",
+        "journal_scroll-is-a-story.html"
+      ]
+    ]
+  },
+  {
+    "slug": "ai-agents",
+    "status": "Preview",
+    "url": "http://xrzoy0lross1t7s0rbkl4t0o.207.166.129.145.sslip.io/",
+    "host": "AI agents preview",
+    "title": "AI Automation Landing Page",
+    "sector": "AI · Automation",
+    "desc": "A dark, cinematic landing page for a company that sells ready-made AI agents to businesses: a loader that wakes the agents, nine services in a counted list, a 24-hour timeline of the agents at work and a demo offer.",
+    "built": [
+      "Landing page",
+      "Scroll motion",
+      "Service list",
+      "Demo CTA"
+    ],
+    "case": "case-ai-company-landing-page",
+    "keyword": "ai company landing page",
+    "meta_title": "AI Company Landing Page Example | KORVANE",
+    "meta_desc": "An AI company landing page KORVANE built for a business that sells ready-made AI agents: a waking loader, nine services, a day timeline and a demo offer.",
+    "h1": "AI company landing page for a ready-made agents offer",
+    "line": "A landing page for a company that plugs ready-made AI agents into other businesses.",
+    "answer": "This AI company landing page is a KORVANE build for a business that sells ready-made AI agents for lead generation, calls, support and reporting. The page opens with a loader that wakes the agents, compares manual work with the agents' way, counts through nine services and shows one day of the agents at work, hour by hour.",
+    "feat_alt": "A counted list of AI services with the third one, voice automation, lit up",
+    "body": [
+      "## What does this business sell?",
+      "It sells AI agents that are already built: agents that find and qualify leads, answer and book calls, handle support and report on the pipeline. The buyer is a business owner who has heard plenty about AI and wants to see what it would do for them in practice.",
+      "## What is on this AI company landing page?",
+      "- A loader that counts up while the agents wake",
+      "- A hero that says what the agents do in one line, with a demo button",
+      "- The old way: six manual jobs the agents take over",
+      "- Nine services in a list that counts as you scroll, with one lit up at a time",
+      "- A day in the life: a 24-hour timeline of what the agents do while the team sleeps",
+      "- A proof section, a scrolling band of short promises and a final demo offer",
+      "## Why show a day in the life?",
+      "AI is abstract, and buyers struggle to picture it in their own business. A timeline with real times on it, a lead scored at night, a call booked in the morning, a ticket closed after lunch, turns a vague promise into a day they can imagine. It answers the question every buyer has: what would this actually do?",
+      "## How was it built?",
+      "It runs on Astro, with GSAP and Lenis for the scroll motion. Each section is its own component with its own animation. On phones the heavy effects switch to simpler versions, and visitors who ask for less motion get a still page with every word in place."
+    ],
+    "faq": [
+      [
+        "What should an AI company landing page show?",
+        "It should show what the AI does in plain words, for a buyer who is not technical. Lead with the job it takes off their plate, not the model behind it. Then show it working, prove it with real results and offer one next step, such as a short demo."
+      ],
+      [
+        "How do you make AI feel concrete on a landing page?",
+        "Show it doing real tasks at real times. A timeline, a short demo video or a before and after of one job works better than a list of features. The buyer should finish the page able to describe, in their own words, what the AI would do on a normal day."
+      ],
+      [
+        "Should an AI landing page be dark and cinematic?",
+        "Only if it fits the brand and the buyer. A dark, cinematic style signals a modern, technical product, which suits this offer. A plain, light page can work just as well for a cautious buyer. What matters more is that the words stay readable and the next step is easy to find."
+      ],
+      [
+        "Is a demo the right call to action for AI products?",
+        "Often, yes. Buyers want to see the AI work on something close to their own business before they commit. A demo does that. Keep the ask small, such as a short call or a recorded walkthrough. A long sales process at the first step puts off people who are only curious."
+      ]
+    ],
+    "links": [
+      [
+        "landing page design",
+        "landing-page-design.html"
+      ],
+      [
+        "AI search optimization",
+        "aeo-ai-seo.html"
+      ],
+      [
+        "when WebGL earns its place",
+        "journal_webgl-when-it-earns-its-place.html"
+      ]
+    ]
   }
 ]

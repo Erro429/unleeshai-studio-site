@@ -165,7 +165,7 @@ def live_card(site, i, n):
         f'          <div class="lv-meta">\n'
         f'            <span class="lv-idx tabular">{i + 1:02d} <em>//</em> {n:02d}</span>\n'
         f'            <h3 class="lv-title display">{title}</h3>\n'
-        f'            <span class="bracket-label">( {esc(site["sector"])} · Live )</span>\n'
+        f'            <span class="bracket-label">( {esc(site["sector"])} · {site.get("status", "Live")} )</span>\n'
         f'            <p class="lv-desc">{esc(site["desc"])}</p>\n'
         f'            <ul class="lv-chips">{chips}</ul>\n'
         f'            <a class="lv-link mono" href="{page}" data-roll>See the build {ARROW_IN}</a>\n'
@@ -248,7 +248,8 @@ def build_live_cases(live):
         nxt, prv = live[(i + 1) % n], live[(i - 1) % n]
         faq = ''.join(f'      <h3>{esc(q)}</h3>\n      <p>{rich(a)}</p>\n' for q, a in x['faq'])
         links = ''.join(f'<li><a href="{href}">{esc(text)}</a></li>' for text, href in x['links'])
-        others = ''.join(f'<li><a href="{o["case"]}.html">{esc(o["title"])} live build</a></li>' for o in live if o is not x)
+        others = ''.join(f'<li><a href="{o["case"]}.html">{esc(o["title"])} build</a></li>' for o in live if o is not x)
+        preview = x.get('status') == 'Preview'  # hosted on our preview server, not yet on the client's own domain
         write(f'{x["case"]}.html', fill(tpl, {
             'META_TITLE': esc(x['meta_title']), 'META_DESC': esc(x['meta_desc']),
             'SLUG': x['slug'], 'URL': esc(x['url']), 'TITLE': esc(x['title']), 'SECTOR': esc(x['sector']),
@@ -259,6 +260,9 @@ def build_live_cases(live):
             'NEXT': f'{nxt["case"]}.html', 'NEXT_TITLE': esc(nxt['title']), 'NEXT_SLUG': nxt['slug'],
             'NEXT_SECTOR': esc(nxt['sector']),
             'PREV': f'{prv["case"]}.html', 'PREV_TITLE': esc(prv['title']),
+            'KIND': 'Landing page preview' if preview else 'Live build',
+            'STATUS': 'Preview' if preview else 'Live', 'STATE': 'Preview online' if preview else 'Live now',
+            'VISIT': 'Open the preview' if preview else 'Visit the live site',
         }))
 
 

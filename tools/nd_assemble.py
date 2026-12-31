@@ -18,12 +18,11 @@ def live_cards():
     # no running numbers on the cards: the owner does not publish how many client builds there are
     out = []
     for x in load('live.json'):
-        kind = esc(x["sector"].split(" · ")[0].lower())
         out.append(
             f'    <li class="nd-live-card"><a href="{esc(x["case"])}.html">'
             f'<span class="nd-live-stage">'
             f'<span class="nd-live-frame"><span class="nd-live-bar" aria-hidden="true"><i></i><i></i><i></i><b>{esc(x["built"][0])}</b></span>'
-            f'<img src="assets/img/live/{x["slug"]}-desk.webp" alt="{esc(x["title"])} for a {kind} client, home page on a desktop" width="1440" height="900" loading="lazy" decoding="async"></span>'
+            f'<img src="assets/img/live/{x["slug"]}-desk.webp" alt="{esc(x["title"])} home page on a desktop" width="1440" height="900" loading="lazy" decoding="async"></span>'
             f'<span class="nd-live-phone"><img src="assets/img/live/{x["slug"]}-mob.webp" alt="" width="600" height="1298" loading="lazy" decoding="async"></span>'
             f'</span>'
             f'<span class="nd-live-meta"><span class="nd-live-sector">{esc(x["sector"])}</span><span class="nd-live-name">{esc(x["title"])}</span>'
