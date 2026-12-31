@@ -62,6 +62,19 @@ export function mountHeader() {
       <button class="h-burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
     </div>`;
   document.body.prepend(header);
+  // keyboard users jump past the header and menu straight to the page
+  const main = document.querySelector('main');
+  if (main) {
+    main.id ||= 'main';
+    main.tabIndex = -1;
+    document.body.insertAdjacentHTML('afterbegin', `<a class="skip-link" href="#${main.id}">Skip to content</a>`);
+    // smooth scroll swallows the jump, so move focus ourselves
+    document.querySelector('.skip-link').addEventListener('click', (e) => {
+      e.preventDefault();
+      if (window._lenis) window._lenis.scrollTo(main, { immediate: true }); else main.scrollIntoView();
+      main.focus({ preventScroll: true });
+    });
+  }
 }
 
 /* ---------------- menu overlay ---------------- */

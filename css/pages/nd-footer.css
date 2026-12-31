@@ -3,7 +3,7 @@
 body:has([data-nd="footer"]) .site-footer { display: none; }
 .nd-footer {
   --ndr: clamp(13px, calc(12.4px + 0.2vw), 16px);
-  --nd-text-xs: clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr)));
+  --nd-text-xs: max(12px, clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr))));
   position: relative; overflow: visible;
   background: #000; color: #fff; padding: 0;
   font-family: var(--nd-sans);
@@ -96,7 +96,7 @@ span.nd-footer-clip { display: inline-block; vertical-align: bottom; }
   .nd-footer-right { align-items: flex-start; margin-top: 40px; }
   .nd-footer-thumb { width: auto; max-width: none; }
   .nd-footer-nav { gap: 16px; margin-top: 24px; flex-wrap: wrap; }
-  .nd-footer-nav a { font-size: 11px; letter-spacing: 1.5px; }
+  .nd-footer-nav a { font-size: 12px; letter-spacing: 1.5px; }
   .nd-footer-email { word-break: break-all; }
 }
 

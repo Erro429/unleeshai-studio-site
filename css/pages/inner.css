@@ -195,7 +195,7 @@
 a:hover > .in-arrow, .roll-parent:hover .in-arrow { transform: rotate(-45deg); }
 
 @media (max-width: 1023px) {
-  .in-lists ul { font-size: 11px; }
+  .in-lists ul { font-size: 12px; }
   .in-word { font-size: clamp(36px, 8.6vw, 88px); }
   .in-ui { padding-top: 96px; }
   .in-bottom { flex-direction: column; align-items: flex-start; gap: 16px; }

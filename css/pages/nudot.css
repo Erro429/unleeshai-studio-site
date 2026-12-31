@@ -5,8 +5,8 @@
 
 /* ---------- §1 tokens (brief scale, additive, nx-prefixed) ---------- */
 :root {
-  --nx-text-2xs: clamp(0.6875rem, 0.66rem + 0.14vw, 0.75rem);
-  --nx-text-xs:  clamp(0.75rem, 0.72rem + 0.22vw, 0.85rem);
+  --nx-text-2xs: max(12px, clamp(0.6875rem, 0.66rem + 0.14vw, 0.75rem));
+  --nx-text-xs:  max(12px, clamp(0.75rem, 0.72rem + 0.22vw, 0.85rem));
   --nx-text-sm:  clamp(0.8125rem, 0.77rem + 0.28vw, 0.95rem);
   --nx-text-base: clamp(0.9375rem, 0.9rem + 0.28vw, 1.05rem);
   --nx-text-md:  clamp(1rem, 0.94rem + 0.44vw, 1.2rem);

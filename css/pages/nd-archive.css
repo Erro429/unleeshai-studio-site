@@ -27,7 +27,7 @@
 .nd-archive-label {
   position: relative; z-index: 2; margin: 0 0 3vh;
   font-family: var(--nd-sans);
-  font-size: clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr)));
+  font-size: max(12px, clamp(calc(.75 * var(--ndr)), calc(.72 * var(--ndr) + .22vw), calc(.85 * var(--ndr))));
   letter-spacing: 0.12em; line-height: 1.4; text-transform: uppercase;
   color: #fff;
 }
@@ -43,7 +43,7 @@
 .nd-archive-sub {
   position: relative; z-index: 2; margin: 0;
   font-family: var(--nd-sans); font-weight: 400;
-  font-size: clamp(calc(.875 * var(--ndr)), 1vw, calc(1.2 * var(--ndr)));
+  font-size: max(12px, clamp(calc(.875 * var(--ndr)), 1vw, calc(1.2 * var(--ndr))));
   letter-spacing: 0.05em; line-height: 1; white-space: nowrap; color: #fff;
 }
 
@@ -95,7 +95,7 @@
 .nd-archive-copy-eyebrow,
 .nd-archive-copy-sub {
   font-family: var(--nd-sans);
-  font-size: clamp(calc(.65 * var(--ndr)), calc(.62 * var(--ndr) + .14vw), calc(.82 * var(--ndr)));
+  font-size: max(12px, clamp(calc(.65 * var(--ndr)), calc(.62 * var(--ndr) + .14vw), calc(.82 * var(--ndr))));
   font-weight: 600; letter-spacing: 0.22em; text-transform: uppercase;
 }
 .nd-archive-copy-eyebrow {

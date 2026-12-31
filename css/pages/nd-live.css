@@ -1,10 +1,10 @@
 /* Shared look for the home sections added after the reference build (live, guide): nd-x-* */
 .nd-live, .nd-guide { --nd-x-pad: 4vw; --nd-x-line: rgba(255, 255, 255, 0.14); --nd-x-dim: rgba(255, 255, 255, 0.55); position: relative; z-index: 2; background: #000; color: #fff; }
 .nd-x-head { max-width: 1100px; margin-bottom: clamp(32px, 5vw, 72px); }
-.nd-x-label { margin: 0 0 18px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.nd-x-label { margin: 0 0 18px; font-size: 13px; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.62); }
 .nd-x-title { margin: 0 0 22px; font-family: var(--nd-display); font-weight: 700; font-size: clamp(34px, 1.35rem + 3.6vw, 92px); line-height: 1.02; letter-spacing: 0.01em; text-transform: uppercase; }
 .nd-x-sub { max-width: 620px; margin: 0; font-size: clamp(16px, 1.15vw, 19px); line-height: 1.55; color: var(--nd-x-dim); }
-.nd-x-h3 { margin: 0 0 18px; font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.4); }
+.nd-x-h3 { margin: 0 0 18px; font-size: 13px; font-weight: 500; letter-spacing: 0.12em; text-transform: uppercase; color: rgba(255, 255, 255, 0.62); }
 .nd-x-num { font-family: var(--nd-dot); font-size: 15px; letter-spacing: 0.06em; color: rgba(255, 255, 255, 0.45); }
 .nd-x-small { margin: 18px 0 0; font-size: 15px; line-height: 1.6; color: var(--nd-x-dim); }
 .nd-x-more { margin: clamp(28px, 4vw, 56px) 0 0; font-size: 15px; }
@@ -13,7 +13,7 @@
 .nd-x-btn { display: inline-flex; align-items: center; justify-content: center; min-height: 48px; padding: 0 28px; border: 1px solid #fff; border-radius: 999px; background: #fff; color: #000; font: 500 15px/1 var(--nd-sans); letter-spacing: 0.02em; cursor: pointer; transition: background 0.3s, color 0.3s; }
 .nd-x-btn:hover { background: transparent; color: #fff; }
 .nd-x-btn:focus-visible, .nd-x-link:focus-visible, .nd-live-card a:focus-visible, .nd-journal-card a:focus-visible, .nd-faq summary:focus-visible { outline: 2px solid #fff; outline-offset: 4px; }
-.nd-x-after { margin: 12px 0 0; font-size: 13px; color: rgba(255, 255, 255, 0.4); }
+.nd-x-after { margin: 12px 0 0; font-size: 13px; color: rgba(255, 255, 255, 0.62); }
 .nd-x-punch { margin: clamp(32px, 4vw, 56px) 0 0; font-family: var(--nd-display); font-size: clamp(20px, 1.8vw, 30px); line-height: 1.25; }
 .nd-x-ticks { margin: 0; padding: 0; list-style: none; }
 .nd-x-ticks li { position: relative; padding: 14px 0 14px 28px; border-top: 1px solid var(--nd-x-line); font-size: 16px; line-height: 1.5; }

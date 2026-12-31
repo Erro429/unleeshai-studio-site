@@ -98,8 +98,13 @@ main { position: relative; }
   .h-links { display: none; }
   .h-burger { display: grid; }
   .h-bar { gap: 12px; height: 60px; }
-  .h-cta { height: 36px; padding: 0 14px; font-size: 14px; }
+  .h-cta { height: 44px; padding: 0 16px; font-size: 14px; }
+  .h-burger { width: 44px; height: 44px; }
 }
+
+.skip-link { position: fixed; top: 12px; left: 12px; z-index: 10000; padding: 12px 18px; background: var(--white); color: var(--bg); font-weight: 600; transform: translateY(-200%); }
+.skip-link:focus { transform: none; outline: 2px solid var(--white); outline-offset: 2px; }
+main:focus { outline: none; }
 
 /* ---------- footer ---------- */
 .site-footer {
@@ -137,7 +142,7 @@ main { position: relative; }
 .f-bottom {
   display: flex; justify-content: space-between; align-items: center;
   margin-top: 64px; padding-top: 24px; border-top: 1px solid var(--line);
-  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.06em; color: var(--ink-2);
+  font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.06em; color: var(--ink-2);
   text-transform: uppercase;
 }
 
@@ -169,7 +174,7 @@ main { position: relative; }
 .fp-legal {
   position: absolute; top: 22px; left: var(--gutter);
   text-align: left; line-height: 1.8;
-  font-family: var(--f-mono); font-size: 10px; letter-spacing: 0.08em;
+  font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.08em;
   text-transform: uppercase; color: rgba(40, 40, 40, 0.75);
 }
 .fp-legal span { display: block; }
@@ -267,7 +272,7 @@ body.cursor-hot .cursor-orb { opacity: 1; }
 .scroll-ind {
   position: absolute; left: 50%; bottom: 32px; transform: translateX(-50%);
   display: flex; flex-direction: column; align-items: center; gap: 8px;
-  font-family: var(--f-mono); font-size: 11px; letter-spacing: 0.1em;
+  font-family: var(--f-mono); font-size: 12px; letter-spacing: 0.1em;
   color: var(--ink-2); z-index: 5;
 }
 .scroll-ind svg { width: 12px; height: 24px; }
@@ -286,11 +291,21 @@ body:not(.chrome-ready) main { visibility: hidden; }
   .f-social { margin-top: 24px; }
 }
 
-/* phones: small links get a hit area of 24px+ without moving the layout */
-@media (max-width: 767px) {
-  .roll, .in-cta-row a, .f-social a, .cf-social a { padding-block: 7px; margin-block: -7px; }
+/* phones and touch screens: small links get a 44px hit area without moving the layout */
+@media (max-width: 767px), (pointer: coarse) {
+  .roll, .in-cta-row a, .f-social a, .cf-social a, .h-logo, .f-email, .ar-back, .pj-back, .ar-aside-next, .lv-link,
+  .nd-footer-nav a, .nd-footer-email, td > a, .ar-list a { padding-block: 16px; margin-block: -16px; }
+  /* links with their own padding or underline border get an invisible hit area instead */
+  body :is(.ar-back, .ar-aside-next, .pj-back, .lv-link, .in-links a, .ct-start, .cf-email) { position: relative; z-index: 1; }
+  body :is(.ar-back, .ar-aside-next, .pj-back, .lv-link, .in-links a, .ct-start, .cf-email)::after { content: ""; position: absolute; inset: -10px -4px; }
+  .ar-share a { padding: 12px 8px; margin-block: -12px; }
+  /* the home service links sit in a clipping reveal mask, so the mask grows with them */
+  .nd-ring-service-tags a { display: inline-block; padding-block: 16px; }
+  .nd-ring-service-tags .nd-ring-reveal-wrap { margin-block: -16px; }
+  body :is(.wk-toggle button, .lab-filters button, .lc-view) { min-height: 44px; }
   /* the hover roll has no use on touch, and the padding above would show its second line */
   .roll .roll-inner span + span { display: none; }
+  .roll { overflow: visible; } /* its second line is hidden above, and the clip would cut the hit area */
   .roll:hover .roll-inner, a:hover > .roll .roll-inner, .roll-parent:hover .roll .roll-inner { transform: none; }
 }
 

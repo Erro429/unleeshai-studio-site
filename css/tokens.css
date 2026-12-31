@@ -24,7 +24,7 @@
   --t-h2: clamp(28px, 3.6vw, 56px);
   --t-h3: clamp(20px, 2.2vw, 32px);
   --t-body: clamp(15px, 1.1vw, 17px);
-  --t-label-s: 11px;
+  --t-label-s: 12px;
   --t-label: 12px;
   --t-label-l: 13px;
 
